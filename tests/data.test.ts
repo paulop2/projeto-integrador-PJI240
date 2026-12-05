@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 
 import enemImportReportBody from '../docs/research/data/enem-import-report.json?raw';
+import fgvPeb1ImportReportBody from '../docs/research/data/fgv-peb1-import-report.json?raw';
 import manifestBody from '../public/data/manifest.json?raw';
 
 import { catalogManifestSchema } from '../src/contracts/catalog';
@@ -31,6 +32,12 @@ const comvestPackageBodies = import.meta.glob('../public/data/comvest/*.json', {
 }) as Record<string, string>;
 
 const fuvestPackageBodies = import.meta.glob('../public/data/fuvest/*.json', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+const fgvPeb1PackageBodies = import.meta.glob('../public/data/fgv-peb1/*.json', {
   query: '?raw',
   import: 'default',
   eager: true,
@@ -377,7 +384,7 @@ describe('package and catalog generation', () => {
     }
   });
 
-  it('keeps question ids unique across ENEM, Comvest and Fuvest', () => {
+  it('keeps question ids unique across ENEM, Comvest, Fuvest and FGV PEB I', () => {
     const enemIds = parsePublishedEnem().flatMap(({ questionPackage }) =>
       questionPackage.questions.map(({ id }) => id),
     );
@@ -387,9 +394,13 @@ describe('package and catalog generation', () => {
     const fuvestIds = parsePublishedFuvest().flatMap(({ questionPackage }) =>
       questionPackage.questions.map(({ id }) => id),
     );
-    const allIds = [...enemIds, ...comvestIds, ...fuvestIds];
+    const fgvPeb1Ids = parsePublishedFgvPeb1().flatMap(({ questionPackage }) =>
+      questionPackage.questions.map(({ id }) => id),
+    );
+    const allIds = [...enemIds, ...comvestIds, ...fuvestIds, ...fgvPeb1Ids];
 
     expect(enemIds).toHaveLength(2748);
+    expect(fgvPeb1Ids).toHaveLength(365);
     expect(new Set(allIds).size).toBe(allIds.length);
   });
 
@@ -637,6 +648,105 @@ describe('Fuvest published package', () => {
     }
 
     const publishedAssets = listPublishedAssets(join('public', 'data', 'fuvest', 'assets')).map(
+      (file) => file.replace(/^public/, ''),
+    );
+    expect(publishedAssets).toHaveLength(referenced.size);
+    expect(publishedAssets.every((file) => referenced.has(file))).toBe(true);
+  });
+});
+
+const parsePublishedFgvPeb1 = () =>
+  [...Object.entries(fgvPeb1PackageBodies)].map(([file, body]) => {
+    const questionPackage = questionPackageSchema.parse(JSON.parse(body));
+    return { file, body, questionPackage };
+  });
+
+describe('FGV PEB I published concurso packages', () => {
+  it('ships the six FGV PEB I editions under category concurso with valid manifest hashes, sizes and counts', async () => {
+    const manifest = catalogManifestSchema.parse(JSON.parse(manifestBody));
+    const exam = manifest.exams.find(({ id }) => id === 'fgv-peb1');
+    expect(exam).toMatchObject({
+      id: 'fgv-peb1',
+      institutionId: 'fgv',
+      category: 'concurso',
+    });
+
+    const descriptors = manifest.packages.filter(({ examId }) => examId === 'fgv-peb1');
+    const expectedCounts = new Map([
+      ['fgv-jaboatao-2023-prof1', 69],
+      ['fgv-salvador-2026-peb1', 69],
+      ['fgv-sao-lourenco-2024-peb1', 50],
+      ['fgv-sjc-2023-prof1', 58],
+      ['fgv-vitoria-2024-peb1', 60],
+      ['fgv-vitoria-2024-peb2', 59],
+    ]);
+
+    expect(descriptors).toHaveLength(6);
+    expect(descriptors.map(({ id, questionCount }) => [id, questionCount])).toEqual([
+      ...expectedCounts.entries(),
+    ]);
+
+    for (const descriptor of descriptors) {
+      const body = fgvPeb1PackageBodies[`../public/data/fgv-peb1/${descriptor.id}.json`];
+      if (body === undefined) throw new Error(`missing published package ${descriptor.id}`);
+      const questionPackage = questionPackageSchema.parse(JSON.parse(body));
+
+      expect(questionPackage.packageId).toBe(descriptor.id);
+      expect(questionPackage.institutionId).toBe('fgv');
+      expect(questionPackage.examId).toBe('fgv-peb1');
+      expect(questionPackage.editionId).toBe(descriptor.id);
+      expect(descriptor.byteSize).toBe(new TextEncoder().encode(body).byteLength);
+      expect(descriptor.sha256).toBe(`sha256:${await sha256(body)}`);
+      expect(descriptor.questionCount).toBe(questionPackage.questions.length);
+      expect(questionPackage.questions.every(({ kind }) => kind === 'single-choice')).toBe(true);
+    }
+  });
+
+  it('publishes every referenced FGV PEB I asset locally, leaves no orphan asset and matches the import report', () => {
+    const manifest = catalogManifestSchema.parse(JSON.parse(manifestBody));
+    const report = JSON.parse(fgvPeb1ImportReportBody) as {
+      summary: Record<string, number>;
+      editions: Array<{
+        editionId: string;
+        questionCount: number;
+        byteSize: number;
+        sha256: string;
+        assetCount: number;
+        rejections: Array<{ number: number; reason: string }>;
+      }>;
+    };
+
+    expect(report.summary).toMatchObject({
+      editionCount: 6,
+      sourceQuestionCount: 370,
+      publishedQuestionCount: 365,
+      rejectionCount: 5,
+      publishedAssetCount: 40,
+      ignoredAssetCount: 1,
+    });
+
+    for (const edition of report.editions) {
+      const descriptor = manifest.packages.find(({ id }) => id === edition.editionId);
+      expect(descriptor).toBeDefined();
+      expect(edition.sha256).toBe(descriptor?.sha256);
+      expect(edition.byteSize).toBe(descriptor?.byteSize);
+      expect(edition.questionCount).toBe(descriptor?.questionCount);
+    }
+
+    const questions = parsePublishedFgvPeb1().flatMap(({ questionPackage }) =>
+      questionPackage.questions,
+    );
+    const referenced = new Set<string>();
+    for (const question of questions) {
+      for (const file of question.files) referenced.add(file);
+    }
+
+    for (const file of referenced) {
+      expect(file.startsWith('/data/fgv-peb1/assets/')).toBe(true);
+      expect(existsSync(join('public', file))).toBe(true);
+    }
+
+    const publishedAssets = listPublishedAssets(join('public', 'data', 'fgv-peb1', 'assets')).map(
       (file) => file.replace(/^public/, ''),
     );
     expect(publishedAssets).toHaveLength(referenced.size);

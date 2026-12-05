@@ -10,3 +10,4 @@ export * from './fuvest-normalizer';
 export * from './run-ledger';
 export * from './enem-api';
 export * from './enem-normalizer';
+export * from './fgv-concursos-normalizer';

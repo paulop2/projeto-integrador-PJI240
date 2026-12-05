@@ -1,0 +1,223 @@
+{
+  "generatedBy": "scripts/import-fgv-peb1.ts",
+  "board": "fgv",
+  "examId": "fgv-peb1",
+  "sourcesFile": "docs/research/data/fgv-peb1-sources.json",
+  "summary": {
+    "editionCount": 6,
+    "sourceQuestionCount": 370,
+    "publishedQuestionCount": 365,
+    "rejectionCount": 5,
+    "publishedAssetCount": 40,
+    "ignoredAssetCount": 1
+  },
+  "editions": [
+    {
+      "editionId": "fgv-salvador-2026-peb1",
+      "label": "Prefeitura de Salvador 2026 — Prof. Municipal I (Ed. Infantil ao 5º Ano)",
+      "year": 2026,
+      "organ": "Prefeitura Municipal de Salvador (BA)",
+      "role": "Professor Municipal I — Educação Infantil ao 5º Ano",
+      "booklet": "Tipo 1",
+      "answerKeyStatus": "definitivo",
+      "sourcePage": "https://conhecimento.fgv.br/concursos/pms2026",
+      "examPdf": {
+        "fileName": "pms-salvador-2026-prova.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-municipal-i-educacao-infantil-ao-5o-ano-20h-e-40h-cns101-tipo-1.pdf",
+        "sha256": "sha256:15e8d828912a49ab7529cf9e38877c6f9cc5b71298c75010ae90a401247fedbe"
+      },
+      "answerKeyPdf": {
+        "fileName": "pms-salvador-2026-gabarito.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-pms.pdf",
+        "sha256": "sha256:1f5df4c7d3cf6cd6d6efc7beb1ee661076446e4023f339d657a90995974cf49e"
+      },
+      "matchedAnswerKeyHeader": "Professor Municipal - Educação Infantil ao 5ºano - 1 - Turno Manhã",
+      "sourceQuestionCount": 70,
+      "questionCount": 69,
+      "byteSize": 159935,
+      "sha256": "sha256:ed859081b52c2eb2c9f87ad743652882d3d9d67dde8f2956d05b7d7db4b8e2a5",
+      "assetCount": 9,
+      "rejections": [
+        {
+          "editionId": "fgv-salvador-2026-peb1",
+          "number": 55,
+          "reason": "annulled-in-answer-key",
+          "detail": "questão 55 anulada no gabarito oficial (Professor Municipal - Educação Infantil ao 5ºano - 1 - Turno Manhã)"
+        }
+      ],
+      "ignoredAssets": []
+    },
+    {
+      "editionId": "fgv-vitoria-2024-peb1",
+      "label": "SEME Vitória 2024 — PEB I (Educação Infantil)",
+      "year": 2024,
+      "organ": "Prefeitura Municipal de Vitória — SEME (ES)",
+      "role": "PEB I — Educação Infantil",
+      "booklet": "Tipo 1 — Branca",
+      "answerKeyStatus": "definitivo",
+      "sourcePage": "https://conhecimento.fgv.br/concursos/semevitoria24",
+      "examPdf": {
+        "fileName": "vitoria-2024-peb1-prova.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-i-educacao-infantilcns100-tipo-1.pdf",
+        "sha256": "sha256:4a2ee586e2264601b8eeded3f9271fc7c39976b4f97c1b7b2cb1762a8a0000d1"
+      },
+      "answerKeyPdf": {
+        "fileName": "vitoria-2024-gabarito.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/smevitoria2024_gabarito_definitivo.pdf",
+        "sha256": "sha256:01c8b0a82a01b48adf1fd7db75cc415bc9a9db0eae46657197a0d28e7c47b87a"
+      },
+      "matchedAnswerKeyHeader": "Professor de Educação Básica I - PEB I - Educação Infantil– TIPO 1",
+      "sourceQuestionCount": 60,
+      "questionCount": 60,
+      "byteSize": 123090,
+      "sha256": "sha256:8ca5ec38eccf4bdc7ba33b95b7fecd4ccff4a8c7337995f3c5036910f93ae4d2",
+      "assetCount": 1,
+      "rejections": [],
+      "ignoredAssets": []
+    },
+    {
+      "editionId": "fgv-vitoria-2024-peb2",
+      "label": "SEME Vitória 2024 — PEB II (Ensino Fundamental)",
+      "year": 2024,
+      "organ": "Prefeitura Municipal de Vitória — SEME (ES)",
+      "role": "PEB II — Ensino Fundamental (Anos Iniciais)",
+      "booklet": "Tipo 1 — Branca",
+      "answerKeyStatus": "definitivo",
+      "sourcePage": "https://conhecimento.fgv.br/concursos/semevitoria24",
+      "examPdf": {
+        "fileName": "vitoria-2024-peb2-prova.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-ii-ensino-fundamentalcns200-tipo-1.pdf",
+        "sha256": "sha256:ae4b7e69e5d6ad6b82b0820c339bd5d175dca6509d8b4560553af536c586a7aa"
+      },
+      "answerKeyPdf": {
+        "fileName": "vitoria-2024-gabarito.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/smevitoria2024_gabarito_definitivo.pdf",
+        "sha256": "sha256:01c8b0a82a01b48adf1fd7db75cc415bc9a9db0eae46657197a0d28e7c47b87a"
+      },
+      "matchedAnswerKeyHeader": "Professor de Educação Básica II - PEB II - Ensino Fundamental– TIPO 1",
+      "sourceQuestionCount": 60,
+      "questionCount": 59,
+      "byteSize": 116366,
+      "sha256": "sha256:202c81e8356d27d7aede6e20ef8c12eacf9d504e73e9f03ae9b238a90cef6696",
+      "assetCount": 5,
+      "rejections": [
+        {
+          "editionId": "fgv-vitoria-2024-peb2",
+          "number": 43,
+          "reason": "annulled-in-answer-key",
+          "detail": "questão 43 anulada no gabarito oficial (Professor de Educação Básica II - PEB II - Ensino Fundamental– TIPO 1)"
+        }
+      ],
+      "ignoredAssets": [
+        {
+          "path": "fgv-vitoria-2024-peb2/q43-0.png",
+          "reason": "rejected-question-image"
+        }
+      ]
+    },
+    {
+      "editionId": "fgv-sao-lourenco-2024-peb1",
+      "label": "SME São Lourenço da Mata 2024 — Prof. Multidisciplinar (Ed. Infantil e Anos Iniciais)",
+      "year": 2024,
+      "organ": "Prefeitura de São Lourenço da Mata — SME (PE)",
+      "role": "Professor Multidisciplinar para Educação Infantil e Anos Iniciais do Ensino Fundamental",
+      "booklet": "Tipo 1 — Branca",
+      "answerKeyStatus": "definitivo",
+      "sourcePage": "https://conhecimento.fgv.br/concursos/smesaolourencodamata24",
+      "examPdf": {
+        "fileName": "sao-lourenco-2024-prova.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-multidisciplinar-para-educacao-infantil-e-anos-iniciais-do-ensino-fundamentalcns101-tipo-1.pdf",
+        "sha256": "sha256:240849055185172af99dc909d5e0a911c0bca1e4d4b3ff62b2c0e430a3b28456"
+      },
+      "answerKeyPdf": {
+        "fileName": "sao-lourenco-2024-gabarito.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf",
+        "sha256": "sha256:2380c6e8c0d52d452adbfbe793a359332be975c222a5abe584f6bffa5296eabb"
+      },
+      "matchedAnswerKeyHeader": "Professor Multidisciplinar para Educação Infantil e Anos Iniciais do Ensino Fundamental - TIPO  1",
+      "sourceQuestionCount": 50,
+      "questionCount": 50,
+      "byteSize": 105520,
+      "sha256": "sha256:ba92843b23eccd0ec8ef0fc028aa2bf245efbc59ace0e4c406fa5995764bc613",
+      "assetCount": 8,
+      "rejections": [],
+      "ignoredAssets": []
+    },
+    {
+      "editionId": "fgv-sjc-2023-prof1",
+      "label": "Prefeitura de São José dos Campos 2023 — Professor I",
+      "year": 2023,
+      "organ": "Prefeitura de São José dos Campos (SP)",
+      "role": "Professor I (Educação Infantil e Anos Iniciais)",
+      "booklet": "Tipo 1 — Branca",
+      "answerKeyStatus": "definitivo",
+      "sourcePage": "https://conhecimento.fgv.br/concursos/prefsjc-educacao23",
+      "examPdf": {
+        "fileName": "sjc-2023-prova.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cns100-professor-icns100-tipo-1.pdf",
+        "sha256": "sha256:27ad7c84af287d0f168d9de63f0d32961d64d3dd5bae6e467458491b2c7c3997"
+      },
+      "answerKeyPdf": {
+        "fileName": "sjc-2023-gabarito.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/sjceducacao2023_gabaritodefinitivo_20240110.pdf",
+        "sha256": "sha256:0390af3413b60845a244a4f4e2a0c59f588282f7e1a42008be2f703b95cd9894"
+      },
+      "matchedAnswerKeyHeader": "Professor I - TIPO  1",
+      "sourceQuestionCount": 60,
+      "questionCount": 58,
+      "byteSize": 112331,
+      "sha256": "sha256:83c2187bbba7d4abd9894a43de7544ff986c74368bb6c4914ad999558c095a91",
+      "assetCount": 10,
+      "rejections": [
+        {
+          "editionId": "fgv-sjc-2023-prof1",
+          "number": 46,
+          "reason": "annulled-in-answer-key",
+          "detail": "questão 46 anulada no gabarito oficial (Professor I - TIPO  1)"
+        },
+        {
+          "editionId": "fgv-sjc-2023-prof1",
+          "number": 57,
+          "reason": "alternative-image-unsupported",
+          "detail": "questão 57 possui 4 imagem(ns) nas alternativas"
+        }
+      ],
+      "ignoredAssets": []
+    },
+    {
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "label": "SME Jaboatão dos Guararapes 2023 — Professor 1",
+      "year": 2023,
+      "organ": "Prefeitura de Jaboatão dos Guararapes — SME (PE)",
+      "role": "Professor 1 (Educação Infantil e Anos Iniciais)",
+      "booklet": "Tipo 1 — Branca",
+      "answerKeyStatus": "definitivo",
+      "sourcePage": "https://conhecimento.fgv.br/concursos/smejaboatao23",
+      "examPdf": {
+        "fileName": "jaboatao-2023-prova.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-professor-1cnm101-tipo-1_1.pdf",
+        "sha256": "sha256:044a2af3c88249abb77ddd33d476dfaf070e97a78b2f419cd8196aa26b7f00f3"
+      },
+      "answerKeyPdf": {
+        "fileName": "jaboatao-2023-gabarito.pdf",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-jaboatao-gabarito-definitivo.pdf",
+        "sha256": "sha256:a94b4690c69264838cbb28634c8dab1d8b512bbee883629d51c409495b831ac5"
+      },
+      "matchedAnswerKeyHeader": "Professor I - TIPO  1",
+      "sourceQuestionCount": 70,
+      "questionCount": 69,
+      "byteSize": 128654,
+      "sha256": "sha256:6e2d3250637db80c05e2048832c35ad2af9117f6f0119db8469a7cec6465d802",
+      "assetCount": 7,
+      "rejections": [
+        {
+          "editionId": "fgv-jaboatao-2023-prof1",
+          "number": 16,
+          "reason": "annulled-in-answer-key",
+          "detail": "questão 16 anulada no gabarito oficial (Professor I - TIPO  1)"
+        }
+      ],
+      "ignoredAssets": []
+    }
+  ]
+}

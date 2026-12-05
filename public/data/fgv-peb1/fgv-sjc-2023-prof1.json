@@ -1,0 +1,2925 @@
+{
+  "schemaVersion": 1,
+  "packageId": "fgv-sjc-2023-prof1",
+  "institutionId": "fgv",
+  "examId": "fgv-peb1",
+  "editionId": "fgv-sjc-2023-prof1",
+  "questions": [
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com o Art. 208 da Constituição Federal de 1988, o dever do Estado com a educação será efetivado mediante a garantia de educação básica obrigatória e gratuita dos _____ anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria. A lacuna fica corretamente preenchida por:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "dos 4 (quatro) aos 17 (dezessete)",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "dos 4 (quatro) aos 18 (dezoito)",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "dos 5 (cinco) aos 17 (dezessete)",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "dos 5 (cinco) aos 18 (dezoito)",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "dos 5 (cinco) aos 16 (dezesseis)",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q2",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com o Art. 4º da Lei nº 9.394 (LDB), de 1996, o dever do Estado com a educação escolar pública será efetivado mediante a garantia, entre outros, dos seguintes itens, à exceção de um. Assinale-o.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "educação básica obrigatória e gratuita organizada da seguinte forma: pré-escola, ensino fundamental e ensino médio.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "educação infantil gratuita às crianças de até 5 (cinco) anos de idade.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, transversal a todos os níveis, etapas e modalidades, preferencialmente na rede regular de ensino.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "acesso, preferencialmente público e gratuito, aos ensinos fundamental e médio para todos os que não os concluíram na idade própria.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "oferta de ensino noturno regular, adequado às condições do educando.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q3",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Avalie, com base no Art. 32 da Lei nº 9.394 (LDB), de 1996, se o ensino fundamental obrigatório terá por objetivo a formação básica do cidadão, mediante I. o desenvolvimento da capacidade de aprender, tendo como meios básicos o pleno domínio da leitura, da escrita e do cálculo; II. a compreensão do ambiente natural e social, do sistema político, da tecnologia, das artes e dos valores em que se fundamenta a sociedade; III. o desenvolvimento da capacidade de aprendizagem, tendo em vista a aquisição de conhecimentos e habilidades e a formação de atitudes e valores; IV. o fortalecimento dos vínculos de família, dos laços de solidariedade humana e de tolerância recíproca em que se assenta a vida social. Estão corretos os itens:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I, III e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II, III e IV.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q4",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Avalie se as competências gerais da Educação Básica, conforme preconiza a BNCC, incluem, entre outros, os itens a seguir: I. valorizar e utilizar os conhecimentos historicamente construídos sobre o mundo físico, social, cultural e digital para entender e explicar a realidade, continuar aprendendo e colaborar para a construção de uma sociedade justa, democrática e inclusiva; II. exercitar a curiosidade intelectual e recorrer à abordagem própria das ciências, incluindo a investigação, a reflexão, a análise crítica, a imaginação e a criatividade, para investigar causas, elaborar e testar hipóteses, formular e resolver problemas e criar soluções (inclusive tecnológicas) com base nos conhecimentos das diferentes áreas; III. valorizar e fruir as diversas manifestações artísticas e culturais, das locais às mundiais, e também participar de práticas diversificadas da produção artístico-cultural. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q5",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "As opções a seguir apresentam competências específicas de linguagens para o ensino fundamental estabelecidas na BNCC, à exceção de uma. Assinale-a.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Compreender as linguagens como construção humana, histórica, social e cultural, de natureza dinâmica, reconhecendo-as e valorizando-as como formas de significação da realidade e expressão de subjetividades e identidades sociais e culturais.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Conhecer e explorar práticas de linguagem (artísticas, corporais e linguísticas) em diferentes campos da atividade humana para continuar aprendendo e ampliar suas possibilidades de participação no mundo do trabalho de modo a colaborar para a construção de uma sociedade meritocrática.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Utilizar diferentes linguagens – verbal (oral ou visual-motora, como Libras, e escrita), corporal, visual, sonora e digital –, para se expressar e partilhar informações, experiências, ideias e sentimentos em diferentes contextos e produzir sentidos que levem ao diálogo, à resolução de conflitos e à cooperação.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Desenvolver o senso estético para reconhecer, fruir e respeitar as diversas manifestações artísticas e culturais, das locais às mundiais, inclusive aquelas pertencentes ao patrimônio cultural da humanidade, bem como participar de práticas diversificadas, individuais e coletivas, da produção artísticocultural, com respeito à diversidade de saberes, identidades e culturas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Compreender e utilizar tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais (incluindo as escolares), para se comunicar por meio das diferentes linguagens e mídias, produzir conhecimentos, resolver problemas e desenvolver projetos autorais e coletivos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q6",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No campo da matemática, a BNCC leva em conta que os diferentes campos que compõem a Matemática reúnem um conjunto de ideias fundamentais que produzem articulações entre eles: equivalência, ordem, proporcionalidade, interdependência, representação, variação e aproximação. No Ensino Fundamental – Anos Iniciais, avalie se é esperado que os alunos: I. identifiquem e estabeleçam pontos de referência para a localização e o deslocamento de objetos; II. construam representações de espaços conhecidos e estimem distâncias, usando, como suporte, mapas (em papel, tablets ou smartphones), croquis e outras representações; III. indiquem características das formas geométricas tridimensionais e bidimensionais, sem, entretanto, associar, nesse estágio, figuras espaciais a suas planificações; IV. nomeiem e comparem polígonos, por meio de propriedades relativas aos lados, vértices e ângulos. Estão corretos os itens",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "II e IV, apenas",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I, II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I, II e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "II, III e IV, apenas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q7",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência) define “possibilidade e condição de alcance para utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos, edificações, transportes, informação e comunicação, inclusive seus sistemas e tecnologias, bem como de outros serviços e instalações abertos ao público, de uso público ou privados de uso coletivo, tanto na zona urbana como na rural, por pessoa com deficiência ou com mobilidade reduzida” como",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "acessibilidade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "desenho universal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "tecnologia assistiva.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "adaptação razoável.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "barreira.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q8",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a alternativa que contém uma afirmação incorreta sobre planejamento e organização do trabalho pedagógico.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O planejamento escolar é uma tarefa docente que inclui tanto a previsão das atividades didáticas, quanto a sua revisão e adaptação no decorrer do processo de ensino.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O plano da escola é a previsão dos objetivos e tarefas do trabalho docente para um ano ou um semestre; é um documento mais elaborado, dividido por unidades sequenciais, no qual aparecem objetivos específicos, conteúdos e desenvolvimento metodológico.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O planejamento é um processo de racionalização, organização e coordenação da ação docente, articulando a atividade escolar e a problemática do contexto social.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Entre as finalidades do planejamento escolar, podemos incluir a de prever objetivos, conteúdos e métodos, assim como a de assegurar a unidade e a coerência do trabalho docente.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Para que os planos sejam efetivamente instrumentos para a ação, devem ser como guias de orientação e apresentar ordem sequencial, objetividade, coerência e flexibilidade.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q9",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Tadeu (2016) sustenta que “É precisamente a questão do poder que vai separar as teorias tradicionais das teorias críticas e pós- críticas do currículo”. Assinale a opção que define corretamente a separação identificada pelo referido autor.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "As teorias tradicionais pretendem ser neutras, enquanto as críticas e as pós-críticas argumentam que toda teoria está inevitavelmente implicada em relações de poder.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "As teorias tradicionais trabalham com conteúdos, enquanto as críticas e as pós-críticas focalizam somente nas habilidades.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "As teorias tradicionais pretendem ser científicas, enquanto as críticas e as pós-críticas defendem um desenvolvimento intuitivo das ações.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "As teorias tradicionais adotam grades em sua organização, enquanto as críticas e as pós-críticas trabalham com a perspectiva espontaneísta da organização.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "As teorias tradicionais não valorizam o trabalho coletivo na escola, enquanto as críticas e as pós-críticas defendem a construção participativa do currículo escolar.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q10",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Lei nº 13.146, de 6 de julho de 2015, institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). O parágrafo 1º do Art. 27 da referida lei elenca os agentes que têm o dever de “assegurar educação de qualidade à pessoa com deficiência, colocando-a a salvo de toda forma de violência, negligência e discriminação”. Assinale a opção que contém a relação completa dos agentes apontados no texto da lei.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Estado e Sociedade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Estado, Família e Sociedade.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Estado e Comunidade escolar.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Estado e Família.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Estado, Família, Comunidade escolar e Sociedade.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q11",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com Candau e Koft (2015), “A escola está na ordem do dia: universalização da escolarização, qualidade da educação, projetos político-pedagógicos, dinâmica interna das escolas, concepções curriculares, relações com a comunidade, função social da escola, gestão educacional, sistemas de medição no plano internacional e nacional, formação e condições de trabalho de professores/as, manifestações de violência e bullying na escola [...] Os sujeitos da educação, crianças e adolescentes, apresentam configurações identitárias e subjetividades fluidas que escapam à compreensão dos educadores/as. Diante desse quadro muitos/as evadem da profissão e procuram caminhos mais tranquilos e seguros de exercício profissional. Tendo presente esta realidade sombria, é possível detectar diferentes modos de abordá-la. Destacaremos dois que nos parecem especialmente presentes na nossa realidade.” (p.331). Assinale a opção que contém uma afirmação incorreta sobre os modos de abordagem das questões apontadas pelas autoras.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Um dos modos está configurado por considerar os problemas que afetam as escolas como disfunções que podem ser resolvidas com a implementação de estratégias de gestão mais eficientes e sistemas de avaliação, controle e monitoramento.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Para um dos modos, a lógica da produtividade é considerada fundamental e a avaliação de resultados, tanto do desempenho de alunos/as, quanto de professores/as e escolas se impõe.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Para um dos modos, os desafios relacionados à escola demandam questionar os conhecimentos e as pesquisas vigentes no âmbito da educação e nos obrigam a investir numa compreensão mais aprofundada da realidade das escolas e do trabalho docente hoje.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Nenhum dos modos aponta a necessidade de se buscar caminhos para promover processos de ensino-aprendizagem mais significativos e produtores de criatividade e a construção de sujeitos plenos, tanto no âmbito pessoal como no social.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Para um dos modos é o próprio formato escolar, marcado pela lógica da modernidade, que está em questão.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q12",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A aprendizagem escolar",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "é um processo de reprodução de determinados conhecimento e modos de ação física e mental, organizados e orientados no processo de ensino.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "é casual, espontânea e decorre da interação das pessoas com o ambiente em que vivem.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "é um processo de assimilação de determinados conhecimentos e modos de ação física e mental, organizados e orientados no processo de ensino.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "ocorre exclusivamente pela observação de objetos e acontecimento e pelo contato com fontes confiáveis de conhecimentos socialmente relevantes.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "não é uma tarefa específica do ensino.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q13",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Fernandes (2007) descreve assim dois tipos de avaliação escolar: “Quando a avaliação acontece ao longo do processo, com o objetivo de reorientá-lo” [...] e “quando ocorre ao final do processo, com a finalidade de apreciar o resultado deste”. Assinale a opção que nomeia corretamente os dois tipos de avaliação apontados pela autora.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Formativa e Interpretativa.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Formativa e Somativa.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Interpretativa e Somativa.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Formativa e Objetiva.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Interpretativa e Objetiva.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q14",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No que se refere ao projeto político-pedagógico da escola, é incorreto afirmar que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a partir da Constituição Federal de 1988, destaca-se o processo de descentralização político-administrativa do Estado, que alcança, com a Lei nº 9.394/96 – LDB/96 – a democratização da gestão da educação. Este processo exige a participação da coletividade escolar nas decisões, comprometendo professores, alunos, pais e funcionários da escola com a construção da identidade da escola, traduzida em seu projetopedagógico.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "com base na proposta de descentralização políticoadministrativa, a LDB/96 representa a normatização da organização da educação no país, evidenciando, ao longo de seu texto, a autonomia das instituições educacionais. Para tanto, a gestão democrática se identifica com o modelo adequado para ocupar os espaços de autonomia, de modo que a comunidade escolar, a partir de seus profissionais, responsabilize-se com a organização de uma escola cidadã a partir de suas propostas, o que deverá estar identificado no Projeto Político-Pedagógico da escola.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a escola tem de ter presente que a sua Proposta Pedagógica é o elemento central que abre a possibilidade e o compromisso de participação efetiva da comunidade na gestão escolar.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a Proposta Pedagógica, elaborada pelo coletivo, formado pela comunidade escolar, representada por seu Conselho, é o foco central de deliberação e autonomia da escola.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a existência da Proposta Pedagógica da Escola, ocasião de encontro entre Estado, famílias, alunos e profissionais da educação para definir o que se quer e o como fazer na escola, é condição única, operacionalmente falando, para a implementação da gestão democrática.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q15",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a afirmação a seguir que contraria a ideia de alfabetização presente no PNA.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Existem diferentes sistemas de escrita para diferentes línguas; no entanto, quando se ensina a ler e a escrever em um sistema alfabético, o que se ensina é um modo de representação gráfica que representa sons por meio de letras.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Logo, num sistema de escrita que não seja alfabético (como o ideográfico, usado na China e no Japão), somente se pode falar de alfabetização por analogia; com mais propriedade se há de falar em literacia, que consiste no ensino e na aprendizagem das habilidades de leitura e de escrita, independentemente do sistema de escrita utilizado.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Quando uma criança ou um adulto analfabeto se dá conta de que os caracteres alfabéticos não são meros sinais gráficos, mas que, individualmente ou em grupo, representam os sons da fala (ou os fonemas da língua, para ser mais exato), dizemos que essa pessoa compreendeu o princípio alfabético, passo crucial no processo de alfabetização.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O princípio alfabético, que se concretiza diversamente nas diferentes línguas, de modo que cada uma delas possui regras próprias de correspondência grafema-fonema, deve ser ensinado de forma explícita e sistemática, numa ordem que deriva do mais simples para o mais complexo.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O alfabetizando deve ser exposto a material escrito, fazendo com que a aprendizagem ocorra de forma espontânea.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q16",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A compreensão de textos consiste num ato diverso do da leitura. É o objetivo final, que depende primeiro da aprendizagem da decodificação e, posteriormente, da identificação automática de palavras e da fluência em leitura oral. Outros fatores também influem na compreensão, como o vocabulário, o conhecimento de mundo e a capacidade de fazer inferências. O alfabetizado pode ser capaz de identificar uma palavra a partir da sua representação gráfica e não compreender o que lê, não captar o sentido dela, como acontece quando nos deparamos com uma palavra desconhecida. (PNA) Assinale a afirmação correta sobre o conteúdo e a estruturação desse fragmento textual.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A compreensão de um texto depende exclusivamente de elementos do ambiente escolar.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O primeiro período do texto, por não ser completo em si mesmo, é explicitado pelo período seguinte.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O terceiro período mostra o papel pouco importante que desempenha a escola na tarefa da compreensão de textos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O conhecimento de mundo se refere à capacidade de reconhecer os significados do texto.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O último período mostra a dificuldade do alfabetizado diante de uma palavra desconhecida.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q17",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A capacidade de fazer inferências é uma das qualidades de quem realiza a compreensão de um texto. Entre as opções abaixo, assinale aquela que mostra uma inferência adequada do texto publicitário anterior.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "“Nesta empresa aérea, só o avião recebe mais atenção do que você” / a segurança é a prioridade da empresa.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "“Doces da Vovó. O que é bom se repete.” / a criatividade é a marca dos produtos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "“Leia mais: o mundo se amplia.” / a leitura motiva a realização de viagens.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "“Sabão Omo: lava mais branco;” / o sabão é especial para roupas brancas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "“A França sabe o que faz: compre um Peugeot!” / a indústria francesa de automóveis coloca a estética em primeiro lugar.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q18",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Mila Carlos Heitor Cony “Era pouco maior do que minha mão: por isso eu precisei das duas para segurá-la, 13 anos atrás. E, como eu não tinha muito jeito, encostei-a ao peito para que ela não caísse, simples apoio nessa primeira vez. Gostei desse calor e acredito que ela também. Dias depois, quando abriu os olhinhos, olhou-me fundamente: escolheu-me para dono. Pior: me aceitou. Foram 13 anos de chamego e encanto. Dormimos muitas noites juntos, a patinha dela em cima do meu ombro. Tinha medo de vento. O que fazer contra o vento?” Muitos teóricos fazem a distinção entre interpretação de texto – a apreensão dos significados – e a compreensão de texto – a percepção dos processos produtores de significação. Sobre o pequeno texto acima, fizeram-se cinco perguntas; assinale aquela que diz respeito à compreensão e não à interpretação.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Qual o personagem central desse fragmento de crônica?",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O bichinho referido no texto era cão ou gato?",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Que inferência podemos tirar de “nessa primeira vez!?",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "De que modo o autor do texto alude à morte?",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Como foi a relação entre animal e dono?",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q19",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Um aspecto importante da compreensão de textos é o aprendizado do vocabulário. Muitas frases da imprensa mostram deficiências vocabulares, empregando palavras que não são semanticamente adequadas. Assinale a frase em que a palavra ou expressão sublinhada mostra adequação em seu emprego.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O time do Flamengo mostra mudanças em sua escalação para hoje: Pedro está escalado em detrimento de Gabigol.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Os pagamentos serão efetuados por transferência bancária, salvo indicação em contrário, logo que o contribuinte tenha recepcionado o pedido e manifestado seu acordo.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Os jornais noticiaram o fato escabroso e a polícia interceptou a luta absurda dos galos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "As feridas resultantes do acidente residiam na região torácica direita, com fratura de algumas costelas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O silêncio foi rompido às 5h da tarde, quando simpatizantes do partido prorromperam em aplausos em face da chegada do presidente.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q20",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“A ciência cognitiva da leitura afirma que, ao contrário do que supõem certas teorias, a aprendizagem da leitura e da escrita não é natural nem espontânea. Não se aprende a ler como se aprende a falar. A leitura e a escrita precisam ser ensinadas de modo explícito e sistemático, evidência que afeta diretamente a pessoa que ensina (DEHAENE, 2011). Por isso os professores também estão entre os principais beneficiados desse ramo da ciência”. Sobre a prática de leitura, assinale a afirmação inadequada.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A leitura se restringe ao texto escrito, excluindo imagens estáticas (foto, pintura, desenho, ilustração, infográfico etc.) ou em movimento (filmes, vídeos etc.) e som (áudios e música), que circulam em meios impressos ou digitais.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "As práticas de leitura devem ser realizadas de modo a ajudar os alunos a desenvolver habilidades de compreensão, interpretação e análise de textos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "As práticas de leitura devem ajudar a melhorar o vocabulário, a gramática e a escrita dos alunos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A leitura deve ser praticada de modo a ajudar os alunos a desenvolver habilidades de pensamento crítico e a expandir seus horizontes culturais.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Os resultados de boas práticas de leitura podem ser medidos pela melhora nas habilidades de comunicação, de pensamento crítico e de compreensão do mundo ao seu redor.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q21",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O ensino da Língua Portuguesa, na abordagem discursiva, é feito por meio de gêneros textuais. Entre os textos a seguir, assinale aquele que se filia predominantemente ao texto descritivo.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Não deixe para amanhã o que pode fazer hoje.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Amai-vos uns aos outros como eu vos amei!",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Amor é fogo que arde sem se ver.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Alma minha gentil que te partiste / tão cedo desta vida...",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Minha terra tem palmeiras onde canta o sabiá...",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q22",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe o seguinte fragmento de texto narrativo, um dos mais presentes na vida e em sala de aula: “Quando o carro parou diante do restaurante, dele saltaram três pessoas, que se dirigiram à entrada do estabelecimento, enquanto o chofer se encarregava de estacionar o veículo.” Sobre esse segmento, assinale a afirmação que não é pertinente.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A sucessão cronológica é estabelecida pela sucessão de formas verbais no pretérito perfeito: parou, saltaram e dirigiram.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A mesma sucessão também é estabelecida por conectores como “enquanto”.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A última frase do texto se filia aos textos descritivos, como mostra a mudança de tempo verbal.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Palavras como “dele” e “que” mostram coesão com termos anteriormente referidos.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A fim de evitar-se a repetição de palavras idênticas, empregou-se o hiperônimo “estabelecimento”.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q23",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "As opções a seguir mostram descritores presentes na matriz de referência de matemática do SAEB para o 5º ano do Ensino Fundamental em relação ao tema “Espaço e Forma”, à exceção de um. Assinale-o.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Identificar propriedades comuns e diferenças entre figuras bidimensionais pelo número de lados, pelos tipos de ângulos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Reconhecer e utilizar características do sistema de numeração decimal tais como agrupamentos e trocas na base 10 e princípio de valor posicional.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro, da área em ampliação e/ou redução de figuras poligonais usando malhas quadriculadas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q24",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com as Tendências em Educação Matemática, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) A Modelagem Matemática é uma área de pesquisa que estuda a simulação de sistemas reais, modelando-os matematicamente, a fim de prever o comportamento destes em campos de estudo como física, química, engenharia, biologia, geografia e economia, inclusive os abordando em contextos de ensino aprendizagem. ( ) O pesquisador Ole Skovsmose é reconhecido como o criador da Etnomatemática, tendência em Educação Matemática que reconhece a Matemática nos diferentes contextos sociais, econômicos e culturais. ( ) A Educação Matemática Crítica compreende que discussões sociais, políticas, culturais e éticas devem fazer parte das preocupações da matemática e da Educação Matemática. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F – F – V.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V – F – V.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "V – V – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q25",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Não consigo entender por que razão a calculadora ainda não se incorporou integralmente à matemática escolar. Alguns admitem o uso das calculadoras, mas... E por conta desse “mas” vem as restrições, todas baseadas em ideias falsas, verdadeiros mitos na Educação Matemática. A incorporação de toda a tecnologia disponível no mundo de hoje é essencial para tornar a Matemática uma ciência de hoje.” Fonte: POR QUE SE ENSINA MATEMÁTICA?, por Ubiratan D´Ambrosio, 1995. Ubiratan D’Ambrosio, ao realizar o comentário destacado acima, compreende a calculadora como",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "um recurso didático para o ensino de Matemática.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "um instrumento dispensável em aulas de Matemática.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "um verdadeiro mito no ensino de Matemática nas escolas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "uma ferramenta essencial apenas para a Matemática não escolar.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "uma forma de incorporar ideias falsas no ensino de Matemática.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q26",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe a tirinha da personagem Mafalda, a seguir.\n\nFonte: QUINO. Toda Mafalda. São Paulo: Martins Fontes, 2008. Considerando a Matriz de referência de Matemática do SAEB - BNCC para o 5º ano, a seguinte habilidade inclui a ação realizada pela personagem Mafalda:",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q26-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "5M2.4 – Resolver problemas que envolvam área de figuras planas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "5M2.3 – Resolver problemas que envolvam perímetro de figuras planas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "5M1.4 – Reconhecer volume como grandeza associada a sólidos geométricos ou medir volumes por meio de empilhamento de cubos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "5M1.3 – Medir ou comparar perímetro ou área de figuras planas desenhadas em malha quadriculada.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "5M1.2 – Estimar/inferir medida de comprimento, capacidade ou massa de objetos, utilizando unidades de medida convencionais ou não; ou medir comprimento, capacidade ou massa de objetos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q27",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Base Nacional Comum Curricular (BNCC) apresenta especificações para a abordagem matemática nos anos iniciais do Ensino Fundamental. Uma delas é a que figura no trecho a seguir: “Nessa fase, as habilidades matemáticas que os alunos devem desenvolver não podem ficar restritas à aprendizagem dos algoritmos das chamadas “quatro operações”, apesar de sua importância.” Fonte: http://basenacionalcomum.mec.gov.br /images/BNCC_EI_EF_110518_versaofinal_site.pdf De acordo com a BNCC e em complemento ao trecho acima, o ensino de cálculo das “quatro operações” nessa fase da escolarização, deve",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "desenvolver, prioritariamente, habilidades não matemáticas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "estimular a competição através de jogos e brincadeiras com o cálculo.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "desenvolver e aprofundar as habilidades de cálculo no sistema de numeração romano.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "estimular a decoreba de resultados de algumas operações, como os da tabuada.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "estimular a realização de cálculos mentais, a fazer estimativas e a usar a calculadora.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q28",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Falar na possibilidade de uma tendência de educação matemática histórico-cultural, no contexto educacional e científico brasileiro, requer que expressemos, inicialmente, alguns enfrentamentos e justificativas para assim admiti-la. Para tanto, elucidamos a desconsideração, no contexto acadêmico e científico da educação matemática, para tal premência. Uma delas nos reporta à Coleção “Tendências em Educação Matemática”, da Editora Autêntica, [...] que não traz qualquer volume com a denominação explícita de histórico-cultural.” Fonte: Damazio, Ademir & Rosa, Josélia. (2013). Educação matemática: possibilidades de uma tendência histórico-cultural. Revista Espaço Pedagógico. 20. 10.5335/rep.2013.3506. O trecho acima, presente em artigo científico, destaca que a educação matemática histórico-cultural é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "considerada apenas como um volume de uma coleção de livros.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "desconsiderada como tendência na área de Educação Matemática.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "uma tendência presente e reconhecida na área de Educação Matemática.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "admitida no contexto educacional como uma possível abordagem no ensino de Matemática.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "usada como justificativa para enfrentamentos existentes entre grupos antagônicos na área de Educação Matemática.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q29",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Podemos dizer que a realização de uma investigação matemática envolve quatro momentos principais. O primeiro abrange o reconhecimento da situação, a sua exploração preliminar e a formulação de questões. O segundo momento refere-se ao processo de formulação de conjecturas. O terceiro momento inclui a realização de testes e o eventual refinamento das conjecturas. E, finalmente, o último diz respeito à argumentação, à demonstração e avaliação do trabalho realizado.” Fonte: PONTE, J.P.; BROCARDO, J.; OLIVEIRA, H. Investigações Matemáticas na sala de Aula. (1. ed.). Belo Horizonte: Autêntica, 2013 Cada um dos momentos citados no trecho acima inclui atividades relacionadas. Correlacione cada momento descrito na coluna à esquerda com uma atividade descrita à direta. ( ) Justificar uma conjectura 1) 1º momento ( ) Reconhecer uma situação 2) 2º momento problemática 3) 3º momento ( ) Refinar uma conjectura 4) 4º momento ( ) Organizar dados Assinale a opção que apresenta a correlação correta, na ordem dada.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "2 – 4 – 1 – 3",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "3 – 1 – 4 – 2",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "3 – 4 – 2 – 1",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "4 – 1 – 3 – 2",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "4 – 2 – 3 – 1",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q30",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“No ensino de Matemática, as imagens de satélite e fotografias aéreas podem ser utilizadas como recurso para a compreensão de conceitos, como os de área, proporção e formas geométricas, através da análise e compreensão entre os elementos constitutivos de uma paisagem tais como plantações, estradas, serras, rios e cidades. Os produtos de sensoriamento remoto podem ser utilizados como recurso à compreensão e resolução de problemas reais/concretos, como por exemplo calcular a área desmatada de uma floresta e a proporção deste impacto para a população local e circunvizinha, utilizando diferentes escalas.” Fonte: http://www.dsr.inpe.br/DSR/educacao/uso-escolar-sensoriamentoremoto/material-didatico-anos-anteriores/arquivos/capitulo_12.pdf O trecho acima encontra-se no material didático do curso “Uso Escolar do Sensoriamento Remoto para Estudo do Meio Ambiente”, promovido pelo Instituto Nacional de Pesquisas Espaciais (INPE), instituição federal localizada na cidade de São José dos Campos – SP, e sugere uma ação pedagógica que pode relacionar as disciplinas de matemática e geografia. De acordo com os pressupostos e recomendações dos documentos oficiais para os anos iniciais do Ensino Fundamental, a relação estabelecida pelas disciplinas em contextos como este deve ser de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "oposição.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "hierarquia.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "dependência.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "independência.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "interdisciplinaridade.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q31",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma estudante do Ensino Fundamental resolveu fazer uma pizza, receita de sua avó. Quando foi retirar a pizza pronta do forno quente, sentiu sua pulseira de prata aquecer muito a sua pele. Intrigada, perguntou, no dia seguinte, a sua professora de Ciências, o porquê desse fenômeno. A professora da menina explicou que a pulseira esquentou a pele da aluna porque os metais",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "são ótimos condutores térmicos, conduzindo o calor mais facilmente para a pele da menina que o ar, sendo esse um exemplo de fenômeno físico.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "têm densidade elevada, fazendo com que retenham o calor em si e não o disperse ao seu redor, sendo esse um exemplo de fenômeno físico.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "são bons condutores térmicos, conduzindo o calor mais facilmente para a pele da menina que o ar, sendo esse um exemplo de fenômeno químico.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "têm pouca densidade, fazendo com que não retenham o calor em si e o disperse ao seu redor, sendo esse um exemplo de fenômeno químico.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "são materiais dúcteis e, por isso, não retêm o calor, passando-o a pele da menina, sendo esse um exemplo de fenômeno físico.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q32",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "São José dos Campos está distribuído em dois biomas: a Mata Atlântica e o Cerrado. Ambos são áreas com diversidade ecológica alta e em risco de extinção, devido à perda de território pela ocupação humana. (Página da Prefeitura de São José dos Campos, 24/11/2021) O Cerrado é o segundo maior bioma da América do Sul, nele encontram-se as nascentes das três maiores bacias hidrográficas desse continente, o que resulta em um elevado potencial aquífero e favorece a sua biodiversidade. Com relação ao Cerrado, suas características e biodiversidade, analise os itens a seguir: I. As espécies vegetais típicas desse bioma apresentam adaptações ao ambiente, como raízes superficiais, já que o solo é muito compacto. II. Na estação seca, a vegetação pode queimar espontaneamente, sendo que algumas espécies vegetais dependem do fogo para a germinação. III. Entre os animais que ocorrem no Cerrado, estão o tatucanastra, o sagui, o lobo-guará, o cachorro-vinagre e a ema. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "II e III, apenas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q33",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Desde que Copérnico teorizou que a Terra girava em torno do Sol, aprendemos que nada no universo está parado. Não apenas a Terra gira em torno de si mesma, como ao redor do Sol e o próprio Sol, no centro da Via Láctea, também se move. (Jornal da USP, 19/05/2017) Com relação à Terra, ao Sol e à Lua e seus respectivos movimentos e interações, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V). ( ) Durante o inverno, os objetos iluminados pelo Sol ao meio-dia têm as sombras mais curtas se comparadas àquelas do verão, pois a trajetória aparente que o Sol descreve no céu é mais alta que no verão. ( ) Os eclipses lunares ocorrem sempre durante a fase de Lua cheia. No entanto, não ocorrem eclipses a cada ocorrência de Lua cheia. ( ) Como os movimentos da Lua em torno da Terra e de rotação da Lua em torno de seu eixo têm a mesma duração, a face da Lua que vemos da Terra é sempre a mesma. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F – F – V.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "F – F – F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "F – V – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q34",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Dados do governo federal mostram que o volume de chuvas em parte do Norte e Nordeste é o menor já registrado desde 1980. A falta de chuvas agrava a situação dos rios da região, que enfrentam uma seca persistente, com consequências como desabastecimento de comida e água e prejuízos à navegação. O cenário tem relação com o El Niño atípico e com o aquecimento global. (https://g1.globo.com/meio-ambiente/noticia/2023/10/04/. Adaptado) Com relação ao fenômeno do aquecimento global, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O efeito estufa é uma consequência do aquecimento global, no qual certos gases presentes na atmosfera terrestre aumentam a retenção de calor no planeta. ( ) A substituição de combustíveis fósseis por fontes de energia renováveis, como o carvão vegetal e o gás natural, podem contribuir para reduzir o aquecimento global, já que não emitem gases poluentes. ( ) O aquecimento global pode alterar o ciclo da água, causando maior evaporação, interferindo na formação de nuvens e no regime de chuvas de uma região. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F – V – V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V – F – F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "F – F – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q35",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Um objeto opaco é percebido como vermelho porque, ao ser iluminado pela luz branca, esse objeto",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "reflete a maior parte da luz de cor vermelha.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "produz principalmente luz de cor vermelha.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "absorve a maior parte da luz de cor vermelha.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "reflete todas as cores, exceto a vermelha.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "emite todas as cores, exceto a vermelha.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q36",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O sistema genital feminino produz os gametas (óvulos) e também alguns hormônios que regulam o surgimento de características secundárias e o ciclo menstrual.\n\nSobre o sistema genital feminino, representado acima, é correto afirmar que",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q36-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "o encontro dos gametas ocorre em 1.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a menstruação é a descamação do tecido que reveste 4.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a fecundação ocorre no órgão 3.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a nidação ocorre em 4.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a produção do hormônio folículo estimulante (FSH) ocorre em 2.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q37",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Disponível em: http://www.acaricaturadobrasil.com.br Acesso: 28 set. 2023 O cartum apresenta um problema ligado à proliferação de situações de desigualdade no mundo moderno originado pela",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q37-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "exclusão digital.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "uberização laboral.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "marginalização social.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "desemprego conjuntural.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "segregação socioespacial.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q38",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Olhando a distribuição geográfica do Brasil e sua realidade etnográfica, percebe-se que não existe uma única cultura branca e uma única cultura negra e que regionalmente podemos distinguir diversas culturas no Brasil. MUNANGA, Kabengele. Uma abordagem conceitual das noções de raça, racismo, identidade e etnia. 2003. Disponível em <https://www.geledes.org.br/wpcontent/uploads/2014/04/Uma-abordagem-conceitual-das-nocoes-de-raca-racismodentidade-e-etnia.pdf Acesso em 24 set 2023. Avalie se a afirmativa acima está associada: I. ao processo de constituição da identidade nacional, que unifica critérios de identificação e uniformiza o conceito de cidadania brasileira; II. aos aspectos da diversidade cultural, decorrentes da grande extensão territorial do país e das diversas origens dos grupos populacionais; III. à noção de pertencimento, que é definida pela experiência de envolvimento pessoal com grupos e comunidades, quando o indivíduo é parte integrada de algo maior. Está correto o que se afirma em:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q39",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Disponível em: http://antigavaledoparaiba.blogspot.com/ Acesso: 05 out 2023\n\nDisponível em: http://antigavaledoparaiba.blogspot.com/ Acesso: 05 out 2023 Avalie se o recurso pedagógico de comparação de imagens, como as apresentadas acima, permite I. identificar mudanças e permanências nas funções urbanas. II. reconhecer avanços tecnológicos nos processos construtivos da cidade. III. indicar a importância do avanço dos sistemas técnicos na mobilidade de pessoas, serviços e mercadorias. Está correto o que se afirma em:",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q39-0.png",
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q39-1.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q40",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Compreender a alfabetização cartográfica é de suma importância enquanto processo de aprendizagem da Cartografia ora como língua, ora como linguagem. É a inteligência espacial e estratégica que permite ao sujeito ler o espaço e pensar a sua Geografia. REIS, Isabella Cavalcanti. A cartografia escolar: uma análise dos métodos e abordagens de ensino e sua deficiência na formação de professores. 4º Encontro Nacional de Prática de Ensino de Geografia Políticas, Linguagens e Trajetórias Universidade Estadual de Campinas, 29 de junho a 4 de julho de 2019. Ateliê de Pesquisas e Práticas em Ensino de Geografia. ISBN 978-85-85369-24-8 A partir do tipo de alfabetização apresentada e de sua importância para o ensino da Geografia, correlacione os itens a seguir a suas imagens:\n\n( )\n\nRecife (PE)\n\n( )\n\nI. Imagem de satélite\n\nII. Planta pictórica Recife (PE)\n\nIII. Planta\n\nIV. Croqui cartográfico\n\n( )\n\nRecife (PE)\n\n( )\n\nRecife (PE) As imagens correspondem respectivamente a",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q40-0.png",
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q40-1.png",
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q40-2.png",
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q40-3.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "IV – II – I – III.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III – I – II – IV.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "II – IV – I – III.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "III – II – I – IV.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "IV – II – III – I.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q41",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Disponível em: https://g1.globo.com/VCnoG1/0,,MUL1109813-8491,00.html. Acesso: 29 ser 2023. A análise da foto permite verificar um problema, ainda atual no Brasil, referente às relações laborais. Esse problema está relacionado a",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-sjc-2023-prof1/q41-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "oferta de baixos salários.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "escassa oferta de refeição.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "ausência direitos trabalhistas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "baixa oferta de descanso remunerado.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "ausência de equipamentos de proteção.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q42",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "PIB do transporte cresce 1,2% no primeiro trimestre de 2023 A economia brasileira é altamente dependente do transporte rodoviário. Cerca de 65% do transporte de cargas do Brasil passa por rodovias, segundo o Relatório Executivo do Plano Nacional de Logística 2025. Nas duas últimas décadas, o governo federal realizou investimentos descontinuados na malha ferroviária e no transporte aquaviário. Entretanto, não foram suficientes para reverter essa tendência de concentração no transporte rodoviário. Nas cidades o ônibus e o automóvel também são o principal meio de transporte em todo país. Disponível em: https://summitmobilidade.estadao.com.br/guia-do-transporteurbano/a-dependencia-do-transporte-rodoviario-no-brasil/. Acesso: 28 set. 2023. O comprometimento ambiental que alavanca esforços para a diminuição do tipo de dependência presente no texto é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a poluição atmosférica.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "o desmoronamento de terra.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a redução da cobertura florestal.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a degradação dos cursos de água.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "o custo elevado do frete dos produtos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q43",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Para este grupo de professores, os povos indígenas só existiram, de fato, nos anos iniciais da colonização. Ou seja, a identidade dos povos originários nos dias atuais é negada, já que não indígenas não observam traços de ‘índios puros’ nas referidas populações. Assim, os professores só vão restringir os estudos a este recorte de tempo histórico: ‘quando eram índios mesmos’. Num outro extremo, a percepção geral dos indígenas é de ‘seres genéricos’, sem identidade étnica de povos e tribos, ou de exóticos e estrangeiros em seu próprio país.” (MAGNO, Danielle. Relato crítico: a escola e a educação para (e com) a diversidade cultural. In: In: PIMENTA, Angelise Nadal e MENEZES, Paula Mendonça. Firmando o pé no território.: temática indígena em escolas. Rio de Janeiro: Pachamama, 2020. p. 200) Com base no texto, é correto afirmar que o grupo de professores referido tem uma concepção de História predominantemente",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "crítica.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "eurocêntrica.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "decolonial.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "marxista.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "economicista.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q44",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Apesar do multiculturalismo estar atualmente em foco em nossa sociedade, especialmente na educação, não há, nem de longe, discussões práticas suficientes acerca de como o contexto da sala de aula pode ser transformado de modo a fazer do aprendizado uma experiência de inclusão. Para que o esforço de respeitar e honrar a realidade social e a experiência de grupos não brancos possa se refletir num processo pedagógico, nós, como professores - em todos os níveis, do ensino fundamental à universidade -, temos de reconhecer que nosso estilo de ensino tem de mudar. Vamos encarar a realidade: a maioria de nós frequentamos escolas onde o estilo de ensino refletia a noção de uma única norma de pensamento e experiência, a qual éramos encorajados a crer que fosse universal. Isso vale tanto para os professores não brancos quanto para os brancos. A maioria de nós aprendemos a ensinar imitando esse modelo. Como consequência, muitos professores se perturbam com as implicações políticas de uma educação multicultural, pois têm medo de perder o controle da turma caso não haja um modo único de abordar um tema, mas sim modos múltiplos e referências múltiplas.” (HOOKS, Bell. Ensinando a transgredir. São Paulo: WMF Martins Fontes, 2017. p. 51) Tendo como referência a reflexão da autora sobre os desafios impostos ao professor pelo contexto de sala de aula, um professor de História que pretenda romper com práticas sedimentadas no tempo deve",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "propor uma abordagem do conhecimento histórico fundamentada na defesa da neutralidade científica e objetividade do conhecimento histórico.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "criar um ambiente de trabalho que evite o tratamento de temas sensíveis que possam gerar um ambiente de conflitos avesso ao trabalho pedagógico.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "propor uma abordagem historiográfica que exclua conteúdos relacionados às experiências de vida social dos alunos em seu tempo presente.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "incluir no programa de História temas e questões relacionadas ao debate antirracista e aos direitos dos povos originários.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "propor uma abordagem historiográfica que enfatize as datas cívicas como caminho válido para a construção da coesão do grupo.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q45",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Como qualquer outra pesquisa praticada com intenção de trazer um conhecimento que vá além do senso comum, a pesquisa histórica deve ser precedida do surgimento de um tema, mas também de um projeto, ao menos um esboço do procedimento para abordá-lo. O historiador tem de estabelecer um ‘desenho’ ou um itinerário de maneira explícita, que sirva de guia para seu trabalho e de orientação na busca de conclusões sobre um objeto histórico bem definido. Todas as pesquisas sociais possuem um certo desenho, uma planificação, o que se consegue em um processo que as metodologias próprias de cada disciplina procuram clarificar.” (ARÓSTEGUI, Julio. A pesquisas histórica: teoria e método. Bauru, SP:EDUSC, 2006. p. 468). Para a realização da operação historiográfica, é necessário respeitar um conjunto de regras e normas de pesquisa, considerando que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "os documentos oficiais devem ser tratados como o tipo de fonte adequada à elaboração de uma escrita histórica objetiva.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a ampliação do conceito de fonte exige do historiador um tratamento metodológico específico a natureza de cada fonte.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "as fontes seriais possibilitam ao historiador alcançar o objetivo de construção de um conhecimento científico neutro.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "o uso das fontes testemunhais torna a narrativa histórica desprovida de cientificidade e rigor metodológico.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "as fontes são recursos privilegiados para coleta de dados objetivos, o que torna possível ao historiador abdicar de análise das fontes.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q47",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Mesmo que a história preserve seu caráter singular, existem estratos com diferentes tipos de mudança. Eles precisam ser teoricamente distinguidos para que a singularidade e a perduração possam ser medidas. Mas quando dizemos que condições geográficas, institucionais, jurídicas ou aquelas ligadas à mentalidade perduram, somos forçados a lhes conferir um caráter de repetição na execução de decurso temporais diacrônicos. A carta que recebo às 9 h da manhã pode conter uma mensagem agradável ou triste, que não pode ser superada nem ultrapassada. Mas a entrega do correio às 9h da manhã se realiza dia após dia. Por trás disso está uma organização cuja estabilidade reside na repetição de regras estabelecidas e cuja reserva financeira vem da receita postal estabelecida no orçamento.” (KOSELLECK, Reinhart. Estratos do tempo: estudos sobre a História. Rio de Janeiro- PUC: Contraponto. 2006. p. 193) Ao analisar o texto, a concepção de tempo para o autor é fundamentada na ideia de tempo",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "cronológico.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "único e linear.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "acontecimental e repetitivo.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "subjetivo.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "cíclico.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q48",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“As histórias importam. Muitas histórias importam. As histórias foram usadas para espoliar e caluniar, mas também podem ser usadas para empoderar e humanizar. Elas podem despedaçar a dignidade de um povo, mas também podem reparar essa dignidade despedaçada. A escritora americana Alice Walker escreveu sobre seus parentes do sul que haviam se mudado para o norte quando apresentou a eles um livro sobre a vida que haviam deixado para trás: ‘ficaram sentados, lendo eles próprios o livro, me ouvindo ler o livro, e uma espécie de paraíso foi reavido’. Eu gostaria de terminar com esta ideia: quando rejeitamos a história única, quando percebemos que nunca existe uma história única sobre o lugar nenhum, reavemos uma espécie de paraíso.” (ADICHIE, Chimamanda, Ngozi. O perigo da História única. São Paulo: Companhia das Letras, 2009. p. 32-33) Com base no texto, a autora propõe um tipo de história que se fundamente no respeito",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "à diversidade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "à universalidade.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "à objetividade.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "à racionalidade.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "ao silenciamento.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q49",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase a seguir que não segue integralmente os parâmetros da língua escrita, pois nela há vestígios de oralidade.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Não tem nada que se possa fazer diante de uma guerra tão inesperada.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Muitas são as possibilidades de choque entre os diversos partidos políticos nas próximas eleições.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O campeonato brasileiro de futebol traz sempre muitas emoções, sobretudo nos jogos que envolvem os líderes.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O Serviço de Meteorologia anunciou tempo chuvoso para toda a próxima semana.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Nos feriados prolongados, as pequenas cidades interioranas recebem muitos visitantes.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q50",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O Modernismo introduziu na literatura outras variantes de linguagem além da norma culta tradicional. Assinale a frase abaixo que se mostra inteiramente tradicional.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Me entregaram a encomenda às pressas, quando já não a esperava mais.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Elas tinham se retirado antes mesmo de o homenageado fazer o seu discurso.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Para mim, realizar toda a tarefa foi um enorme sacrifício.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Os policiais encontraram ele escondido entre as latas de lixo no estacionamento.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Os convidados chegaram no teatro com mais de duas horas de atraso.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q51",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a observação inadequada em relação ao que se chama “roda de leitura”.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O principal objetivo da roda de leitura em sala de aula é “divertir”, estimulando a imaginação dos alunos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Os livros lidos devem ser da escolha dos próprios alunos, respeitando seus gostos e sua faixa etária.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A leitura para crianças pode ser um poderoso remédio. Feita a escolha certa de acordo com cada faixa etária, atingimos forças poderosas de transformação e superação nos pequenos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Na roda de leitura as diversas formas de narrativa coligadas com os vários roteiros e elementos de apoio, atuarão como antídoto contra distúrbios morais, psicológicos, emotivos e físicos.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A roda de leitura propicia a oportunidade de educar, instruir, desenvolver a inteligência, usar como ponto de partida para ensinar algum conteúdo programático ou mesmo como um dos instrumentos para tentar entender o que se passa com os alunos no campo pessoal.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q52",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase abaixo em que o elemento sublinhado não mostra coesão formal com nenhum termo anterior.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O homem só elogia aquilo que é capaz de fazer.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Aquele ali julga-se Kant porque o traduziu.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O melhor remédio contra as ofensas é desprezá-las.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O homem sereno procura serenidade para si.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A tradução, na melhor dessas hipóteses, é um eco.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q53",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“O texto didático é um gênero textual com objetivos pedagógicos. É disposto de maneira que todos os leitores tenham a mesma conclusão. Por este motivo, é considerado um texto utilitário. A construção de um texto didático é feita de maneira conceitual, primando pela necessidade do interlocutor de compreender o assunto exposto com base.” Tendo em vista o texto didático, a linguagem utilizada em sua produção deve objetivar",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a estética e a simplicidade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a organização e a simplicidade.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a ordem e a estética.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a precisão e a clareza.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a organização e a oralidade.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q54",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase em que o elemento sintático sublinhado corresponde a um complemento e não a um adjunto.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A ciência é a inteligência do mundo.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O problema dos especialistas é que eles pensam sempre nas mesmas coisas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A solidão é o destino de todos os homens.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A capacidade de viver só é uma arte a ser conquistada.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O sono é a imagem da morte.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q55",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Considere as seguintes características de dois números naturais:  os dois números possuem 3 algarismos cada;  os 6 algarismos registrados são diferentes entre si;  a soma dos dois números naturais é a maior possível. Essa soma é igual a",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "1641.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "1839.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "1974.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "1997.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "1998.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q56",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A SP-99, conhecida como Rodovia dos Tamoios, é uma rodovia do Estado de São Paulo que faz a ligação entre as cidades de São José dos Campos e Caraguatatuba. Em relação ao número natural 99, presente na identificação da rodovia, é correto afirmar que, nesse caso, sua principal função é a de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "quantificar.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "comparar.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "codificar.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "ordenar.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "medir.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q58",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No dia 12 de junho de 2023, o portal de notícias Folha de S. Paulo apresentou uma reportagem com o seguinte título: “Brasil desmatou 5200 campos de futebol por dia em 2022, diz relatório”. Fonte: https://www1.folha.uol.com.br/ambiente/2023/06/brasil-desmatou-5200campos-de-futebol-por-dia-em-2022-diz-relatorio.shtml Considerando o título da reportagem, é correto afirmar que, em relação à área desmatada e ao tempo, foram utilizadas",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "medidas padronizadas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "medidas não padronizadas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "medidas do Sistema Internacional de Unidades.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "medida padronizada e medida não padronizada, respectivamente.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "medida não padronizada e medida padronizada, respectivamente.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q59",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Considere o quadro a seguir, que apresenta informações de 100 pessoas entrevistadas em dois bairros da cidade de São José dos Campos quanto ao conhecimento delas em relação ao Instituto Tecnológico da Aeronáutica (ITA), localizado na cidade.\n\nBairro A Bairro B Total Conhece o ITA 24 20 44 Não conhece o ITA 36 20 56 Total 60 40 100\n\nEscolhida uma das pessoas entrevistadas ao acaso, a probabilidade de essa pessoa ser do Bairro B, sabendo que ela conhece o ITA, é de 1",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "5 2",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "5 11",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "25 5",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "11 6",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "11",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-sjc-2023-prof1-q60",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O número y de pessoas presentes em uma festa da cidade varia de acordo com o preço do ingresso cobrado x, de acordo com a expressão algébrica y = 10000 – 450x. Sabe-se que o valor dos gastos com a festa é de R$ 5000,00, independentemente da quantidade de pessoas presentes. A expressão algébrica que representa o lucro L em função do preço do ingresso cobrado x é:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "L(x) = – 450x2 + 10000x – 5000",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "L(x) = – 450x2 + 10000x + 5000",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "L(x) = 450x2 – 10000x – 5000",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "L(x) = – 450x + 5000",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "L(x) = 450x – 5000",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    }
+  ]
+}
