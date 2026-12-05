@@ -1,0 +1,3473 @@
+{
+  "schemaVersion": 1,
+  "packageId": "fgv-jaboatao-2023-prof1",
+  "institutionId": "fgv",
+  "examId": "fgv-peb1",
+  "editionId": "fgv-jaboatao-2023-prof1",
+  "questions": [
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O Referencial Curricular Municipal de Jaboatão dos Guararapes (RCMJG) adota uma concepção acerca da função do professor que está baseada no pensamento de Paulo Freire. Segundo esta concepção, o professor é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "um preparador dos alunos para a adequação social.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "o detentor dos conhecimentos que serão transferidos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "um recreador dedicado a propor jogos e brincadeiras.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "o responsável por exercer autoridade em sala de aula.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "um sujeito que aprende no momento em que ensina.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q2",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo a concepção da Psicogênese da Língua Escrita, de Ferreiro e Teberosky, todas as crianças desenvolvem hipóteses semelhantes sobre o funcionamento da escrita alfabética na medida em que têm contato e ganham familiaridade. Essas hipóteses são, na ordem,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "pré-silábica, silábica e alfabética.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "fônica, silábica e alfabética.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "fônica, alfabética e global.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "silábica, alfabética e global.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "pré-silábica, silábica e fônica.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q3",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O Referencial Curricular Municipal de Jaboatão dos Guararapes (RCMJG) apresenta concepções e normas relativas aos processos de avaliação, a serem adotadas ao longo dos anos da Educação Básica. Com relação a este tema, assinale V para a afirmativa verdadeira e F para a falsa. ( ) Ao longo da educação infantil, é necessário vir a conhecer as características pessoais, os interesses e as emoções dos alunos. ( ) Durante o período de alfabetização, é adotada a política de aprovação automática como incentivo ao progresso do aluno. ( ) Nos anos finais do ensino fundamental, os métodos quantitativos devem substituir os instrumentos diversificados. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F – V – V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V – F – F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "F – F – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q4",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O conceito de acessibilidade diz respeito àquelas ações e medidas que dão condições para que todos possam se engajar de forma igualitária, segura e autônoma nas atividades constitutivas da vida social. Segundo o Referencial Curricular Municipal de Jaboatão dos Guararapes (RCMJG), o uso do Sistema Braille na rede de ensino promove a acessibilidade",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "atitudinal.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "digital.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "programática.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "natural.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "comunicacional.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q5",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo o Referencial Curricular Municipal de Jaboatão dos Guararapes (RCMJG), a formação de leitores é uma tarefa que exige o empenho de toda a comunidade escolar, e não apenas de alguns dos professores. As opções a seguir apresentam alguns objetivos da formação de leitores, à exceção de uma. Assinale-a.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Permitir a apropriação do conhecimento, que tem a linguagem escrita como seu instrumento.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Estimular a leitura como uma atividade prazerosa e que contribui para a construção do imaginário.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Desenvolver a leitura como competência rotineira e mecânica capaz de ser avaliada e mensurada.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Propiciar o processo de humanização ao contribuir com a dignidade e possibilidade de participação social.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Possibilitar o acesso a recursos estilísticos, expressivos e estratégias discursivas da língua.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q6",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Relacione cada Campo de Experiência que orienta os processos da Educação Infantil com o exemplo de atividade correspondente. 1. Corpo, gestos e movimentos. 2. Escuta, fala, pensamento e imaginação. 3. Espaços, tempos, quantidades, relações e transformações. 4. Traços, sons, cores e formas. ( ) Um círculo de contação e escuta de histórias ( ) A realização de um concerto na escola. ( ) Uma atividade de construção com blocos de brinquedo. ( ) O uso da quadra para aprendizado de capoeira. Assinale a opção que mostra a relação correta, na ordem apresentada.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "2 – 3 – 1 – 4.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "2 – 1 – 3 – 4.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "1 – 3 – 2 – 4.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "1 – 4 – 3 – 2.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "3 – 4 – 2 – 1.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q7",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A aprendizagem na Educação Infantil tem como referência a concepção sociointeracionista de Vygotsky. Isso significa que a aprendizagem ocorre",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "de maneira singular para cada criança, centrada nos seus processos cognitivos individuais.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a partir da interação da atividade socializante do professor com a posição passiva do aluno.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "por meio das interações entre alunos de mesma faixa etária, sem interferência de adultos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "como aquisição dos conhecimentos sociais comuns por meio da mediação de um parceiro experiente.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "no ambiente escolar, onde os alunos começam a ter a possibilidade de interação social.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q8",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No âmbito da formação de professores, o Referencial Curricular Municipal de Jaboatão dos Guararapes (RCMJG) adota uma concepção de processo permanente e contínuo. Sobre esta concepção, assinale V para a afirmativa verdadeira e F para a falsa. ( ) Cria condições para que os professores sejam capazes de atender a todos os indivíduos de maneira igualitária. ( ) Inclui um processo de reconstrução da identidade pessoal do professor e de reflexão autobiográfica. ( ) Favorece a substituição dos saberes docentes empíricos por conhecimentos teóricos fundamentados. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F – V – V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V – F – F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "F – F – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q9",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo Carla Rinaldi, ao pensarmos a educação, não podemos deixar de considerar aquele elemento considerado o “terceiro educador”. Isso quer dizer que devemos refletir sobre o papel",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "da família.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "do espaço escolar.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "da cultura.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "do material didático.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "do currículo.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q10",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "referencial-curricular",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Educação Especial do município é tratada por intermédio da perspectiva da Educação Inclusiva. Entre as abordagens disponíveis, essa perspectiva é aquela que mais contribui para o desenvolvimento da diferença e da diversidade. Segundo essa perspectiva, a escola deve",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "adequar seus métodos e estratégias às singularidades dos estudantes, sejam eles pessoas com ou sem deficiência.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "se empenhar para que os estudantes com deficiência alcancem o nível dos estudantes sem deficiência.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "acolher os estudantes com deficiência preferencialmente em espaços fora das escolas regulares.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "oferecer aos estudantes com deficiência uma opção ao ensino regular adequada às suas necessidades.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "incluir a todos nos espaços regulares para que haja acolhimento afetivo, mesmo que sem aprendizado.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q11",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No que se refere ao que dispõe o Art. 214 da Constituição Federal, e de acordo com a redação dada pela PEC nº 59/2009, avalie se, entre outros, os itens I a IV completam corretamente o fragmento a seguir. A lei estabelecerá o plano nacional de educação, de duração decenal, com o objetivo de articular o sistema nacional de educação em regime de colaboração e definir diretrizes, objetivos, metas e estratégias de implementação para assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades por meio de ações integradas dos poderes públicos das diferentes esferas federativas que conduzam a I. erradicação do analfabetismo; II. melhoria da qualidade do ensino; III. promoção humanística, científica e tecnológica do País; IV. estabelecimento de meta de aplicação de recursos públicos em educação como valor fixo e independente do produto interno bruto. Estão corretos os itens",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I, II e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I, II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II, III e IV.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q12",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996) vem sofrendo alterações desde então. No que se refere ao seu Art. 3º, que fixa os princípios que deverão servir de base para o ensino, analise os itens a seguir. I. Considera a diversidade étnico-racial (incluído pela Lei nº 12.796/2013). II. Garante o direito à educação e à aprendizagem ao longo da vida (incluído pela Lei nº 13.632/2018). III. Respeita à diversidade humana, linguística, cultural e identitária das pessoas surdas, surdo-cegas e com deficiência auditiva (incluído pela Lei nº 14.191/2021). De acordo com a atual redação da Lei nº 9.394/1996, é correto afirmar que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "somente os princípios I e II foram incluídos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "somente os princípios I e III foram incluídos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "somente os princípios II e III foram incluídos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "nenhum desses princípios foi incluído.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "esses princípios foram todos incluídos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q13",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com o que dispõe a Lei de Diretrizes e Bases da Educação Nacional – Lei nº 9.394/96, acerca dos níveis e das modalidades de educação e ensino, assinale a afirmativa correta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A educação básica é composta por ensino fundamental e ensino médio.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A educação escolar compõe-se de: I - educação básica, formada pela educação infantil, ensino fundamental e ensino médio; e II - educação superior.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A educação básica poderá organizar-se em séries anuais, mas não em períodos semestrais ou ciclos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A carga horária mínima anual será de mil e duzentas horas para o ensino fundamental e para o ensino médio.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O calendário escolar não deverá adequar-se às peculiaridades locais.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q14",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com o Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015), considera-se pessoa com deficiência aquela que tem impedimento",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "de longo prazo de natureza apenas física, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "de curto, médio ou longo prazo de natureza física, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "de médio ou longo prazo de natureza física, mental, intelectual ou sensorial, o qual pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q15",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O Art. 6º da Resolução CNE/CEB nº 5, de 17 de dezembro de 2009, que fixa as Diretrizes Curriculares Nacionais para Educação Infantil, apresenta três categorias de princípios que devem ser respeitados nas propostas pedagógicas de Educação Infantil. Assinale a opção que apresenta corretamente tais categorias.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Éticas, Pedagógicas e Políticas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Estéticas, Pedagógicas e Morais.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Morais, Éticas e Pedagógicas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Estéticas, Éticas e Morais.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Éticas, Estéticas e Políticas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q17",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Sobre o que dispõe o Art. 148 da Lei Orgânica de Jaboatão dos Guararapes acerca das ações pelas quais o município deverá se responsabilizar a fim de efetivar as garantias do Art. 208 da Constituição da República referentes ao dever do Estado com a educação, assinale a afirmativa incorreta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O município deve ofertar o ensino fundamental obrigatório e gratuito, inclusive para os que a ele não tiveram acesso na idade própria.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O município deve ofertar o ensino noturno regular para atender ao estudante trabalhador, assegurada a qualidade pedagógica.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O município deve ofertar o ensino pré-escolar, obrigatório e gratuito às crianças de zero a dois anos e meio nas escolas públicas municipais.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O município deve ofertar obrigatória e gratuitamente bolsas de estudo a serem distribuídas sob critérios definidos em lei.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O município deve ofertar o ensino gratuito e obrigatório, pré- escolar e fundamental aos portadores de deficiência física e/ou mental.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q18",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A respeito do Art. 22 da Resolução nº 04/2010 CNE/CEB, que define Diretrizes Curriculares Nacionais Gerais para a Educação Básica, acerca da Educação Infantil, assinale a afirmativa incorreta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A Educação Infantil tem por objetivo o desenvolvimento integral da criança, em seus aspectos físico, afetivo, psicológico, intelectual, social, complementando a ação da família e da comunidade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Os vínculos de família, dos laços de solidariedade humana e do respeito mútuo em que se assenta a vida social devem iniciar-se na Educação Infantil e sua intensificação deve ocorrer ao longo da Educação Básica.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Os sistemas educativos devem envidar esforços promovendo ações a partir das quais as unidades de Educação Infantil sejam dotadas de condições para acolher as crianças, em estreita relação com a família, com agentes sociais e com a sociedade, prevendo programas e projetos em parceria, formalmente estabelecidos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A gestão da convivência e as situações em que se torna necessária a solução de problemas individuais e coletivos pelas crianças devem ser realizadas em razão da demanda da realidade, sob a coordenação de especialistas da equipe pedagógica.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "As crianças provêm de diferentes e singulares contextos socioculturais, socioeconômicos e étnicos, por isso devem ter a oportunidade de ser acolhidas e respeitadas pela escola e pelos profissionais da educação, com base nos princípios da individualidade, igualdade, liberdade, diversidade e pluralidade.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q19",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Resolução CNE/CEB nº 1, de 28 de maio de 2021, institui Diretrizes Operacionais para a Educação de Jovens e Adultos nos aspectos relativos ao seu alinhamento à Política Nacional de Alfabetização (PNA) e à Base Nacional Comum Curricular (BNCC), e Educação de Jovens e Adultos a Distância. Quanto ao disposto na referida resolução sobre a alfabetização na EJA, assinale a afirmativa incorreta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Além do seu alinhamento à Política Nacional de Alfabetização (PNA) e à Base Nacional Comum Curricular (BNCC), e Educação de Jovens e Adultos a Distância, a resolução elenca dois outros aspectos: a oferta com ênfase na Educação e Aprendizagem ao Longo da Vida e a duração dos cursos com idade mínima para ingresso.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Para os anos iniciais do Ensino Fundamental, que têm como objetivo a alfabetização inicial e uma qualificação profissional inicial, a carga horária será definida pelos sistemas de ensino, devendo assegurar pelo menos 150 (cento e cinquenta) horas para contemplar os componentes essenciais da alfabetização.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Os currículos dos cursos da EJA, independente de segmento e forma de oferta, deverão garantir, na sua parte relativa à formação geral básica, os direitos e objetivos de aprendizagem, expressos em competências e habilidades nos termos da Política Nacional de Alfabetização (PNA) e da BNCC, tendo como ênfase o desenvolvimento dos componentes essenciais para o ensino da leitura e da escrita, assim como das competências gerais e as competências/habilidades relacionadas à Língua Portuguesa, Matemática e Inclusão Digital.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Os sistemas de ensino poderão organizar a EJA Multietapas para ampliação do atendimento da EJA presencial, em situações de baixa demanda que impossibilitem a implementação de um turno para a modalidade; dificuldade de locomoção dos estudantes, como os sujeitos do campo; população de rua; comunidades específicas; refugiados e migrantes egressos de programas de alfabetização em locais de difícil acesso, periferias, entre outros.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O 1º segmento da EJA, correspondente aos Anos Iniciais do Ensino Fundamental, deverá ser ofertado na forma presencial, podendo ser sem articulação com uma qualificação profissional, compreendendo apenas formação geral básica, sendo a carga horária total estabelecida pelos sistemas de ensino, assegurando o tempo mínimo de 150 (cento e cinquenta) horas para contemplar todos os componentes essenciais da alfabetização.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q20",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Não existe uma forma única para o uso dos indicadores da Qualidade na Educação Infantil. Ele é um instrumento flexível que pode ser usado de acordo com a criatividade e a experiência de cada instituição de educação infantil [....] A mobilização da comunidade para participar da avaliação é o primeiro ponto importante no uso dos indicadores. Quanto mais pessoas dos diversos segmentos da comunidade se envolverem em ações para a melhoria da qualidade da instituição de educação infantil, maiores serão os ganhos para as crianças, para a sociedade e para a educação brasileira...” (Indicadores da Qualidade na Educação Infantil (MEC/SEB/2009,p.19). Em relação ao tema, avalie se os seguintes aspectos, entre outros, são fundamentais para a qualidade da instituição de educação infantil: I. o planejamento institucional. II. a multiplicidade de experiências e linguagens. III. a formação dos professores e demais profissionais. IV. a cooperação e troca com as famílias. Estão corretos os itens:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I, II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II, III e IV, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II, III e IV.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q21",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“No jogo financeiro, onde está, afinal, mais do que no jogo econômico, a grande fonte de lucro dos capitalistas, o conhecimento de detalhes técnicos minuciosos e de uma rapidez e segurança de informação, são fatores definitivos de sucesso”. (Millôr Fernandes) Os vocábulos desse texto que pertencem ao campo semântico do dinheiro, são",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "econômico, fonte, lucro e capitalistas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "financeiro, econômico, capitalistas e sucesso.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "financeiro, lucro, capitalistas e fatores.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "financeiro, econômico, lucro e detalhes.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "financeiro, econômico, lucro e capitalistas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q22",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase em que o termo sublinhado indica quantidade e não intensidade.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Para mais informações, dirijam-se à tesouraria.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Os operários ficaram bem cansados com o trabalho feito.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A secretária estava pouco informada sobre o processo.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Meu filho está mais alto do que eu.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O dinheiro é pouco confiável.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q23",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe o texto a seguir: “O tempo imprime sua marca em tudo o que existe. Todos os seres vivos experimentamos os efeitos do tempo ao longo de nossa vida, em nossos corpos e mentes. Cada ser vivo conta com uma história de sua própria espécie, que pode remontar a milhares de anos atrás. A passagem do tempo afeta também a paisagem terrestre. Já sabemos que o tempo é intangível e invisível, mas isso não quer dizer que não o possamos “ver” em quase tudo o que nos rodeia. O tempo fica registrado em um documento, uma fotografia, uma montanha, um edifício, um chapéu, um conto, uma pedra, um fóssil, uma obra de arte. Para liberar os segredos do tempo escondidos em nosso mundo, vale a pena aproximar-se das coisas e perguntar-lhes: – O que o tempo deixou registrado em você?” Sobre a estruturação e o conteúdo desse texto, assinale a afirmativa correta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A tese do texto pode ser resumida na primeira frase do texto.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O tema do texto é a passagem invisível do tempo nas coisas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Os argumentos do texto são apoiados em dados e fatos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O público-alvo do texto são as pessoas idosas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A pergunta final do texto contraria a tese do texto.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q24",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "As opções a seguir apresentam cinco frases cujo tema é o futebol. Assinale a opção em que a frase faz intertextualidade com um ditado popular.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A grande área é o cemitério dos árbitros.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Se concentração ganhasse jogo, o time do presídio era sempre campeão.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Em futebol, o pior cego é o que só vê a bola.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O melhor lugar para se defender é na grande área – do adversário.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O juiz de futebol é o único ladrão que rouba e sai protegido pela polícia.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q25",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-lingua-portuguesa",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase em que o possessivo indica a propriedade material de algo.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Muitas pessoas perdem seu (o) humor meramente por perceber que você não perdeu o seu.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Aceite meu conselho. Eu não o uso mesmo.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Precisando de dinheiro, venda seus pertences.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Os homens amam com seus (os) olhos e as mulheres com seus (os) ouvidos.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Atrás de todo homem bem-sucedido existe uma mulher. E atrás desta, a mulher dele.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q26",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O uso da Etnomatemática é uma tendência contemporânea para o ensino de Matemática. Em relação ao tema, avalie as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) Enquanto perspectiva de ensino, a Etnomatemática não visa à valorização e ao aproveitamento da cultura do povo local, pois afirma que o aprendizado ocorre apenas no contexto de sala de aula, ou seja, ela só considera legítimo o saber que corresponde à Matemática escolar. ( ) A Etnomatemática propõe que o ensino de Matemática considere as experiências vividas pelos alunos fora dos muros da escola. Ressalta, ainda, que tais experiências podem ser ricas em conhecimentos matemáticos informais e que estes, por sua vez, servirão como ponto de partida para o processo de ensino-aprendizagem. ( ) Desvalorizar ou desqualificar a matemática acadêmica não faz parte dos objetivos da Etnomatemática. O que ela propõe é criar interlocução entre os diferentes saberes matemáticos, visando uma aprendizagem crítica e significativa. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F – V – V.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "V – F – V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "V – F – F.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q27",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "As aulas de Matemática podem ser enriquecidas com recursos didáticos que têm, entre seus objetivos, favorecer o direcionamento da atenção dos alunos, auxiliar na compreensão de determinados conceitos, possibilitar o estabelecimento de diferentes relações e dinamizar a aprendizagem. Ao longo da história, vários educadores se destacaram no processo de criação de materiais estruturados especificamente para este fim. Assinale a opção que indica, respectivamente, o material didático criado por Maria Montessori e o material criado por Zoltán Dienes.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Blocos Lógicos e Calculadora.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Réguas de Cuisenaire e Ábaco.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Blocos Lógicos e Material Dourado.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Material Dourado e Blocos Lógicos.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Material Dourado e Ábaco.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q28",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“A Base Nacional Comum Curricular (BNCC) é um documento de caráter normativo que define o conjunto orgânico e progressivo de aprendizagens essenciais que todos os alunos devem desenvolver ao longo das etapas e modalidades da Educação Básica, de modo a que tenham assegurados seus direitos de aprendizagem e desenvolvimento, em conformidade com o que preceitua o Plano Nacional de Educação – PNE”. (BNCC, 2017) Assinale a opção que indica as cinco unidades temáticas propostas pela BNCC para a área de Matemática nos Anos Iniciais do Ensino Fundamental.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Números; Geometria; Espaço e Tempo; Álgebra; Tratamento da Informação.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Operações; Geometria; Grandezas e Medidas; Espaço e Tempo; Tratamento da Informação.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Números; Álgebra; Geometria; Grandezas e Medidas; Probabilidade e Estatística.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Números; Espaço e Forma; Grandezas e Medidas; Álgebra; Probabilidade e Estatística.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Operações; Espaço e Tempo; Grandezas e Medidas; Tratamento da Informação; Probabilidade e Estatística.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q29",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Os processos matemáticos de resolução de problemas, de investigação, de desenvolvimento de projetos e da modelagem podem ser citados como formas privilegiadas da atividade matemática, motivo pelo qual são, ao mesmo tempo, objeto e estratégia para a aprendizagem ao longo de todo o Ensino Fundamental.” (BNCC, 2017, p.268) Visando ao trabalho com a resolução de problemas, em consonância com a BNCC, George Polya (1995) propõe um método composto por diferentes fases. Assinale a opção que apresenta, na sequência correta, as etapas propostas pelo autor para a resolução de problemas.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Compreensão da situação-problema; elaboração de um plano para resolução; execução do plano elaborado; retrospecto ou verificação do resultado encontrado.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Execução de um plano para a resolução do problema, destacando pontos importantes; retrospecto ou verificação do resultado encontrado; estabelecimento de nova estratégia, se necessário.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Compreensão da situação-problema; elaboração de um plano para resolução; realização de cálculos com aplicação de fórmulas e de métodos previamente estabelecidos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Elaboração de um plano para resolução do problema; execução do plano elaborado, identificando números e palavras-chave; realização de cálculos com aplicação de fórmulas, se necessário.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Compreensão da situação-problema; execução de procedimentos para a resolução, identificando números e palavras-chave; análise do que deve ser descoberto.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q30",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ensino-matematica",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Educação Matemática Crítica deve se basear em diálogos e discussões, de modo que a aprendizagem seja conduzida pelo interesse dos alunos. Além desse princípio, a preocupação com os papéis sociais da matemática de acordo com o contexto cultural, a noção de matemática em ação e o conceito de cenários de investigação fazem parte das ideias voltadas para a Educação Matemática Crítica apresentadas pelo seguinte professor e pesquisador:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Jean Piaget.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Gerard Vergnaud.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Ubiratan D’Ambrosio.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Guy Brousseau.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Ole Skovsmose.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q31",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A transdisciplinaridade surge para encarar um desafio da contemporaneidade, quando, por um lado, há cada vez mais especialização dos conhecimentos e, por outro, os problemas da humanidade exigem um olhar global. Quando falamos em abordagem transdisciplinar, tratamos",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "da redução das disciplinas a um mesmo nível regido por uma lógica única.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "do estudo de um mesmo objeto do ponto de vista de múltiplas disciplinas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "da unificação das disciplinas do campo das ciências humanas e das artes.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "do estudo de fenômenos que se situam fora das fronteiras disciplinares.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "da abertura para a transferência de metodologias entre as diversas disciplinas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q32",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“A concepção dialógica de educação não começa quando o educador-educando se encontra com os educando-educadores em uma situação pedagógica, mas antes, quando aquele se pergunta em torno do que vai dialogar com estes. Esta inquietação em torno do conteúdo do diálogo é a inquietação em torno do conteúdo programático da educação.” Adaptado de FREIRE, Paulo. Pedagogia do oprimido. Rio de Janeiro: Paz e Terra, 2013. Segundo esta concepção, o conteúdo programático deve ser",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "destinado a que o professor transmita aos alunos uma mensagem de liberdade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "voltado para a construção de um modelo ideal de homem a despeito das condições particulares.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "definido pelo professor em relação aos conteúdos sobre os quais dissertará para os alunos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "direcionado a adaptar os alunos às condições objetivas de realidade na qual se encontram.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "dirigido a organizar e devolver aos alunos os conhecimentos desestruturados que oferecem.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q33",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo Antoni Zabala, a Avaliação Formativa é uma abordagem que leva em conta a diversidade dos processos de aprendizagem. Ela contrapõe-se, assim, ao modelo avaliativo que está a serviço da uniformização dos alunos. Assinale a opção que descreve corretamente uma das etapas constituintes da Avaliação Formativa.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Na avaliação integradora, tem-se um prognóstico para ações educativas futuras com aquele aluno.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Na avaliação inicial, busca-se saber o grau de domínio dos alunos sobre os conhecimentos para classificá-los.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Na avaliação final, são observados os resultados decisivos sobre o fracasso ou sucesso do processo de aprendizagem.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Na avaliação somativa, computa-se o quantitativo dos resultados obtidos pelo aluno ao longo do percurso.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Na avaliação reguladora, trata-se de verificar os aspectos comportamentais do aluno para corrigi-los.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q34",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“A experiência pedagógica nos ensina que o ensino direto de conceitos é impossível e, na verdade pedagogicamente infrutífero. O professor que tenta seguir esse caminho geralmente não conseguirá mais que uma assimilação irrefletida de palavras, um simples verbalismo que substitui o domínio dos conhecimentos vivos. Em essência, este procedimento de ensino dos conceitos é o defeito fundamental do método puramente verbal de ensino.” Adaptado de VYGOTSKY, L. Obras Escogidas: tomo II. Madri: Visor, 1993. Considerando o que se afirma no trecho acima, pode-se afirmar que os professores devem",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "adaptar seu vocabulário ao tipo de linguagem que o aluno seja capaz de entender.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "evitar o pensamento conceitual devido à complexidade que representa transmiti-lo corretamente.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "desenvolver atividades nas quais os alunos aprendam na prática o uso dos conceitos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "aprofundar o conhecimento a respeito dos conceitos de modo a serem capazes de melhor defini-los.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "reconhecer a necessidade de enriquecer o método expositivo com recursos visuais.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q35",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“No correr dos últimos trinta anos, os que atuam na área da educação ambiental deram-se conta de que o meio ambiente não é simplesmente um objeto de estudo ou algo a ser gerido. O meio ambiente é o cadinho em que se forjam nossa identidade, nossas relações com os outros, nosso ‘ser-no-mundo’.” Adaptado de SAUVÉ, L. “Educação ambiental: possibilidades e limitações”. Educação e Pesquisa, São Paulo, v. 31, n. 2, p. 317-322, maio/ago. 2005. A ação adequada à concepção de Educação Ambiental explicitada no trecho acima é a",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "transmissão da ideia de preservação ambiental como manutenção de recursos úteis para a vida humana.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "consideração rigorosa dos problemas ambientais de modo a não os misturar com as questões de cunho social.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "promoção da consciência a respeito das vantagens competitivas da preservação ambiental para a economia.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "otimização das formas de convivência das pessoas entre si e delas em relação ao meio ambiente.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "introdução de conteúdos relativos ao meio ambiente nos currículos formais, sobretudo nas aulas de biologia.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q36",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O Art. XXII da Declaração dos Direitos do Homem de 1793 afirma que: “A instrução é a necessidade de todos. A sociedade deve favorecer com todo o seu poder o progresso da inteligência pública e colocar a instrução ao alcance de todos os cidadãos.” Com o amadurecimento da ideia da educação como direito humano universal, muitos avanços foram feitos no sentido de aprofundar o que declara o artigo acima. As opções abaixo listam alguns desses avanços, à exceção de uma. Assinale-a.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Inclusão de uma educação em direitos humanos nos sistemas nacionais de ensino.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Determinação de um nível elementar obrigatório de educação para todas as crianças.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Proclamação do direito à educação nas constituições nacionais de países democráticos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Responsabilização do Estado e da família na promoção e incentivo à educação.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Definição de que o Estado abdicará da transmissão de valores éticos específicos na educação.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q37",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma professora de biologia deseja engajar ativamente seus alunos ao abordar o ciclo do mosquito Aedes aegypti. Para isso, ela propõe uma abordagem que integra o tema à realidade local, já que o município apresenta um alto índice de doenças transmitidas por esse inseto. Os alunos serão incentivados a pesquisar sobre a biologia do mosquito, seus hábitos reprodutivos e, por fim, a propor ações para contribuir na prevenção da proliferação da espécie no bairro da escola. Na situação acima, a professora faz uso de um recurso das metodologias ativas conhecido como",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "situação-problema.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "instrução entre pares.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "simulação.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "aula invertida.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "mapa conceitual.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q38",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo J. Sacristán, há uma etapa do processo educacional na qual o currículo adquire definitivamente sua significação e seu valor. O autor se refere à",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "participação democrática na unidade escolar, em que a comunidade pode colaborar com o projeto pedagógico.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "definição das políticas educacionais em âmbito nacional, momento em que se definem os objetivos e as intenções gerais.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "seleção de conteúdos, quando se determina a quais conhecimentos terão ou não acesso os alunos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "implementação, quando todas as ideias ganham concretude e podem ser avaliadas pelos seus efeitos.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "organização da estrutura, em que é definida a lógica da progressão dos alunos nos níveis e seus conteúdos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q39",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Letícia é professora e está montando um plano de aula sobre a desigualdade social no Brasil. Ela considera importante conscientizar os alunos sobre esse problema persistente na sociedade brasileira e espera que, ao final da aula, os alunos compreendam como se configura essa triste realidade. É correto afirmar, nesse caso, que, além do tema da aula, Letícia já definiu",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "os conteúdos e a metodologia.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a justificativa e o objetivo geral.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "os objetivos específicos e o geral.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "os conteúdos e a justificativa.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "os objetivos específicos e a avaliação.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q40",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Na construção de um Projeto Político-Pedagógico, a instituição marca sua posição e expressa a sua identidade ao definir o seu Marco Referencial. Tal marco tem, por sua vez, três componentes em sua constituição. Sobre eles, analise as afirmativas a seguir. I. O Marco Operativo confunde-se com a Programação ao definir um conjunto de ações concretas a serem realizadas. II. O Marco Situacional consiste numa análise interna do funcionamento da instituição a ser atualizada periodicamente. III. O Marco Filosófico define os ideais da instituição relativamente ao homem, à sociedade e à educação. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q41",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“A internet é como uma grande vitrine de informações, mas não de conhecimento. Nela se tem contato com uma imensidão de elementos informativos, de tal forma que mal se assimila um conteúdo já se passa para outro.” Adaptado de CRUZ, J. M. O. “Processo de ensino-aprendizagem na Sociedade da Informação”. Educ. Soc., Campinas, vol. 29, n. 105, p. 1023-1042, set/dez 2008. O trecho descreve um fato que exige a remodelação de todos os aspectos dos processos educativos na contemporaneidade. Em relação a essas exigências, é correto dizer que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "o ensino deve ganhar mais importância que a aprendizagem na sociedade do conhecimento.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "o currículo deve se adaptar à era da internet e tornar-se vitrine de informações disponíveis.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "o papel do professor deve ser o de orientar os alunos para a navegação autônoma e significativa.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "o aluno deve desenvolver uma postura mais passiva e compatível com a função de leitor-navegador.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "o ambiente escolar deve se apartar do mundo virtual para resguardar os valores humanísticos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q42",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Assim, para o professor empenhado em promover a aprendizagem de seu aluno, há o imperativo de penetrar e interferir em seu pensamento. Essa necessidade antecede a tudo e, por isso mesmo, dirige a escolha dos modos de ensinar, pois sabe o professor que os métodos são eficazes somente quando estão, de alguma forma, coordenados com os modos de pensar do aluno. É nesse sentido, portanto, que podemos afirmar que o aluno dirige o seu próprio processo de aprender.” Adaptado de TUNES, Elizabeth; TACCA, Maria C. V. R.; JUNIOR, Roberto dos Santos B. “O professor e o ato de ensinar”. Cadernos de pesquisa, v. 35, n. 126, p. 689-698, set./dez. 2005. Segundo a concepção da relação professor-aluno explicitada acima, é correto afirmar que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "o professor é o fator determinante no processo de ensinoaprendizagem na medida em que o planeja.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "o aluno tem um pensamento maleável capaz de se adaptar aos diversos métodos utilizados pelo professor.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "o professor ideal se empenha em não interferir no desenvolvimento espontâneo do aluno.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "o aluno tem a prerrogativa de escolher quais serão os conteúdos e métodos empregados pelo professor.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "o professor tem seu planejamento limitado pelo ritmo e pelas características cognitivas dos alunos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q43",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Analise as afirmativas a seguir à luz da Política Nacional de Educação Especial. I. Garantir acesso à educação para todos, com diferenciação curricular para pessoas com deficiência. II. Promover a qualificação específica para professores e demais profissionais da educação. III. Assegurar tempos e espaços reservados para atividade complementar e suplementar. Está de acordo com aquela política o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "II, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "III, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q44",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Lei nº 11.645/2008 torna obrigatório o estudo da história e cultura afro-brasileira e indígena ao longo de toda a Educação Básica. Assinale a opção que indica uma medida inadequada ao que determina esta lei.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Abordar a história do continente africano e de seus distintos grupos étnicos em aula.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Realizar uma festa temática em que os alunos se caracterizem como integrantes de grupos indígenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Instituir um clube de leitura dedicado a autores negros e indígenas brasileiros.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Pesquisar as contribuições das culturas indígenas nos padrões alimentares dos brasileiros em geral.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Criar uma linha do tempo das revoltas dos negros escravizados ao longo da história do Brasil.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q45",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo Danilo Gandin, o Planejamento Participativo é uma modalidade no campo das ferramentas para a intervenção racional e organizada na realidade por parte de organizações. O traço distintivo dessa abordagem é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "contribuir para a transformação das estruturas sociais.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "incluir uma missão entre as suas diretrizes.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "acolher as sugestões dos participantes nas decisões.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "conciliar estratégia de mercado e gestão democrática.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "prezar pela neutralidade ideológica em seus processos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q46",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Com o objetivo de desenvolver noções básicas sobre o som, um professor realizou a atividade prática descrita a seguir.  Inicialmente (situação 1), pediu que o aluno A falasse calmamente, sem sussurrar ou gritar, uma frase para o aluno B.  Em seguida, o professor pegou um balão cheio de ar e pediu que o aluno A segurasse o balão, mantendo-o encostado na orelha do aluno B. O aluno A, então, encostou sua boca suavemente no balão e falou novamente a frase, procurando manter a mesma intensidade do som usada na situação 1. O professor solicitou que o aluno B contasse para a turma o que ouviu e sentiu.\n\nEspera-se que, na situação 2, o aluno B tenha ouvido o som emitido pelo aluno A",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q46-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "amplificado, pois o ar no interior do balão está comprimido, o que facilita a propagação das ondas sonoras.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "amplificado, pois as moléculas do ar no balão estão muito próximas e não vibram, fazendo a velocidade do som diminuir.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "reduzido, pois quanto maior a densidade do meio, pior é a propagação do som.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "reduzido, pois dentro do balão as moléculas do ar estão muito juntas, impedindo a transmissão das ondas sonoras.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "reduzido, pois o som não se propaga através do ar rarefeito no interior do balão.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q47",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“O espirro é uma defesa do organismo para eliminar sujeira e microrganismos que entram no nariz. No espirro, o ar sai pelo nariz e pela boca de uma vez, e leva consigo o que encontrar pelo caminho. Por isso, às vezes, meleca e saliva saem com o espirro.” (Extraído de: Buriti Mais: Ciências. 5º ano.) O espirro pode conter, simultaneamente, muco e saliva porque existe um órgão que é comum aos sistemas digestório e respiratório. Esse órgão é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "o brônquio.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "o esôfago.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a faringe.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a traqueia.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a laringe.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q48",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Atualmente, a hidrelétrica de Itaipu, a maior geradora de energia limpa e renovável do planeta, produz apenas cerca de 8,4% da energia consumida no Brasil. Em 1997, essa produção chegava a 25%. Dez anos depois, passou para 20%. Os especialistas e a empresa atribuem essa queda à participação de outras fontes de energia na matriz energética brasileira. Entre essas fontes, aquela que é considerada inesgotável e cujo processo de geração de energia não emite gases poluentes para a atmosfera é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "o gás natural.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a eólica.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a biomassa.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a nuclear.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "o carvão.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q49",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Se estivéssemos observando o nosso planeta de fora do Sistema Solar, veríamos a Terra, assim como os outros planetas, se movendo em torno do Sol, a Terra “levando” consigo seu satélite, a Lua. Com relação aos movimentos da Terra e sua posição em relação ao Sol e à Lua, assinale V para a afirmativa verdadeira e F para a falsa. ( ) A duração do dia e a duração da noite em cidades muito próximas à linha do equador é de cerca de 12 horas o ano todo. Já próximo ao trópico de Capricórnio, o dia no início do verão pode ter 14 horas e a noite, 10 horas, ocorrendo o contrário no inverno. ( ) Entre 20 e 22 de dezembro, a duração da fase diurna no hemisfério sul é a maior do ano: é o chamado equinócio de dezembro, que marca o início do verão no hemisfério sul e o início do inverno no hemisfério norte. ( ) O eclipse solar acontece durante a Lua cheia. No entanto, o eclipse solar não ocorre em toda Lua cheia, só de vez em quando, pois o plano da órbita lunar é inclinado em relação ao plano da órbita da Terra. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F, V e V.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F, F e V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V, F e V.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V, V e F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "V, F e F.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q50",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "ciencias-naturais",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Nas estações de tratamento de água (ETA), a água passa por alguns processos de separação de misturas, importantes para que seja própria para o consumo. Com relação ao tratamento da água, analise os itens a seguir. I. Na decantação, na qual a água fica em repouso, os flocos que se formaram no tanque se depositam no fundo e formam um tipo de lodo. Desse modo, algumas impurezas sólidas são separadas da água. II. A cloração é importante pois mata microrganismos que não foram eliminados nas etapas anteriores e fortalece o esmalte dos dentes de quem bebe a água, prevenindo a formação de cáries. III. A floculação é a última etapa do tratamento da água. Nela, partículas de sujeira passam através de filtros, formando blocos mais pesados, que recebem o nome de flocos. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q51",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Agenda 2030 para o Desenvolvimento Sustentável Em setembro de 2015, líderes mundiais e representantes da sociedade civil reuniram-se na sede da ONU, em Nova Iorque, e decidiram um plano de ação (...) conhecido como Agenda 2030 para o Desenvolvimento Sustentável, resultou na criação de 17 Objetivos de Desenvolvimento Sustentável (ODS), que se baseiam nos antigos Objetivos de Desenvolvimento do Milênio (ODM). https://www.unodc.org/lpo-brazil/pt/crime/embaixadores-da-juventude/conheamais/a-agenda-2030-para-o-desenvolvimento-sustentvel.html Em relação ao conceito de desenvolvimento sustentável, julgue as afirmativas a seguir: I. Enfatiza a possibilidade de se atender às necessidades do presente, sem comprometer as perspectivas das gerações futuras de suprirem suas demandas. II. Está restrito aos objetivos de crescimento econômico essenciais para a satisfação das necessidades materiais das sociedades modernas. III. Perpassa diferentes escalas de organização e atuação, impactando ações e planos governamentais de caráter local e global. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q52",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Disponível em: https://ocupacao.icnetworks.org/ocupacao/angeli/charges/. Acesso: 17abr. 2023. A compreensão da charge, sob a perspectiva da geografia urbana, no que se refere às duas dimensões presentes na imagem, enfatiza",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q52-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a migração campo-cidade, não permitindo boas condições de vida aos recém-chegados.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a desigualdade social, caracterizada pela falta de empenho na procura de emprego formal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a segregação socioespacial, com ocupação de espaços informais carentes de infraestrutura.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a verticalização da cidade, comprometendo a qualidade de vida de toda a população.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a poluição ambiental, decorrente da inexistência de serviços de infraestrutura e saneamento.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q53",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Todo o procedimento para se trabalhar a cartografia, ou suas noções básicas nas séries iniciais, enfatiza o trabalho da criança em um processo no qual ela realmente participa, para assim melhor compreender a representação do espaço.” Maria Elena Simielli. O mapa como meio de comunicação e a alfabetização cartográfica. ALMEIDA, Rosângela Doin de (Org.). Cartografia Escolar. São Paulo: Contexto, 2008.\n\nCom relação aos diferentes itens concernentes à alfabetização cartográfica, analise as afirmativas a seguir I. A visão vertical diferencia-se da visão lateral, que se tem no dia-a-dia, por apresentar maior nível de abstração, motivo pelo qual a dificuldade no trabalho com a faixa etária mais jovem é maior. II. A passagem do espaço concreto da realidade tridimensional para o espaço bidimensional pode ser alcançada, no processo de representação espacial, com a confecção de maquetes e, posteriormente, com a elaboração de plantas. III. A estruturação da legenda inicia-se com a observação e identificação para, posteriormente, hierarquizar, selecionar, generalizar e agrupar elementos que serão representados. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q54",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Os conceitos da Geografia são importantes instrumentos de análise e compreensão da realidade na construção do pensamento geográfico. Entre esses instrumentos destaca-se aquele que se refere à poção do espaço que é apropriada ou percebida pelas relações humanas mais próximas, resultado de significados construídos pela experiência, com base em valores afetivos ou de identidade, passível de ser sentido, pensado, apropriado e vivido através do corpo. O conceito-chave que confere à Geografia sua identidade e autonomia é identificado como",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "lugar.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "região.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "espaço.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "território.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "paisagem.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q55",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "geography",
+      "language": null,
+      "kind": "single-choice",
+      "context": "“Nas séries iniciais do ensino fundamental a ênfase do trabalho docente é na alfabetização. (...) A compreensão da alfabetização como capacidade de leitura não só do texto, mas também da experiência humana vivida por todos, cotidianamente.” (CALLAI, Helena. Grupo, espaço e tempo nas séries iniciais. CASTROGIOVANNI, Antonio Carlos [et al.]. Geografia em sala de aula: práticas e reflexões. Porto Alegre: Editora da UFRGS/Associação dos Geógrafos Brasileiros – Seção Porto Alegre, 2003)\n\nAvalie se os objetivos referentes à Geografia, que contribuem para uma compreensão mais ampla do entendimento de alfabetização, podem ser identificados no trabalho docente que procura I. distinguir a atuação diferenciada dos grupos sociais na produção do espaço. II. perceber o espaço como resultado de uma dinâmica carregada de historicidade. III. resgatar o conhecimento prévio do aluno para conhecer e compreender o espaço em que se vive. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q56",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A comida tem história! Uma mesa do café da manhã com frutas (abacate, goiaba, maçã e banana), ovos de galinha, pão, peito de peru, queijo minas, café, açúcar, chocolate em pó e leite é uma oportunidade para estudar o deslocamento de plantas e animais a nível global ocorrido em decorrência da expansão marítima e formação de impérios coloniais na época Moderna. Na sala, o docente afixa um grande mapa no qual as crianças colam as fotos dos alimentos que consumiram no café da manhã, após terem recolhido informações sobre “a história da comida” que consumiram.\n\nAs afirmativas a seguir descrevem corretamente o sistema de comércio entre Europa, Ásia, África e América, baseado no intercâmbio global de plantas, animais e bens promovido pelos processos de expansão marítima e formação de impérios coloniais na Época Moderna, à exceção de uma. Assinale-a.",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q56-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Os europeus levaram para a América o açúcar, o trigo e a aveia, além do gado bovino e ovino que prosperou rapidamente.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Os cavalos foram capturados em grande quantidade na América e enviados para a Europa, o que afetou o modo de vida dos indígenas das grandes planícies.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O café, a banana e a cana-de-açúcar, originários da Ásia, eram cultivados intensivamente nas plantações americanas, com o uso de mão de obra compulsória.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A batata, originária dos Andes, tornou-se o alimento de base dos trabalhadores pobres da Europa, por ser barata e altamente calórica.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Os colonizadores europeus se apropriaram da organização social existente para a produção agrária nos impérios coloniais americanos, como no caso da mita dos Incas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q57",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Em uma atividade que combina história e artes, o docente propõe uma reflexão sobre como o tempo era contado e representado na Idade Média. Para tanto, ele parte para a análise de um calendário medieval do século XV, com a representação do zodíaco, da quantidade de horas de luz diurnas e das atividades agrícolas mês a mês.\n\nMeses de setembro a dezembro de calendário anônimo medieval conservado na Biblioteca Estatal de Berlim, Lib. pic. A 92 (https://commons.wikimedia.org/wiki/File:Faltkalender_mit_Monatsbildern.jpg)\n\nApós essa atividade de análise, os alunos podem deduzir, corretamente, que a organização do tempo expressa iconograficamente nesse calendário medieval é",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q57-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "cronológica, pois assinala o decorrer do tempo linear contado a partir do nascimento de Cristo.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "econômica, pois destaca o trabalho individual com base em princípios de produtividade e competição.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "litúrgica, pois marca o tempo da Igreja e das festividades do calendário religioso.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "escatológica, pois insere a vida humana no tempo da encarnação, entre a criação do mundo e o Juízo universal.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "social, pois relaciona tempo natural e do trabalho ao estabelecer uma correspondência entre os meses e as atividades agrícolas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q58",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Ao pesquisar a história de Jaboatão dos Guararapes, município em que estudam, os alunos descobriram que a origem do nome “Jaboatão” é indígena e que “Guararapes” refere-se à batalha travada contra o domínio holandês no século XVII, perto dos Montes Guararapes. O povoado de Jaboatão foi constituído no final do século XVI na confluência de dois rios (Jaboatão e Duas Unas) e cresceu pela expulsão dos índios Caetés, considerados responsáveis por devorar o primeiro bispo do Brasil, Dom Pero Fernandes Sardinha. Uma vez expulsas as tribos indígenas, as terras foram ocupadas com engenhos de açúcar, responsáveis pela riqueza da região durante o período colonial. Adaptado de https://jaboatao.pe.gov.br/jaboatao-dos-guararapes/ Após a pesquisa, em roda de conversa, o docente solicita que os alunos reflitam sobre a história de Jaboatão do ponto de vista indígena e considerem as seguintes afirmações: I. A riqueza da produção açucareira foi possível pela tomada das terras dos Caetés, depois concedidas na forma de sesmarias a fidalgos portugueses. II. O canibalismo indígena gerava terror entre os europeus, pois era comum os Caetés se alimentarem de carne humana quando a caça era infrutífera. III. Contingentes de índios participaram da Batalha dos Guararapes, tanto aliados das forças holandesas como das portuguesas, em função de seus interesses específicos. Está correto o que se afirma em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q59",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Diáspora africana é o nome dado à imigração coercitiva de africanos durante o tráfico transatlântico de escravizados. Junto com seres humanos, nos tumbeiros embarcavam modos de vida, culturas, práticas religiosas, línguas e formas de organização política que influenciaram a construção das sociedades às quais os africanos escravizados tiveram como destino. Estima-se que durante todo período do tráfico negreiro, aproximadamente 11 milhões de africanos foram transportados para as Américas, dos quais, em torno de 5 milhões tiveram como destino o Brasil. Adaptado de https://www.palmares.gov.br De acordo com o trecho, a expressão diáspora africana refere-se",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "ao deslocamento forçado e à redefinição identitária de povos africanos que, apesar da escravidão, criaram novas formas de viver e promoveram a existência de sociedades afrodiaspóricas nas Américas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "à forma como o comércio de cativos ocorria na África, o qual variava de acordo com a organização interna de cada sociedade africana com quem os europeus negociavam.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "ao distanciamento forçado de africanos islamizados de sua terra natal, em razão das perseguições religiosas promovidas pelas cruzadas cristãs.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "às guerras, sequestros e razias feitas por traficantes negreiros e comerciantes de escravos, responsáveis pela maioria dos cativos, tanto dos exportados como dos retidos na África.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "ao processo de imigração involuntária, promovida pelas duras condições de vida na África, em função da desarticulação da estrutura agrária tradicional gerada pela conquista do continente.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q60",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "history",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma concepção relativista do conhecimento do passado, capaz de problematizar os conceitos e procedimentos norteadores da produção historiográfica, pressupõe o entendimento do fato histórico no sentido indagado por Lucien Febre: Os fatos, como os definem vocês? O que associam a essa palavra fato? Acham que os fatos são entregues à história como realidades substanciais, que o tempo enterrou mais ou menos profundamente, e que baste escavar para achá-los, restaurá-los e apresentá-los aos olhos dos contemporâneos? A história é escolha. Não arbitrária, mas preconcebida, já que sem uma teoria preestabelecida não existe a possibilidade de um trabalho científico. Traduzido e adaptado de L. FEBVRE. Problemi di metodo storico. Torino: Einaudi, 1969, p. 87. Com base no texto, indique a afirmativa que descreve corretamente uma concepção problematizadora a respeito dos fatos históricos.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O fato histórico é considerado um dado cuja articulação e cujo significado são fixados objetivamente.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A expressão “fato histórico” designa o fato do passado que é promovido à unidade de análise pelo historiador.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O fato do passado instituído como fato histórico é aquele que é documentado e se refere a acontecimentos importantes.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A investigação científica do historiador permite reconstituir os fatos da história como eles aconteceram realmente.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O fato histórico é aquele documentado por fontes primárias e intencionais armazenadas em arquivos oficiais.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q61",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a opção cuja palavra sublinhada indica intensidade e não quantidade.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Tinha gente demais no show do cantor francês.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A polícia empregou tempo demais na investigação.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O lutador estava ferido demais para continuar.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O professor trouxe livros demais para a sala.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O operário usou força demais na tarefa.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q62",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Os pronomes seu, sua, seus, suas, por concordar unicamente com o substantivo que indica o objeto possuído, geram, muitas vezes, ambiguidade nas frases, como ocorre na seguinte opção:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "No seu modo de pensar, Pedro via Paulo como inimigo.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Na conversa com Fernando, Paulo comentou os seus exames.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O estudante trazia os seus romances policiais debaixo do braço.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Sofia, com sua prima, encontrou a tia na esquina da rua.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Nunca mais vi seus pais, José, eles estão bem?",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q63",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase em que o possessivo sublinhado não poderia ser adequadamente substituído pelo artigo indicado entre parênteses.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Se você não pode morder, não mostre seus (os) dentes.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Aquele que conduz um argumento por apelar para uma autoridade não está usando sua (a) inteligência, mas sim sua (a) memória.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Ninguém pode fazer você se sentir inferior sem seu (o) consentimento.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Controlar sua (a) raiva é bom, evitá-la é ainda melhor.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O coração que odeia, fabrica armas para seus (os) inimigos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q64",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase que mostra uma comparação.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Ter muitos amigos é o mesmo que não ter amigos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Seja um bom vizinho e não me deixe sozinho.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Seja cortês com todos, sociável com muitos, íntimo de poucos, amigo de um e inimigo de nenhum.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "As pessoas entram em nossa vida por acaso, mas não é por acaso que elas permanecem.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O destino escolhe suas relações. Você escolhe seus amigos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q65",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Assinale a frase que mostra uma visão inteiramente positiva da liberdade.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A liberdade é difícil de se alcançar, mas o que fazer com a liberdade é muito mais difícil.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Liberdade é o direito de estar e fazer errado.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A tirania é sempre mais organizada que a liberdade.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Heresia é outra palavra para liberdade de pensamento.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A liberdade é o oxigênio do espírito.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q66",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "De acordo com o IBGE, em 2020, o salário médio mensal dos trabalhadores formais na cidade de Jaboatão dos Guararapes – PE foi de 1,9 salários mínimos. Sabe-se que o salário mínimo brasileiro em 2020 valia R$ 1.045,00. Com base nessas informações, o salário médio mensal dos trabalhadores formais em Jaboatão dos Guararapes – PE em 2020 foi um valor próximo de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "R$ 3.000,00.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "R$ 2.500,00.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "R$ 2.000,00.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "R$ 1.500,00.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "R$ 1.000,00.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q67",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Quando está contando com seus dedos, determinada criança conta na ordem que aparece na figura a seguir.\n\nApós contar de 1 a 5 ela retorna ao polegar e continua contando, a partir de 6, na mesma ordem, e assim por diante. Considerando esse procedimento, analise as afirmações a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) Se ela continuar contando desta forma até o número 2023, encerrará a contagem no dedo indicador. ( ) Todos os números que ela associa ao dedo mínimo são múltiplos de 5. ( ) O número 87 é associado ao dedo médio. As afirmações são, respectivamente,",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q67-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "F, V e F.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F, V e V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V, F e F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "V, V e F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "F, F e V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q68",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Um estudante precisava resolver a divisão 3512 ÷ 15 e montou o esquema a seguir, no qual apresentou 234 como quociente e 2 como resto.\n\nSobre a resposta apresentada e o método usado no algoritmo da divisão, pode-se afirmar, respectivamente, que",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q68-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "está errada e trata-se do método usual.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "está errada e trata-se do método por estimativas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "está correta e trata-se do método usual.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "está correta e trata-se do método por parcelas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "está correta e trata-se do método por estimativas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q69",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observa figura a seguir.\n\nA planificação que está na figura se refere ao sólido geométrico chamado",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-jaboatao-2023-prof1/q69-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "prisma de base quadrangular.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "prisma de base pentagonal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "paralelepípedo.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "pirâmide.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "cilindro.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-jaboatao-2023-prof1-q70",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "year": 2023,
+      "subjectId": "mathematics",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No final de um ano letivo, a média aritmética das idades dos 9 professores de uma escola de educação infantil foi de 30 anos. Uma nova professora, que tem 25 anos, será contratada para iniciar o ano letivo seguinte e os demais permanecerão. Além disso, do fim de um ano letivo para o início do ano seguinte nenhum professor fez aniversário. A nova média aritmética das idades dos professores dessa escola, no início do novo ano letivo, será de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "25 anos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "27,5 anos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "28 anos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "29,5 anos.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "30 anos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    }
+  ]
+}

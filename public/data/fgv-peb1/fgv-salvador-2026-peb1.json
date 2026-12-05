@@ -1,0 +1,3475 @@
+{
+  "schemaVersion": 1,
+  "packageId": "fgv-salvador-2026-peb1",
+  "institutionId": "fgv",
+  "examId": "fgv-peb1",
+  "editionId": "fgv-salvador-2026-peb1",
+  "questions": [
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "CHUVA FORTE E VENTANIA: INMET EMITE NOVO ALERTA PARA SALVADOR E MAIS 49 CIDADES BAIANAS Tempo chuvoso é provocado pela atuação de uma frente fria\n\nO Instituto Nacional de Meteorologia (Inmet) emitiu um novo alerta amarelo, de perigo potencial, para chuvas intensas em 50 cidades baianas. O aviso entrou em vigor à 0h desta quarta-feira (15) e segue válido até as 23h59. https://www.correio24horas.com.br No gênero notícia, os sinais de pontuação podem atuar como recursos de organização da informação, orientando a leitura e a construção dos sentidos. No título dessa notícia, o emprego dos dois-pontos contribui para",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "organizar o título em dois segmentos complementares, que desempenham funções distintas na construção do sentido da manchete.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "apresentar o fato que constitui a notícia, utilizando a primeira parte do título para destacar o tema que orienta a leitura da informação principal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "introduzir uma informação que identifica a instituição responsável pelo monitoramento das condições meteorológicas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "conferir maior destaque à segunda parte do título, enfatizando propositalmente a informação considerada mais relevante para o leitor.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "introduzir um segmento que especifica e amplia o tema apresentado na primeira parte do título, acrescentando informações sobre o alcance do alerta.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q2",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe o cartaz de campanha postado no Instagram da Secretaria Municipal de Cultura de Salvador em 8/5/26.\n\nhttps://www.instagram.com/p/DYFN5gkEYw-/ Na campanha apresentada, a construção dos sentidos depende da articulação entre a linguagem verbal e a imagem. Assinale a afirmativa que identifica corretamente a função do uso da expressão \"Tá dando onda!\" no cartaz.",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q2-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Apresenta uma expressão típica do vocabulário náutico para informar sobre a circulação de embarcações no terminal marítimo.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Emprega uma expressão de sentido figurado que, associada à imagem, remete simultaneamente ao ambiente marítimo e ao crescimento do turismo em Salvador.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Utiliza uma expressão característica da linguagem coloquial para reproduzir a fala dos turistas que visitam a cidade durante a temporada de cruzeiros.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Destaca as condições naturais do litoral de Salvador, descrevendo objetivamente o movimento das águas na região portuária.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Substitui informações objetivas sobre a temporada de cruzeiros por uma linguagem de caráter predominantemente publicitário.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q3",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Após a eliminação do Brasil na Copa do Mundo de 2026, no último domingo (5), as obrigações da CBF (Confederação Brasileira de Futebol) com a Fifa ainda não terminaram. Ela terá de pagar mais de R$ 500 mil em multas acumuladas ao longo do torneio. O motivo para uma conta tão alta? Os cartões amarelos. Além de repreender os jogadores em campo, eles também vêm acompanhados de uma bela multa para as seleções. O valor é pago pela própria confederação e não é descontado do salário dos jogadores. https://super.abril.com.br/cultura/cartao-amarelo-desconta-do-salariodos-jogadores-entenda/ No trecho \"Além de repreender os jogadores em campo, eles também vêm acompanhados de uma bela multa para as seleções.\", a escolha pelo adjetivo \"bela\" tem como objetivo",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "atribuir à multa sentido positivo, ressaltando sua importância para o cumprimento das regras da competição.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "descrever a penalidade objetivamente, indicando a compatibilidade de seu valor com as infrações cometidas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "demonstrar a aprovação do autor em relação às punições financeiras impostas pela Fifa às seleções participantes.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "intensificar, por meio de um emprego irônico do adjetivo, o elevado valor da multa aplicada às seleções.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "destacar que as multas representam um custo pouco significativo se comparadas às demais despesas do torneio.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q4",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Salvador abriu o ano de 2026 reafirmando sua posição de motor de geração de emprego da Bahia e do Nordeste. Segundo dados do Cadastro Geral de Empregados e Desempregados (Caged) divulgados na terça-feira, a capital baiana gerou 3.175 novos empregos com carteira assinada em janeiro. O desempenho coloca a cidade no topo do ranking de geração de postos de trabalho entre as capitais do Nordeste e revela uma concentração expressiva do crescimento estadual: 52% das vagas geradas em toda a Bahia (6.124) ocorreram em Salvador. https://salvador.ba.gov.br/ No trecho, as expressões \"a capital baiana\" e \"a cidade\" desempenham, principalmente, a função de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "introduzir novos referentes no texto, ampliando o conjunto de informações sobre a geração de empregos no estado.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "estabelecer relação de comparação entre Salvador e as demais capitais da Região Nordeste quanto à geração de empregos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "substituir o nome \"Salvador\", promovendo a coesão textual e a continuidade temática, ao evitar sua repetição.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "indicar diferentes divisões administrativas do município, distinguindo a capital da área urbana da cidade.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "restringir o alcance das informações, limitando os dados estatísticos apenas ao centro administrativo de Salvador.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q5",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A partir do dia 23 de maio, o Museu de Arte da Bahia (MAB) recebe a exposição Mundo Zira – Ziraldo Interativo. Após passar por Brasília, Rio, Belo Horizonte, São Paulo e Natal, a mostra desembarca em Salvador e convida o público a mergulhar no universo criativo do artista Ziraldo. O percurso reúne experiências sensoriais, jogos com personagens e instalações inspiradas em clássicos como Flicts, O Menino Maluquinho, O Menino Quadradinho e A Turma do Pererê. Em cartaz até 13 de setembro, a mostra se conecta com o público de forma afetiva e lúdica, apresentando obras de um dos maiores nomes da cultura brasileira. https://www.salvadordabahia.com No trecho \"O percurso reúne experiências sensoriais, jogos com personagens e instalações inspiradas em clássicos (...)\", a organização dos elementos da enumeração busca principalmente",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "estabelecer uma sequência de ações realizadas pelo visitante durante o percurso expositivo, indicando a ordem em que cada atividade deve ser realizada.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "destacar que as experiências sensoriais possuem maior relevância do que os jogos e as instalações oferecidos pela exposição.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "reforçar a oposição entre atividades interativas e obras literárias, evidenciando a diversidade de linguagens presentes na exposição.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "indicar que cada um dos elementos enumerados corresponde a uma etapa distinta do processo de criação das obras de Ziraldo.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "apresentar elementos de mesma função sintática em uma estrutura paralela, favorecendo a organização e a progressão das informações no texto.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q6",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Contar segredos alivia. Quando vejo uma plateia lotada, um grupo de pessoas em relativa concentração, costumo perguntar se alguém tem um segredo de família que gostaria de contar para mim. Eu coleciono. Já colecionei búzios, pedras, santos, coisas que ocupam espaço. Segredos contados são leves como o vento; sempre terei lugar para mais um. https://www1.folha.uol.com.br/colunas/socorro-acioli/2026/07/aceitodoacoes-para-minha-colecao-de-segredos.shtml Assinale a opção em que a reescrita do período \"Segredos contados são leves como o vento; sempre terei lugar para mais um.\" preserva adequadamente a relação de sentido estabelecida entre as orações.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Segredos contados são leves como o vento, apesar de sempre ter lugar para mais um.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Segredos contados são leves como o vento, porque sempre terei lugar para mais um.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Segredos contados são leves como o vento, portanto sempre terei lugar para mais um.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Segredos contados são leves como o vento, entretanto sempre terei lugar para mais um.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Segredos contados são leves como o vento, já que sempre terei lugar para mais um.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q7",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe o texto a seguir.\n\nMAITENA. Superadas 1. Rio de Janeiro: Rocco, 2005. p. 112. A interpretação do cartum demanda do leitor o reconhecimento do valor argumentativo da enumeração das atividades realizadas durante a viagem. Essa enumeração consiste principalmente em",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q7-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "caracterizar a viagem como uma sucessão de experiências variadas, permitindo ao leitor reconstruir os principais acontecimentos narrados pelo personagem.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "organizar as atividades mencionadas pelo personagem de modo a conferir maior objetividade e credibilidade ao relato de sua experiência.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "destacar os aspectos culturais da viagem, evidenciando que eles constituem o elemento mais importante na avaliação feita pelo personagem.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "ampliar a descrição da viagem, enfatizando a diversidade das atividades realizadas e a riqueza das experiências compartilhadas pelo casal.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "reforçar a ideia de que a viagem foi plenamente aproveitada, preparando o contraste com a observação final da mulher.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q8",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "NOVA ESPÉCIE DE JOANINHA É DESCRITA NA FAUNA DA CAATINGA Pesquisadores do Cemafauna (Centro de Conservação e Manejo de Fauna da Caatinga) anunciaram, no último dia 5 de dezembro, a descoberta de uma nova espécie de joaninha herbívora, batizada de Mada gregaria. O estudo, publicado em periódico internacional, traz informações inéditas sobre a biodiversidade da Caatinga e reforça a importância da pesquisa científica para ampliar o conhecimento sobre os insetos que habitam o semiárido brasileiro. Adaptado de https://g1.globo.com/sp No trecho da notícia, o emprego dos verbos \"traz\" e \"reforça\" indica",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a atualidade e a factualidade da descoberta.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a possibilidade de confirmação da descoberta.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a relevância da descoberta no contexto da pesquisa.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "o caráter habitual das ações dos pesquisadores.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a incerteza quanto à importância futura da descoberta.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q9",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Vocês chamam dinheiro de verba ou numerário, chamam furto de apropriação, nomeação de eleição, assassinato de execução, vocês se vestem fantasiados e usam palavras que julgam bonitas, assim concluindo que seus atos são legítimos. Podem ser legítimos para vocês, mas não para nós, que nunca fomos nem ouvidos nem cheirados e temos de aceitar o que vocês resolvem por nós e até o que vocês pensam por nós. RIBEIRO, João Ubaldo. Viva o povo brasileiro. Lisboa: Publicações Dom Quixote, 1995. Logo no início do texto, a substituição de palavras como “dinheiro” por “verba”, \"furto\" por \"apropriação\" e \"assassinato\" por \"execução\" constitui uma estratégia estilística conhecida como",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "hipérbole.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "eufemismo.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "ironia.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "metonímia.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "antítese.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q10",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "portuguese",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Leia a estrofe-refrão da canção “Mama África”, escrita por Chico César em 1995.\n\nMama África A minha mãe É mãe solteira E tem que fazer mamadeira Todo dia Além de trabalhar Como empacotadeira Nas Casas Bahia https://www.letras.mus.br/chico-cesar/45197/ Na caracterização da personagem, os substantivos \"mamadeira\" e \"empacotadeira\" são empregados para descrever aspectos de sua rotina. Em relação à formação de palavras, ambos resultam do processo de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "composição por justaposição.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "derivação prefixal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "derivação parassintética.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "derivação sufixal.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "derivação regressiva.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q11",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "raciocinio-logico",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para a impressão das provas do segundo bimestre, a direção de uma escola comprou um lote de pacotes de papel. Inicialmente, a razão entre o número de pacotes destinados ao Ensino Fundamental I e o número de pacotes destinados ao Ensino Fundamental II era de 3 para 5, nessa ordem. Antes de iniciar as impressões, a coordenação reformulou o planejamento e decidiu transferir 18 pacotes do Ensino Fundamental II para o Ensino Fundamental I. Após essa movimentação, as quantidades de pacotes de papel destinadas a cada um dos dois segmentos ficaram exatamente iguais. Nessas condições, o total de pacotes de papel comprados para a impressão das provas desse bimestre foi igual a",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "72.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "108.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "144.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "216.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "288.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q12",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "raciocinio-logico",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para uma atividade cultural integrada, a coordenação de uma escola convidará professores. Cada um dos professores convidados leciona em apenas uma das nove séries do Ensino Fundamental, do 1º ao 9º ano. Para garantir que haverá pelo menos três professores que lecionam em uma mesma série, a quantidade mínima de professores que devem estar presentes é igual a",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "3.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "10.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "18.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "19.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "27.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q13",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "raciocinio-logico",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Durante uma reunião de planejamento, a direção de uma escola apresentou a seguinte diretriz pedagógica aos docentes: \"Se o estudante participa das atividades de monitoria, então ele melhora seu desempenho nas avaliações regulares.\" Do ponto de vista da lógica proposicional, a negação da diretriz apresentada é:",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O estudante participa das atividades de monitoria e não melhora seu desempenho nas avaliações regulares.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O estudante não participa das atividades de monitoria e não melhora seu desempenho nas avaliações regulares.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O estudante não participa das atividades de monitoria ou melhora seu desempenho nas avaliações regulares.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Se o estudante melhora seu desempenho nas avaliações regulares, então ele participa das atividades de monitoria.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Se o estudante não participa das atividades de monitoria, então ele não melhora seu desempenho nas avaliações regulares.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q14",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "raciocinio-logico",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para organizar os materiais de contação de histórias, a equipe pedagógica de uma creche organizou os brinquedos em uma prateleira seguindo rigorosamente uma sequência lógica, com cinco tipos de objetos, que se repetem de forma constante na seguinte ordem:\n\nUrso – Cubo – Carro – Bola – Boneca – Urso – Cubo – Carro – Bola – Boneca – ... Mantendo-se estritamente esse padrão de repetição, o objeto que ocupará a 53ª posição dessa sequência será o(a)",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Bola.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Boneca.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Carro.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Cubo.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Urso.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q15",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "raciocinio-logico",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Durante o planejamento anual de uma escola, a direção organizou as atribuições de quatro professoras, Evelyn, Fernanda, Gabriela e Hélia, que lecionam nas disciplinas de Filosofia, Geografia, História e Sociologia, não necessariamente nessa ordem. Cada professora leciona em uma única disciplina e em um turno diferente: Manhã, Tarde, Noite ou Integral. Para montar o quadro de horários, a coordenação registrou as seguintes informações: • A docente de Filosofia leciona no turno da Noite e não é Fernanda nem Hélia; • Gabriela leciona no turno da Tarde; • Hélia não leciona Geografia nem Sociologia; • A docente de Sociologia leciona no turno da Manhã. Com base unicamente nessas informações, é correto afirmar que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Evelyn leciona Geografia no turno da Noite.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Fernanda leciona Sociologia no turno da Manhã.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Gabriela leciona Filosofia no turno Integral.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Hélia leciona História no turno da Manhã.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Hélia leciona Sociologia no turno da Tarde.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q16",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "atualidades",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O 20º Anuário Brasileiro de Segurança Pública, publicado em 2026 com dados referentes a 2025, indicou um crescimento nas ocorrências de mortes decorrentes de intervenção policial no país. O levantamento também destacou a situação da Bahia e o perfil predominante das vítimas desse tipo de ocorrência. De acordo com as tendências apresentadas, é correto afirmar que a Bahia",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "permaneceu entre os estados de maior letalidade policial, e as vítimas eram majoritariamente jovens e negras.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "registrou queda relevante da letalidade policial, e as vítimas eram majoritariamente adultas e brancas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "apresentou índices de letalidade policial próximos da média nacional, e as vítimas estavam distribuídas de modo racialmente equilibrado.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "concentrou casos de letalidade policial sobretudo em áreas rurais, e as vítimas eram majoritariamente pessoas de meiaidade.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "acompanhou a redução nacional da violência letal, e as vítimas não apresentaram um perfil social predominante.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q17",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "atualidades",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Lei nº 15.211/2025, conhecida como “ECA Digital”, estabelece deveres para os fornecedores de produtos e serviços digitais, com foco na proteção de crianças e adolescentes. Entre outros pontos, a norma trata da aferição de idade, da supervisão parental e da prevenção de riscos no ambiente digital. Quanto ao âmbito de aplicação da referida legislação, é correto afirmar que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "aplica-se às redes sociais e plataformas de vídeos, cabendo legislação específica para jogos e lojas de aplicativos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "alcança serviços acessíveis no país, desde que mantenham sede, representação ou infraestrutura em território nacional.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "abrange produtos e serviços utilizados por crianças e adolescentes no país ou de acesso provável por eles, ainda que operados do exterior.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "incide somente sobre serviços desenvolvidos no Brasil e destinados especificamente ao público infantojuvenil.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "limita-se aos serviços que coletam dados pessoais de menores, não alcançando produtos de entretenimento.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q18",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "atualidades",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Segundo balanço divulgado pelo Governo da Bahia, o Carnaval de 2026 atraiu cerca de 3,8 milhões de turistas e movimentou aproximadamente R$ 8,1 bilhões no estado. Em Salvador, a ocupação média dos meios de hospedagem chegou a 95%, e mais de 150 municípios baianos receberam apoio estadual para realizar suas programações. Considerados em conjunto, esses dados demonstram que o Carnaval baiano",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "produz seus efeitos econômicos nos circuitos tradicionais de Salvador, sem relevância para outras regiões do estado.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "funciona como fator temporário para a dinamização econômica e o alcance turístico em diferentes regiões do estado.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "tem relevância principalmente cultural, pois seus impactos econômicos permanecem restritos ao período da festa.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "depende sobretudo dos investimentos públicos estaduais para gerar receita e atrair visitantes durante o período.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "promove distribuição equilibrada da receita turística entre Salvador e os municípios do interior que realizam festejos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q19",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "atualidades",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A participação das mulheres nos espaços de representação política tem impulsionado o debate sobre mecanismos destinados a prevenir e combater a violência política de gênero. Nesse contexto, a Lei nº 14.192/2021 instituiu medidas voltadas à proteção dos direitos políticos das mulheres. Sobre esse tema, é correto afirmar que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a lei atribui aos partidos políticos a competência principal para investigar e punir essas condutas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "a proteção legal concentra-se nas candidaturas femininas e nas condutas praticadas durante o processo eleitoral.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "a caracterização da violência política depende da existência de vínculo partidário entre o autor e a vítima.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "a proteção prevista incide quando a conduta produz prejuízo comprovado ao resultado da eleição.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a norma responde a ações que dificultem os direitos políticos das mulheres, inclusive quando exercem funções públicas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q20",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "atualidades",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A 30ª Conferência das Nações Unidas sobre Mudança Climática (COP30) foi realizada em Belém, em novembro de 2025, sob a presidência brasileira. O encontro ocorreu em um contexto de cobrança por maior implementação dos compromissos climáticos internacionais. Sobre os resultados da COP30, é correto afirmar que a conferência",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "reformulou as bases do Acordo de Paris, estabelecendo novo modelo internacional de definição das metas climáticas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "concentrou suas decisões na redução de emissões, atribuindo menor relevância às medidas de adaptação climática.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "transferiu aos países desenvolvidos a condução das políticas de financiamento e cooperação climática internacional.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "reforçou a cooperação multilateral e a implementação dos compromissos já assumidos contra a crise climática.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "adotou um sistema internacional de sanções destinado aos países que não alcançassem suas metas nacionais.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q21",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma professora de 5º ano do Ensino Fundamental planeja desenvolver uma atividade do caderno pedagógico do Programa Nossa Rede que promove a pesquisa crítica de notícias. Na turma, há um estudante público da educação especial que não consegue ler as notícias. Para garantir a participação plena desse estudante, a professora decide realizar uma adaptação curricular que articule a inclusão escolar e educação midiática. Assinale a opção que apresenta uma estratégia adequada para articular esses dois objetivos.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Disponibilizar a notícia em formato de áudio e vídeo, permitindo que o estudante registre suas anotações por meio de desenho, e orientar todos os estudantes a verificar a fonte e a data da informação antes de considerá-la verdadeira.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Disponibilizar a notícia em formato de áudio e vídeo e propor ao estudante uma atividade de identificação das informações principais, substituindo a análise da fonte e da data por questões de compreensão do conteúdo, de acordo com suas possibilidades de participação.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Disponibilizar a notícia em formato de áudio e vídeo, mantendo para o estudante os mesmos procedimentos de registro utilizados pelos demais, de modo a assegurar que a adaptação não altere as características da atividade proposta para a turma.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Disponibilizar a notícia em formato de áudio e vídeo e orientar o estudante a registrar, por meio de desenho, as informações que considerar mais importantes, deixando a análise da fonte e da data a cargo dos demais estudantes, que poderão compartilhar posteriormente suas conclusões com a turma.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Disponibilizar a notícia em formato de áudio e vídeo e manter os objetivos de análise crítica, realizando individualmente com o estudante a leitura e a verificação da fonte e da data em espaço separado da sala, enquanto os demais desenvolvem essas etapas em pequenos grupos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q22",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Os momentos de transição das crianças entre instituições educacionais, tanto entre as etapas da Educação Infantil (E.I), quanto da E.I. para o Ensino Fundamental (E.F.), exigem um olhar dos profissionais sobre os processos vivenciados por elas e a criação de estratégias adequadas para esse fim. Conforme previsto pelos documentos oficiais nacionais e pelos documentos oficiais do Município de Salvador, as opções a seguir apresentam ações que as instituições de Educação Infantil devem buscar, à exceção de uma. Assinale-a.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Planejar e efetivar o acolhimento das crianças e de suas famílias quando ingressam na nova unidade escolar, considerando a adaptação às novas práticas pedagógicas dessa escola.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Priorizar a observação atenta das crianças e mediar as relações que elas estabelecem entre si, com os outros e com o ambiente, para orientar o processo de transição das crianças entre as turmas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Planejar o trabalho pedagógico reunindo as equipes da creche e da pré-escola, acompanhado de relatórios descritivos das turmas e das crianças, suas vivências, conquistas e planos de continuidade.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Prever formas de articulação entre os docentes da Educação Infantil e do Ensino Fundamental e providenciar os registros – portfólios, relatórios, documentação da frequência das crianças.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Permitir aos docentes do E.F. conhecer os processos de aprendizagem das crianças vivenciados na E.I., uma vez que a transição entre esses dois segmentos constitui uma ruptura no percurso escolar.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q23",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Inspirada na Copa do Mundo de futebol, uma turma de 3º ano quis organizar um campeonato com todos os alunos. Após decidirem que haverá 4 equipes, a professora perguntou quantos confrontos são necessários para que todas as equipes joguem entre si. Parte dos alunos demonstrou dificuldade para fazer uma análise combinatória simples, afirmando que quatro equipes têm de fazer quatro jogos. Considerando esse contexto e a articulação entre letramento matemático e pensamento computacional nos Anos Iniciais do Ensino Fundamental, analise as propostas de atividades a seguir. I. Listar os possíveis confrontos um por um, favorecendo a combinação de informações e a decomposição do problema. II. Organizar confrontos em uma tabela, favorecendo a representação e a organização das informações. III. Elaborar uma fórmula combinatória para determinar o número de confrontos, mobilizando o princípio multiplicativo e generalizando o padrão encontrado por meio da fórmula. Está correto o que é apresentado em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q24",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Leia o trecho do discurso de Anísio Teixeira, na inauguração do Centro Educacional Carneiro Ribeiro, em 1950. Desejamos dar, de novo, à escola primária, o seu dia letivo completo. Desejamos dar-lhe os seus cinco anos de curso. E desejamos dar-lhe seu programa completo de leitura, aritmética e escrita, e mais ciências físicas e sociais, e mais artes industriais, desenho, música, dança e educação física. Além disso, desejamos que a escola eduque, forme hábitos, forme atitudes, aspirações culturais, prepare, realmente, uma criança para a sua civilização. Revista Brasileira de Estudos Pedagógicos, v.31, n.73, 1959. p.78-84. Considerando a concepção de educação integral presente no modelo original do Centro Educacional Carneiro Ribeiro (Escola Parque) e sua relação com o Programa \"Nossa Rede Educação Integral em Tempo Integral\", instituído pelo Decreto nº 38.734/2024, assinale a afirmativa correta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A Escola Parque foi concebida para as elites baianas, com foco em Artes, e reuniu obras de artistas renomados como Carybé, enquanto a rede municipal atende 103 escolas em tempo integral.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A Escola Parque de 1950 foi planejada com base no conceito de \"território educativo\" então vigente na legislação federal, princípio que o Decreto nº 38.734/2024 manteve sem alterações.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A Escola Parque e o Programa \"Nossa Rede Educação Integral em Tempo Integral\" têm como característica comum a oferta de oficinas profissionalizantes no contraturno e de atividades como projetos de meio ambiente, cultura e lazer.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O Decreto nº 38.734/2024 deu continuidade ao modelo de gestão democrática que Anísio Teixeira iniciou na Escola Parque, em 1950, quando um conselho de educadores participava das decisões da escola.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A Escola Parque e o Programa “Nossa Rede Educação Integral em Tempo Integral” têm em comum a ampliação da jornada, a oferta de refeições e a articulação entre ensino regular e atividades artístico-culturais como via de formação integral da criança.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q25",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma escola municipal de Salvador, com base nas diretrizes da Secretaria Municipal da Educação (SMED), decidiu que a Educação Interétnica deve atravessar todo o currículo. A equipe gestora convocou reuniões com professores, funcionários, famílias e representantes da comunidade para discutir como fazer isso. Durante o processo, surgiram diferentes propostas. Com base na Lei de Diretrizes e Bases da Educação Nacional (LDB) (arts. 12, 13 e 14), nas Diretrizes Pedagógicas da SMED e no princípio constitucional da gestão democrática, assinale a opção que apresenta o encaminhamento mais adequado.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A equipe gestora escolar elabora um capítulo do Projeto Político-Pedagógico (PPP) sobre Educação Interétnica e o submete à aprovação do Conselho Escolar, uma vez que se trata de diretriz da SMED que deve ser cumprida rigorosamente.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Os professores de História e Língua Portuguesa elaboram projetos interdisciplinares sobre cultura afro-brasileira e indígena, que são incorporados ao PPP e executados por eles, cabendo às demais áreas manter seus planejamentos inalterados.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A escola realiza um processo coletivo de construção do PPP envolvendo os docentes, a comunidade escolar e o Conselho Escolar, definindo de forma participativa como a Educação Interétnica será transversalizada em todas as áreas do conhecimento.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A SMED envia às escolas um PPP padronizado com as diretrizes da Educação Interétnica já incorporadas, cabendo à unidade escolar executar o planejamento, sem alterações, para garantir a uniformidade da política municipal de Salvador.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O diretor da escola, com base no Referencial Curricular Municipal, elabora o planejamento anual das atividades relacionadas à Educação Interétnica, com enfoque na cultura afro-brasileira, e o apresenta aos professores no início do ano letivo para execução.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q26",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O Censo Escolar 2025 registra 82% de crescimento nas matrículas da educação especial desde 2021, mas apenas 49,7% dos estudantes recebem Atendimento Educacional Especializado (AEE). O AEE é organizado por meio do Plano de Atendimento Educacional Especializado (PAEE), que define os recursos, as estratégias e os serviços necessários a cada estudante. Na Bahia, apesar da existência de legislação e orientações específicas, como as Diretrizes SEC/BA 2026, o PDI e as Trilhas Formativas, a cobertura do AEE permanece abaixo da média nacional. Considerando esse contexto, assinale a opção que apresenta uma análise correta sobre um dos fatores que podem dificultar a efetivação do AEE.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A exigência de laudo médico como requisito para o AEE constitui barreira ao acesso ao atendimento, pois o Decreto nº 12.686/2025 estabelece que o PAEE não se condiciona à apresentação de diagnóstico clínico.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A baixa cobertura do AEE decorre do fato de que a maioria dos estudantes da educação especial permanece em escolas especializadas e classes especiais exclusivas, inviabilizando a oferta integrada do atendimento.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A resistência das famílias em enviar seus filhos no contraturno, por falta de transporte e merenda, constitui o principal fator responsável pela baixa cobertura do AEE.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O estudo de caso, que fundamenta o PAEE, dispensa a atuação do professor do AEE na Educação Infantil, pois nessa etapa o atendimento é responsabilidade exclusiva do professor da classe comum.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A qualificação dos professores do AEE decorre da exigência de apenas 80 horas de formação continuada, carga que se mantém inalterada desde a Resolução CNE/CEB nº 4/2009.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q27",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Brincar é repetir e recriar ações prazerosas, expressar situações imaginárias, criativas, compartilhar brincadeiras com outras pessoas, expressar sua individualidade e sua identidade, explorar a natureza, os objetos, comunicar-se e participar da cultura lúdica para compreender seu universo. Ainda que o brincar possa ser considerado um ato inerente à criança, exige um conhecimento, um repertório que ela precisa aprender. Brinquedos e Brincadeiras de creches - compromisso nacional pela qualidade e equidade na educação infantil, Brasília, 2026. Nesse processo, considerando a atuação do professor, assinale a afirmativa que apresenta uma ação corretamente articulada com as Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI).",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Centrar-se na aquisição de brinquedos sintéticos, que não causem acidentes, com a finalidade de favorecer um ambiente que possibilite a expressão e a autonomia das crianças.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Preservar a interação entre as crianças e entre crianças e adultos de maneira fluida e não direcionada pelo professor, para dar leveza ao brincar livre na infância.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Ampliar o repertório lúdico do universo das crianças, apresentando modelos de brincadeiras e formas de expressão que possam ser incorporados às experiências infantis, de acordo com os objetivos pedagógicos definidos pelo professor.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Articular condições de organização para as experiências com brincadeiras e de interação com as crianças, compartilhando a construção de significados.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Realizar mediação com a intenção das crianças experimentarem gestos, movimentos e brincadeiras da cultura, preparando-as para a próxima etapa escolar.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q28",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O PROSA (Programa Salvador Avalia), avaliação em larga escala da Secretaria Municipal de Educação de Salvador, é aplicado aos estudantes do Ensino Fundamental, com função diagnóstica no início do ano letivo e formativa ao longo do percurso, com devolutiva de resultados por escola, turma e estudante. Uma professora do 3º ano do Ensino Fundamental recebeu os resultados do PROSA de sua turma e identificou que 55% dos estudantes não consolidaram habilidades de leitura previstas para o 2º ano. Considerando a articulação entre avaliação e planejamento pedagógico, analise as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa. ( ) A professora deve replanejar as sequências didáticas das próximas semanas, priorizando as habilidades não consolidadas e articulando intervenções pedagógicas diversificadas com acompanhamento processual da turma. ( ) A professora deve utilizar os resultados para organizar os estudantes em grupos de aprendizagem conforme os níveis de desempenho identificados, mantendo objetivos e atividades diferenciados para cada grupo até que as habilidades avaliadas sejam consolidadas. ( ) A professora deve compartilhar com os estudantes e suas famílias os resultados individuais, orientando-os sobre as habilidades que precisam ser desenvolvidas e recomendando atividades complementares de estudo em casa para favorecer a superação das dificuldades. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "V - F - V.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "F - V - V.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V - F - F.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "F - V - F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "V - V - V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q29",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "MOSTRA DE CIENTISTAS NEGROS E NEGRAS É REALIZADA NA ESCOLA MUNICIPAL DEPUTADO GERSINO COELHO Na manhã desta quarta-feira (11), a Escola Municipal Deputado Gersino Coelho, situada no Doron, (GRE- Cabula) realizou a Primeira Mostra de cientistas negros e negras. “Essa Mostra encerra todo o trabalho construído durante o ano letivo, com a descoberta desses cientistas que contribuíram para o enriquecimento da nossa história e, através da leitura e das pesquisas, descobrimos a importância do povo negro na construção da nossa ciência”, disse a professora do Ensino Fundamental 2 e idealizadora do projeto, Lorena Bárbara Santos Costa. Secretaria de Educação da Prefeitura de Salvador, 11/12/2019: https://educacao3.salvador.ba.gov.br/ Tendo em vista a iniciativa apresentada, analise as contribuições da Mostra listadas a seguir para o trabalho pedagógico e para a formação dos estudantes. I. A valorização dos estudantes diante das contribuições da população negra para a produção de conhecimentos e a ampliação do acesso a diferentes referências de cientistas e pesquisadores. II. A aproximação acadêmica e afetiva dos diversos estudantes às personalidades estudadas e a reverberação na construção da autoestima e da identidade positiva racial de cada um. III. A reflexão dos estudantes sobre quem foi historicamente legitimado como produtor de conhecimento e o alinhamento à educação problematizadora defendida por Paulo Freire. Está correto o que se apresenta em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "I e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q30",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma professora do 1º ano do Ensino Fundamental planejou uma pesquisa na internet sobre reciclagem. Além de ampliar os conhecimentos científicos dos estudantes, ela pretende desenvolver práticas de linguagem relacionadas à leitura, à produção e ao tratamento das diferentes linguagens. Considerando os princípios da BNCC para o trabalho com textos em ambientes digitais, o planejamento da atividade deve necessariamente contemplar a",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "interação com textos predominantemente verbais, utilizando imagens como elementos ilustrativos, de modo que a leitura do texto escrito seja suficiente para a compreensão do conteúdo.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "combinação de textos com diversas linguagens e códigos, incluindo não somente texto escrito, mas também imagens estáticas e em movimento, como vídeos e animações.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "priorização do estudo das convenções gramaticais e ortográficas presentes nos textos digitais, utilizando os demais recursos semióticos como elementos acessórios.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "reflexão crítica e autônoma sobre a fidedignidade das informações, com base no algoritmo da plataforma selecionada.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "promoção de uma situação de leitura de acordo com as orientações da BNCC, garantindo a distribuição adequada dos gêneros textuais.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q31",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Durante uma reunião com a equipe pedagógica do 4º ano, os docentes decidiram ler aos alunos a reportagem: “Escola pública da Bahia é a primeira do norte e nordeste do Brasil a receber certificação ‘Lixo Zero’ por ONG internacional” (reportagem divulgada no G1 BA e TV São Francisco, 17/12/2023). Na mesma reunião, a equipe acordou a utilização da leitura da reportagem mencionada para incentivar os alunos a se envolverem em práticas socioambientais. Para isso, cada professor sugeriu um plano de aula distinto. Considerando a intencionalidade pedagógica docente, assinale a opção que descreve o planejamento mais coerente com a BNCC e as Diretrizes Curriculares Nacionais.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A criação de um evento de um dia inteiro destinado a ações para o meio ambiente, de modo a desenvolver o engajamento dos estudantes e da comunidade.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A pesquisa dos estudantes sobre problemas da escola e do entorno, com mediação do professor, articulando qualidade de vida à responsabilidade socioambiental.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A reflexão dos estudantes sobre os problemas da comunidade da qual fazem parte, para criarem sozinhos soluções permanentes que promovem a cidadania.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Aulas focadas na interdisciplinaridade das áreas, articulando os conhecimentos dos professores aos conteúdos relacionados às questões socioambientais, de modo a orientar os estudantes na compreensão dos problemas identificados.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A execução de um projeto transdisciplinar, contemplando momentos de pesquisa de campo dos estudantes com todas as etapas previstas e os resultados esperados.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q32",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-pedagogicos",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Considerando as concepções pedagógicas contemporâneas que pautam as Diretrizes Curriculares Nacionais e a BNCC, assinale a opção que apresenta práticas pedagógicas voltadas à convivência e ao respeito às diferenças, adequadas à atuação de um professor de Educação Infantil diante de conflitos recorrentes entre as crianças.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Organização da rotina, com atuação sistemática do docente, que garante a internalização de regras e normas de convivência indispensáveis à adaptação das crianças à cultura escolar.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Estratégias e atividades previamente definidas pelo professor, com o objetivo de orientar e acompanhar mudanças observáveis nos comportamentos de cada criança diante das situações de conflito.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Rodas de conversa com a mediação do professor, priorizando o desenvolvimento socioafetivo das crianças como eixo central da educação integral e favorecendo a expressão de sentimentos e pontos de vista.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Formação de variados agrupamentos das crianças, a fim de interagirem com seus pares, utilizando diferentes linguagens e ampliando o conhecimento de si e do outro.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Valorização da autonomia e da livre expressão das crianças nas brincadeiras, para que construam estratégias próprias para lidar com os conflitos nas interações entre os pares.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q33",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O financiamento da Educação Básica no Brasil é regido por uma série de regras. Entre elas, está o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB), que foi regulamentado pela Lei Federal nº 14.113/2020. Ele regulamenta o modelo de financiamento da Educação Básica pública, estabelecendo regras para a distribuição de recursos e para a aplicação de investimentos na educação. A partir do exposto, assinale a opção correta quanto à atuação do FUNDEB.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Trata-se de mecanismo de financiamento da educação básica pública, sendo vedada a destinação de seus recursos a instituições comunitárias, confessionais ou filantrópicas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Trata-se de um fundo nacional de valorização dos profissionais da educação, incluindo os professores das instituições de ensino superior públicas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "É responsável pelo repasse de recursos financeiros para a Educação Infantil, viabilizando a manutenção estrutural das unidades escolares.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Trata-se de um fundo permanente destinado ao financiamento da Educação Básica pública, valorizando a remuneração dos profissionais da educação.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "É responsável pela remuneração do magistério mediante o repasse de, no mínimo, 25% (vinte e cinco por cento) dos recursos do fundo.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q34",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Busca Ativa Escolar é uma estratégia composta por uma metodologia social e uma ferramenta tecnológica, disponibilizadas gratuitamente para estados e municípios, cuja intenção é apoiar os governos na identificação, registro, controle e acompanhamento de crianças e adolescentes que estão fora da escola ou em risco de evasão. Adaptado de https://buscaativaescolar.org.br/ Em Salvador, a equipe de Busca Ativa da Secretaria Municipal da Educação (SME) identificou, no bairro de Pernambués, duas crianças não matriculadas na rede regular de ensino: uma de 2 anos, cuja família optou por não a matricular na creche, uma vez que considerava a criança “muito pequena”, e outra de 4 anos, cuja família alegou que estava aguardando \"vaga na escola perto de casa\". Considerando os dois casos descritos, analise os encaminhamentos apresentados a seguir, julgando cada afirmativa como verdadeira (V) ou falsa (F). ( ) Para a criança de 2 anos, a equipe deve observar a legislação e orientar a família sobre o direito à Educação Infantil, pois a matrícula não é obrigatória nessa faixa etária, conforme a legislação educacional. ( ) Para a criança de 4 anos, a equipe deve adotar as providências necessárias para assegurar sua matrícula, porque a Emenda Constitucional nº 59/2009 tornou obrigatória a pré-escola, e a omissão da família caracteriza, por si só, infração administrativa passível de notificação ao Conselho Tutelar. ( ) Em ambos os casos, a atuação da Busca Ativa se limita à identificação e à orientação das famílias, mas, no caso da criança de 4 anos, pode haver responsabilização da família pelo descumprimento do dever de matrícula. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "V – F – F.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "F – F – V.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "F – V – V.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "V – F – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q35",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Base Nacional Comum Curricular (BNCC) define um conjunto de aprendizagens essenciais que todos os alunos devem desenvolver ao longo da Educação Básica. Após a leitura do livro “Uma lagarta muito comilona”, a professora Ivete levou as crianças de sua sala à feira livre, que fica na mesma rua da escola. No retorno, após fazer um lanche com as frutas compradas no passeio, a professora pediu às crianças que formassem pequenos grupos e fizessem um relato verbal e gráfico do passeio, que ficaria exposto no mural da escola. Nessa atividade, são mobilizados quatro dos cinco campos de experiências descritos na BNCC. Assinale o campo de experiências que não está diretamente contemplado na proposta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Espaços, tempos, quantidades, relações e transformações.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Corpos, gestos e movimentos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O eu, o outro e o nós.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Traços, sons, cores e formas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Escuta, fala, pensamento e imaginação.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q36",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Considerando o que estabelece a Lei de Diretrizes e Bases da Educação Nacional (LDB), instituída pela Lei nº 9.394/1996, sobre a organização da educação nacional, analise o quadro a seguir, que apresenta as etapas da Educação Básica e sua organização.\n\nCom base nas etapas apresentadas no quadro e nas modalidades de educação previstas na legislação em vigor, assinale a afirmativa correta.",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q36-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A Educação Infantil e o Ensino Médio são classificados pela LDB como modalidades de ensino, enquanto a Educação Especial e a Educação do Campo correspondem às etapas iniciais do fluxo escolar.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O Ensino Fundamental é a única etapa obrigatória e gratuita da Educação Básica, ficando a Educação Infantil e o Ensino Médio definidos como modalidades facultativas a cargo prioritário dos municípios.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A Educação Básica é composta por etapas (Educação Infantil, Ensino Fundamental e Ensino Médio) e modalidades de ensino (Educação de Jovens e Adultos e Educação Especial), que adequam a oferta às necessidades dos educandos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "As modalidades de ensino referem-se estritamente aos diferentes níveis de escolarização formal, ao passo que as etapas constituem os tipos de gestão administrativa (federal, estadual e municipal).",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A Educação Profissional e Tecnológica constitui uma etapa independente e autônoma que substitui o Ensino Médio para estudantes que optam pela formação técnica direta na Educação Básica.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q37",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A Lei nº 14.533/2023, que instituiu a Política Nacional de Educação Digital (PNED), reforçou a importância da educação digital no contexto escolar, contemplando dimensões relacionadas ao desenvolvimento de competências para o uso crítico, responsável e consciente das tecnologias digitais. Nesse contexto, a ampliação da infraestrutura tecnológica das escolas deve ser acompanhada da integração desses recursos às práticas pedagógicas, de modo a favorecer o desenvolvimento efetivo dessas competências. Em uma escola de Ensino Fundamental, entretanto, a gestão escolar observou que, embora a educação digital seja pauta de reuniões pedagógicas, os recursos tecnológicos permanecem subutilizados, limitando-se, por vezes, à exibição de vídeos, sem avançar para práticas que promovam o desenvolvimento de competências digitais e informacionais. A partir do conceito da cidadania digital, assinale a opção que apresenta uma prática educacional coerente com esse conceito.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Desenvolver projetos pedagógicos em que os estudantes pesquisem, avaliem a confiabilidade das fontes, produzam e compartilhem conteúdos digitais de forma crítica, ética e responsável, com mediação do professor e articulação com os componentes curriculares.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Buscar avançar na confecção de vídeos educativos pelos professores em substituição das aulas expositivas, pois numa sociedade digital a exibição de conteúdo audiovisual pode ser um recurso válido para o letramento digital dos estudantes.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Realizar pesquisas orientadas na internet, com roteiro previamente elaborado pelo professor, priorizando a eficiência na localização das informações e o domínio técnico das ferramentas de busca.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Proporcionar o uso dos recursos digitais no momento de avaliação com a aplicação de provas, testes, questionários, com vistas a desenvolver o domínio técnico das ferramentas tecnológicas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Disponibilizar os equipamentos tecnológicos aos estudantes com familiaridade em ferramentas digitais, priorizando o seu avanço por considerar esse conhecimento especializado.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q38",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para garantir o direito à educação de todos, a rede municipal de Salvador estabelece atribuições específicas para o Professor do Atendimento Educacional Especializado (AEE) e para o Professor de classe comum. Na Educação Infantil, a política educacional também contempla a Atenção Precoce, prevista na Lei nº 14.880/2024 para crianças de 0 a 3 anos, e adota o Desenho Universal para a Aprendizagem (DUA) como estratégia pedagógica aplicável às diferentes etapas da educação, com particularidades nessa etapa. Considerando essas atribuições, estratégias e políticas, relacione os termos a seguir às respectivas características. 1. Professor do AEE 2. Professor de classe comum 3. Atenção Precoce 4. DUA ( ) Propõe múltiplos meios de representação, expressão e engajamento que, na Educação Infantil, podem ser aplicados por meio de brincadeiras, interações e exploração multissensorial. ( ) Implementa adaptações razoáveis previstas no Plano de Desenvolvimento Individualizado (PDI), aplicando acessibilidade curricular, e ministra o currículo comum a todos, considerando a diversidade, sem propor percurso curricular reduzido ou individualizado. ( ) Atua de forma colaborativa e articulada ao cotidiano educativo, identificando e contribuindo para a eliminação de barreiras à participação e à aprendizagem, contribuindo para a autonomia da criança, sem substituir o ensino regular. ( ) Articula diversas áreas como saúde, assistência social e educação, em um trabalho intersetorial voltado ao atendimento de crianças de 0 a 3 anos com atrasos no desenvolvimento ou risco de sofrer atrasos. Assinale a opção que indica a sequência correta, na ordem apresentada.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "1 – 2 – 3 – 4.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "4 – 2 – 1 – 3.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "3 – 1 – 4 – 2.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "2 – 4 – 1 – 3.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "4 – 3 – 2 – 1.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q39",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "No dia 8 de março de 2026, a Lei nº 13.257/2016, que instituiu o Marco Legal da Primeira Infância, completou uma década de vigência no Brasil. Considerando as diretrizes e os avanços promovidos pelo Marco Legal na formulação e implementação de políticas públicas para a primeira infância, assinale a afirmativa correta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A organização de debates sobre a primeira infância na agenda pública, com a definição de conceitos relativos ao desenvolvimento humano nessa fase, de 0 a 5 anos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "A indicação da avaliação, em teste, de uma abordagem intersetorial entre áreas como saúde, educação e assistência social, voltada ao desenvolvimento integral da criança.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O reforço do princípio da igualdade, para que sejam valorizadas as singularidades das infâncias quilombola, indígena, urbana e de outros contextos sociais e culturais.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A implicação de que o Estado estabeleça planos de acesso à educação e aos cuidados desde a primeira infância, prevenindo problemas de saúde e atrasos no desenvolvimento.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A prioridade, nos programas de apoio, para bebês, crianças e famílias em situação de vulnerabilidade e risco, bem como para crianças com deficiência, a partir dos 3 anos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q40",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "legislacao-educacional",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Durante longo período, o ensino tradicional da História privilegiou uma perspectiva eurocêntrica na abordagem da formação histórica do Brasil. A charge a seguir problematiza essa perspectiva ao representar diferentes sujeitos como participantes da construção das narrativas sobre o país.\n\nAutor: JUNIÃO - Fonte: https://juniao.com.br/chargecartum/ Ao a trabalhar a charge com uma turma de 5º ano, uma professora de Língua Portuguesa deparou-se com o riso de alguns alunos, que ironizaram as personagens indígena e negra, enquanto elogiaram o homem branco de terno. Diante dessa situação, assinale a opção que apresenta a mediação pedagógica adequada da professora, considerando a leitura da charge e os princípios das Leis nº 10.639/2003 e nº 11.645/2008, que determinam a inserção da história e da cultura afro-brasileira e indígena no currículo escolar.",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q40-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Analisar os recursos expressivos e a ironia da charge, orientando os estudantes a respeitar as diferentes personagens e evitando discutir os comentários sobre suas características físicas e culturais, para não interferir nas opiniões individuais dos alunos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Trabalhar a história do Brasil a partir da pluralidade, valorizando as matrizes indígena e africana como constituintes da nação, bem como as características de subalternidade.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Promover debates sobre o racismo estrutural e a diversidade estética, ressaltando e valorizando os processos de miscigenação do Brasil, com ênfase nas relações históricas de subalternidade, sem priorizar a análise dos recursos expressivos e da construção de sentidos da charge.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Promover debates sobre a diversidade estética, ressaltando os processos de miscigenação como expressão da diversidade que caracteriza a formação da sociedade brasileira e como forma de superar as distinções entre grupos étnico-raciais.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Analisar os recursos expressivos e a ironia do gênero charge, problematizando os estereótipos eurocêntricos e valorizando as matrizes indígena e afro-brasileira na formação da sociedade brasileira. (Educação Infantil ao 5º ano)",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q41",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "As pesquisas mostram uma tendência natural da criança para a poesia, e várias são as razões disso. É muito comum compararmos a criança e o poeta. Realmente, o mundo infantil é cheio de imagens, como o campo da poesia. A fantasia e a sensibilidade caracterizam a ambos. A todo momento surpreendemos nas crianças falas altamente poéticas. O predomínio da linguagem afetiva existe na poesia e na criança. A primeira forma de expressão do homem em sua história é a primeira a encontrar ressonância na alma infantil CUNHA, M. A. A. Literatura infantil - teoria e prática. São Paulo: Ática, 2006. p. 118-119 A progressão argumentativa do trecho se constrói principalmente pela",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "apresentação de resultados de pesquisas seguida da exemplificação de práticas pedagógicas relacionadas ao ensino da poesia.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "caracterização do universo infantil, seguida da apresentação de exemplos de manifestações poéticas das crianças, para demonstrar a presença da poesia no cotidiano infantil.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "comparação entre diferentes concepções de infância para valorizar a linguagem poética em relação às demais formas de expressão.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "defesa da afinidade natural da criança com a poesia, sustentada pela aproximação entre o universo infantil e a linguagem poética.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "enumeração de características da poesia com o objetivo de defini-la sob uma perspectiva histórica e conceitual, à luz da literatura infantil.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q42",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O verbo ler não suporta o imperativo. Aversão que partilha com alguns outros: o verbo ‘amar’... o verbo ‘sonhar’... Bem, é sempre possível tentar, é claro. Vamos lá: ‘Me ame!’ ‘Sonhe!’ ‘Leia!’ ‘Leia logo, que diabo, estou mandando você ler!’ ー Vá para o seu quarto e leia! Resultado? Nulo. PENNAC, D. Como um romance. Rio de Janeiro: Rocco, 1993. p. 13. A reflexão construída no trecho apoia-se, principalmente, na ideia de que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "a leitura torna-se mais eficaz quando decorre da insistência de quem deseja formar novos leitores.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "certas experiências humanas, embora possam ser objeto de uma ordem, dependem da adesão voluntária de quem as realiza.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "o emprego do modo imperativo evidencia que a leitura constitui uma obrigação indispensável à formação do indivíduo.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "verbos como ler, amar e sonhar apresentam restrições de uso que impedem sua ocorrência no modo imperativo.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "a resistência à leitura decorre principalmente da forma como as ordens são formuladas pelos interlocutores.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q43",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Colônia de Portugal, o Brasil sofria sua influência também no campo da Literatura, evidentemente ligado às contingências histórico-econômicas. Sem tradição própria, a evolução de nossas letras dabateu-se entre a importação pura e simples dos modismos literários e a tentativa de afirmação da nacionalidade. Assim, a literatura infantil permanece no Brasil inteiramente dominada pela metrópole até o aparecimento de Monteiro Lobato, o primeiro a conseguir uma obra de ficção com características literárias. SANDRONI, L. De Lobato a Bojunga: as reinações renovadas. Rio de Janeiro: Nova Fronteira, 2011. p. 29. A concepção de literatura infantil brasileira apresentada no trecho permite compreender que essa produção literária",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "consolidou uma tradição própria desde o período colonial, embora influenciada por modelos literários portugueses.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "desenvolveu-se sob influência da literatura portuguesa, preservando-a mesmo após a renovação iniciada por Lobato.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "estabeleceu-se de forma independente dos modelos europeus, em razão das especificidades culturais brasileiras.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "abandonou as influências externas ao priorizar a valorização de elementos da cultura nacional.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "permaneceu inicialmente vinculada a modelos externos, passando depois a apresentar maior autonomia literária.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q44",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Foram dez letras que chegaram de repente, e o Menino Maluquinho achou até que tivesse levado um choque! “O que foi isso?”, pensou ele. “Será que entrou alguma coisa na minha panela?” Dentro dela não havia nada, mas na cabeça dele tinha nascido uma novidade. Uma maluquice? Uma nova ideia? Uma filosofia do avô? Não, pelo contrário, ou quase. Vai saber o que é sonho verdade ou fantasia? O fato é que na mente do menino haviam entrado letras inesperadas e ele estava considerando aquilo bastante divertido: E A M P P A E R R S. FILHO, M. M M M M M - Mônica e Menino Maluquinho na Montanha Mágica. São Paulo: Melhoramentos, 2018. p. 4. Considerando como objetivo pedagógico da prática de leitura levar os alunos a compreender como os recursos de pontuação participam da construção dos sentidos do texto, uma habilidade a ser desenvolvida com alunos dos Anos Iniciais seria a de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "reconhecer a função dos sinais de pontuação na organização das informações do texto, observando sua relação com a estrutura narrativa.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "perceber que a pontuação contribui para a construção dos sentidos do texto, marcando mudanças de ritmo, expressividade e hesitação do personagem.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "identificar os diferentes sinais de pontuação empregados no texto, relacionando-os aos usos previstos pela norma-padrão da língua.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "compreender que os sinais de pontuação orientam a leitura do texto, principalmente ao indicar pausas e separar as falas dos personagens.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "analisar o emprego dos sinais de pontuação como recurso de organização textual, considerando sua contribuição para a clareza da narrativa.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q45",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Leia o trecho a seguir, extraído da obra de literatura infantil das escritoras baianas Cássia Valle e Luciana Palmeira. Calu já ia começar a escrever uma nova história no seu bloquinho, quando, de repente, lembrou-se de que, na ilha onde tinha nascido e morava, não existia um museu para que todos pudessem entrar, percorrer, ver, ouvir, perceber, entender, sentir, e tocar. A menina pensou na possibilidade de a prefeitura transformá-la na criadora do Museu da Ilha chamada Boca do Rio. Ela imaginou logo que não ia prender a história numa única casa. Ela ia transformar vários cantos da ilha num pedaço de um grande museu. VALE, C. e PALMEIRA, L. Calu - uma menina cheia de histórias. Rio de Janeiro: Editora Malê Mirim, 2019. Considerando que o objetivo pedagógico da atividade é levar os alunos a compreender os sentidos que as palavras assumem no contexto em que são empregadas, a análise do verbo “prender”, em “não ia prender a história numa única casa”, possibilita desenvolver a habilidade de",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "compreender que o verbo assume sentido figurado no contexto, indicando a ideia de limitar ou restringir a circulação das histórias e memórias da ilha.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "reconhecer que o verbo mantém seu sentido literal, relacionado à necessidade de guardar fisicamente a história do seu povo em um espaço adequado.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "identificar que o verbo expressa a intenção da personagem de proteger a história da ilha, impedindo que ela seja modificada ao longo do tempo.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "perceber que o verbo estabelece uma relação de oposição entre a escrita das histórias e a criação de espaços destinados à memória coletiva.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "analisar que o verbo reforça a ideia de que as histórias da ilha devem permanecer preservadas dentro de locais de memória específicos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q46",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe a tirinha a seguir.\n\nAo explorar essa tirinha em uma atividade de leitura nos Anos Iniciais, o professor busca levar os alunos a compreender como as escolhas linguísticas contribuem para a caracterização da personagem e para a produção de efeitos de sentido na tirinha. Nesse contexto, é correto afirmar que as escolhas linguísticas do personagem Chico Bento",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q46-0.png",
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q46-1.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "contribuem para sua caracterização, revelando uma variedade da língua adequada ao contexto de interação e aos efeitos de sentido da tirinha.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "diferem da norma-padrão, podendo ser analisadas em comparação com outras formas de dizer, sem comprometer a compreensão da mensagem.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "reproduzem marcas da oralidade, cuja principal função é aproximar a linguagem escrita da fala cotidiana, tornando o diálogo mais espontâneo.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "representam um uso particular da língua, que pode ser comparado às formas previstas na norma-padrão em situações distintas de comunicação.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "evidenciam diferenças entre variedades da língua, cuja adequação depende das características da situação comunicativa e dos interlocutores envolvidos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q47",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A escrita inventada acompanhada de mediações pedagógicas, na fase inicial de aprendizagem da língua escrita, colabora significativamente para a compreensão da escrita alfabética pela criança, em seu uso tanto na escrita quanto na leitura. No entanto, após compreendido o princípio alfabético, é necessário, para o pleno domínio da leitura e da escrita, que a criança desenvolva habilidades de ler e escrever palavras com rapidez, fluência e de forma preferencialmente automática. SOARES, M. Alfabetização - a questão dos métodos. São Paulo: Contexto, 2018, p. 251. Considerando a concepção apresentada por Magda Soares neste trecho, uma prática pedagógica coerente com o desenvolvimento da alfabetização consiste em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "favorecer a escrita inventada como estratégia permanente de aprendizagem, priorizando a construção de hipóteses sobre a escrita em todas as etapas da alfabetização.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "articular atividades de reflexão sobre o sistema de escrita alfabética com práticas que promovam, progressivamente, fluência e automatização na leitura e na escrita.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "ampliar gradativamente o trabalho com a leitura e a escrita de palavras, após a compreensão do princípio alfabético, priorizando o contato frequente com diferentes textos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "desenvolver atividades de compreensão do sistema de escrita alfabética, associando-as ao uso de textos que ampliem as práticas sociais de leitura e escrita.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "promover situações de leitura e escrita desde o início da alfabetização, articulando a compreensão do sistema de escrita com práticas significativas de uso da língua.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q48",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Observe o cartaz de campanha a seguir.\n\nhttps://www.bahiajornal.com.br/noticia/92510/prefeitura-de-salvadorlanca-campanha-de-comunicacao-para-conscientizar-motociclistas Na compreensão do cartaz, a construção dos sentidos depende de uma habilidade de leitura relacionada à articulação entre diferentes linguagens. Essa habilidade consiste em",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q48-0.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "reconhecer que o pronome \"eles\" dispensa a explicitação de seu referente, conferindo objetividade ao slogan.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "identificar que a imagem exemplifica o conteúdo do texto verbal, estabelecendo com ele uma relação ilustrativa.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "inferir o referente do pronome \"eles\" pela articulação entre elementos verbais e não verbais.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "associar o pronome \"eles\" ao público-alvo da campanha, representado pelos motociclistas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "compreender que, enquanto a imagem identifica o referente do pronome \"eles\", o texto verbal amplia seus sentidos.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q49",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "EUA ENTERRAM CÁPSULA DO TEMPO PELOS 250 ANOS DA INDEPENDÊNCIA Mais de 200 objetos que retratam a vida, a cultura e a inovação dos Estados Unidos em 2026 foram selados na estrutura, que só será reaberta em 2276 A cidade de Filadélfia enterrou uma cápsula do tempo que será aberta apenas em 2276, durante as celebrações dos 500 anos da independência dos Estados Unidos. A iniciativa faz parte das comemorações do aniversário de 250 anos do país e reúne mais de 200 itens escolhidos para representar a vida, a cultura e a inovação americanas em 2026. https://www.cnnbrasil.com.br/internacional/eua-enterram-capsula-dotempo-pelos-250-anos-da-independencia/ Ao explorar essa notícia em uma atividade de leitura com alunos do 5º ano, o professor pode destacar que a diferença entre os tempos verbais empregados no título e no corpo do texto possibilita compreender que esses recursos",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "aproximam o leitor do acontecimento relatado, utilizando tempos verbais distintos para separar o fato principal das informações que contextualizam sua repercussão.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "estabelecem uma sequência cronológica entre os fatos, empregando o presente para apresentar o tema e o passado para organizar os acontecimentos.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "diferenciam informações principais e secundárias, reservando o presente aos fatos considerados mais relevantes e o passado aos detalhes que complementam a notícia.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "distinguem a função de cada parte da notícia, reconhecendo que o presente é empregando no título para produzir efeito de atualidade, enquanto o passado, no corpo do texto, pode situar o fato noticiado.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "evidenciam a objetividade característica do gênero, alternando os tempos verbais para distinguir a informação central das explicações que ampliam sua compreensão.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q50",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para trabalhar noções de orientação espacial e algoritmos, uma professora utilizou um tabuleiro quadrado com 4 linhas, numeradas de cima para baixo, de 1 a 4, e 4 colunas, identificadas da esquerda para a direita, pelas letras A, B, C e D.\n\nUm pequeno robô está na célula A4, virado para o Norte. Esse robô aceita apenas três tipos de comando: • AV(n): faz o robô avançar n casas na direção para a qual está virado; • VD: com base no sentido para o qual o robô está virado, gira 90 graus para a direita sem mudar de célula. • VE: com base no sentido para o qual o robô está virado, gira 90 graus para a esquerda sem mudar de célula. O robô foi programado para executar exatamente a seguinte sequência de instruções:\n\nAV(3) – VD – AV(2) – VD – AV(1) – VE – AV(1)\n\nApós a execução completa dessa sequência de instruções, o robô estará na célula",
+      "files": [
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q50-0.png",
+        "/data/fgv-peb1/assets/fgv-salvador-2026-peb1/q50-1.png"
+      ],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "C2, virado para o Leste.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "D2, virado para o Leste.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "D1, virado para o Norte.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "C1, virado para o Norte.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "B2, virado para o Sul.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q51",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A, B e C representam, cada um, algarismos fixos, não nulos e distintos entre si. O número ABC é aquele em que o algarismo A ocupa a casa das centenas, B ocupa a casa das dezenas e C, a das unidades. O número CBA é formado invertendo-se as posições dos algarismos A e C. Sabe-se que ABC é divisível por 5, CBA é divisível por 4 e que A + B + C = 12. A diferença entre o número AC (em que A ocupa a casa das dezenas e C, a das unidades) e o número BA (em que B ocupa a casa das dezenas e A, a das unidades) é divisível por",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "4.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "5.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "6.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "7.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "11.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q52",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para trabalhar noções de Educação Financeira, um professor apresentou a seguinte política de descontos de uma loja de materiais escolares: • compras de até R$ 100,00: sem desconto; • compras de R$ 100,01 a R$ 200,00: 10% de desconto; • compras acima de R$ 200,00: 20% de desconto. Os descontos são aplicados sobre o valor total de cada pagamento realizado. Assim, compras pagas separadamente recebem descontos de forma independente, enquanto compras pagas em um único caixa recebem desconto sobre o valor total da compra. Em seguida, propôs o seguinte desafio aos estudantes: \"Um cliente comprou R$ 80,00 em cadernos, R$ 90,00 em canetas e R$ 110,00 em mochilas. Se ele pagar todas as compras juntas em um único caixa, quantos reais economizará, em relação a pagar cada item separadamente?\" Ao acompanhar a resolução, o professor observou a resposta de um estudante: \"Se pagar separado: 80 não tem desconto, 90 não tem desconto e 110 tem 10% de desconto (11 reais). O desconto separado é de 11 reais. Se pagar tudo junto: a soma dá 280 reais, que ganha 20% de desconto (56 reais). Portanto, a economia do cliente ao pagar tudo junto será de 56 reais.\" Considerando o raciocínio apresentado pelo estudante e a mediação pedagógica necessária, assinale a opção que indica corretamente o erro do estudante e a intervenção mais adequada a ser realizada pelo professor.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O estudante errou ao calcular 20% de 280 reais; a intervenção adequada é mostrar a ele que 20% de 280 equivale a dividir 280 por 20, resultando em 14 reais de desconto.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O estudante acertou parcialmente o valor final da economia; a intervenção adequada do professor deve ser apenas validar a resposta e pedir que ele explique a estratégia para os colegas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O estudante calculou corretamente o desconto da compra conjunta, mas o confundiu com a economia obtida pela mudança na forma de pagamento; a intervenção adequada é pedir que ele compare a diferença entre o total que seria gasto no pagamento separado e o total gasto no pagamento conjunto.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "O estudante errou, pois poderia ter considerado a hipótese de pagar as compras de R$ 80,00 e de R$ 90,00 juntas, fazendo jus a um desconto de 10% sobre esses valores; a intervenção deve orientar a inclusão dessa possibilidade por ser a mais vantajosa.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "O estudante confundiu desconto com valor pago, pois o cliente pagará R$ 224,00 na compra conjunta; a intervenção adequada é solicitar que ele recalcule apenas o valor efetivamente pago após o desconto.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q53",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para explorar os conceitos de área e perímetro, um professor distribuiu malhas quadriculadas compostas por quadradinhos de 1 cm × 1 cm. Em seguida, apresentou a seguinte proposta: \"Desenhem, na malha, retângulos diferentes, mas que tenham todos uma área exatamente igual a 12 cm2. Depois, calculem o perímetro de cada retângulo desenhado.\" Ao acompanhar o trabalho, o professor observou que o estudante Lucas desenhou três retângulos diferentes cuja área mede 12 cm2, todos com lados de medidas inteiras. Lucas, então, concluiu: \"As três figuras que fiz ocupam a mesma área na folha. Logo, todas têm o mesmo perímetro.\" Assinale a opção que identifica corretamente o erro conceitual apresentado por Lucas e propõe uma intervenção pedagógica adequada para problematizar essa conclusão.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Lucas adotou a falsa premissa de que figuras com áreas iguais obrigatoriamente possuem o mesmo perímetro. A intervenção mais adequada é propor que ele contorne cada um dos três retângulos, contando os comprimentos na malha, constatando empiricamente a variação dos perímetros.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Lucas confundiu o conceito de área com o de perímetro ao interpretar que ambas as grandezas variam da mesma forma. A intervenção mais adequada é revisar as definições formais de área e perímetro antes de retomar a atividade.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Lucas demonstrou desconhecer o procedimento para calcular o perímetro de um retângulo. A intervenção mais adequada é explicar a expressão P = 2(b + h) e solicitar que ele recalcule os perímetros.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Lucas generalizou uma propriedade observada em casos particulares. A intervenção mais adequada é solicitar que desenhe novos retângulos de áreas diferentes para verificar se a relação entre área e perímetro permanece a mesma.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Lucas restringiu sua análise aos retângulos com lados inteiros. A intervenção mais adequada é solicitar que desenhe também retângulos com medidas fracionárias para confirmar que, nesses casos, área e perímetro passam a variar conjuntamente.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q54",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Em uma atividade sobre noções de probabilidade, a professora colocou em uma caixa três fichas numeradas com os algarismos 1, 2 e 3. O experimento consiste em retirar uma ficha, anotar o número, devolvê-la à urna e retirar uma segunda ficha. Ao listar os possíveis resultados na lousa, um estudante afirmou: “Professora, tirar 1 e depois 2 é a mesma coisa que tirar 2 e depois 1. Por isso, a chance de sair a dupla 1 e 2, em qualquer ordem, é a mesma chance de sair a dupla 1 e 1”. Considerando a análise do erro do estudante e as orientações metodológicas para o ensino de Matemática nos Anos Iniciais, assinale a opção que apresenta a intervenção pedagógica mais adequada para superar esse equívoco.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Explicar teoricamente ao estudante o conceito de par ordenado, demonstrando pela fórmula de arranjo com repetição que o espaço amostral é igual a 9.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Usar fichas de cores diferentes para a primeira e a segunda retirada, de modo a evidenciar que o evento sair 1 e 2 em qualquer ordem possui o dobro de chances de ocorrer em relação a sair 1 e 1.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Corrigir a afirmação do estudante solicitando que ele registre apenas as duplas distintas, sem considerar a ordem das retiradas, a fim de simplificar o espaço amostral.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Propor que os alunos realizem o experimento sem reposição da ficha, pois assim a ordem das retiradas deixará de ser importante para a contagem do espaço amostral.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Apresentar o conceito de combinação simples para a turma e mostrar que, como a ordem não importa, o evento 1 e 2 corresponde a um único elemento do espaço amostral.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q56",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma professora do 3º ano do Ensino Fundamental planejou uma aula sobre a compreensão do Sistema de Numeração Decimal (SND) e das operações de adição e subtração com reagrupamento (trocas). Para isso, ela organizou a turma em duplas e disponibilizou os seguintes recursos didáticos: 1. Material Dourado: cubinhos (unidades), barras (dezenas) e placas (centenas). 2. Jogo \"Nunca Dez\": os alunos lançam um dado, retiram a quantidade de cubinhos indicada e, a cada 10 cubinhos acumulados, devem trocá-los obrigatoriamente por 1 barra. 3. Software/Aplicativo de Manipulável Virtual: recurso em tablet no qual o aluno arrasta 10 cubinhos digitais para agrupá-los, observando a sua transformação em 1 barra, enquanto a escrita do número no quadro de ordens do software é atualizada automaticamente. Considerando as orientações metodológicas para o uso de materiais manipuláveis, jogos e tecnologias digitais no ensino de Matemática nos Anos Iniciais, assinale a opção correta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "O Material Dourado é um recurso de abstração completa, de modo que sua simples manipulação física garante, de forma automática, a apreensão do conceito de valor posicional, dispensando a mediação docente.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O jogo \"Nunca Dez\" promove a compreensão do princípio da composição e decomposição em base dez, demonstrando que o uso de jogos nos Anos Iniciais deve servir primariamente como treino de memorização tanto de algoritmos quanto de fatos básicos das operações.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "O manipulável virtual pode substituir integralmente os materiais concretos, pois permite a mesma experiência sensorial da manipulação física ao reproduzir as ações de agrupamento e troca, oferecendo condições equivalentes para a compreensão do valor posicional.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "A integração entre manipulação concreta, a ludicidade regrada e a representação digital dinâmica favorecem a construção de relações entre as ações realizadas, suas representações e a linguagem matemática, desde que mediada pelo docente.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A utilização conjunta dos três recursos deve ser evitada numa mesma sequência didática, pois a pluralidade de suportes físico, lúdico e digital compromete a sistematização dos procedimentos de cálculo.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q57",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Em uma escola municipal, realizou-se um levantamento sobre a participação dos alunos das turmas A e B em uma olimpíada de Matemática. Na Turma A, 40% dos alunos participaram da competição, enquanto, na Turma B, esse percentual foi de 60%. O diretor da escola afirmou que, juntando as duas turmas, exatamente 50% do total de alunos participaram da olimpíada. Para que a afirmação do diretor esteja matematicamente correta, é condição necessária e suficiente que",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "as duas turmas tenham exatamente o mesmo número total de alunos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "o número de participantes da Turma B seja 60% maior do que o número de participantes da Turma A.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "o número de participantes da Turma A seja 60% maior do que o número de participantes da Turma B.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "o número de participantes na Turma A seja exatamente 20% maior do que o número de participantes na Turma B.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "o número de participantes na Turma B seja exatamente 20% maior do que o número de participantes na Turma A.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q58",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Para uma aula integrada de Geografia e Matemática, um professor organizou uma atividade de leitura de plantas e mapas. Ele apresentou aos alunos a planta baixa da quadra de esportes da escola, representada na escala 1:200. Na planta, a representação da quadra corresponde a um retângulo com área de 12 cm². O professor pediu à turma que calculasse, em metros quadrados (m²), a área real da quadra de esportes. Assinale a opção que apresenta o valor correto dessa área.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "4,8.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "24.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "48.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "240.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "4800.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q59",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "O efeito estufa é um fenômeno natural importante para a manutenção de temperaturas compatíveis com a vida na Terra. Entretanto, alterações na composição da atmosfera podem intensificar esse fenômeno e contribuir para mudanças climáticas. A intensificação do efeito estufa decorrente do aumento da concentração de determinados gases na atmosfera ocorre principalmente porque esses gases",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "impedem que grande parte da radiação solar atravesse a atmosfera e alcance a superfície terrestre.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "absorvem parte da radiação infravermelha emitida pela superfície terrestre e reemitem radiação, reduzindo a perda de energia para o espaço.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "destroem a camada de ozônio, permitindo maior entrada de radiação ultravioleta, que aquece diretamente a superfície terrestre.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "refletem para a superfície terrestre toda a radiação solar que seria devolvida ao espaço.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "aumentam a produção de energia pelo Sol, elevando a quantidade de radiação que chega à Terra.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q60",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Uma professora do 5º ano planeja uma atividade experimental para investigar se a presença de cobertura vegetal reduz a erosão do solo provocada pela água. Para isso, utilizará dois recipientes idênticos, contendo o mesmo tipo e a mesma quantidade de solo, com igual compactação e inclinação. Para a realização da investigação, a professora considera os seguintes procedimentos: I. Manter um dos recipientes com cobertura vegetal e o outro com o solo exposto. II. Aplicar a mesma quantidade de água nos dois recipientes e recolher separadamente o material transportado pelo escoamento, para posterior comparação. III. Aplicar volumes diferentes de água nos dois recipientes, de modo a verificar em qual deles ocorre maior transporte de solo. Para a realização dessa investigação, são adequados os procedimentos propostos em",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "I, apenas.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "II, apenas.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "I e II, apenas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "II e III, apenas.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "I, II e III.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q61",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Com relação aos movimentos da Terra e da Lua e aos fenômenos observados no céu, analise as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa. ( ) O movimento aparente diário do Sol, de leste a oeste, está relacionado ao movimento de rotação da Terra. ( ) As fases da Lua resultam da sombra da Terra projetada sobre diferentes porções da superfície lunar à medida que se movimenta ao redor da Terra. ( ) A Lua apresenta aproximadamente a mesma face voltada para a Terra porque o tempo que leva para girar em torno do próprio eixo é aproximadamente igual ao tempo que leva para dar uma volta ao redor da Terra. As afirmativas são, respectivamente,",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "V – V – V.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "V – V – F.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "V – F – V.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "F – V – F.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "F – F – V.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q62",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A ciência já catalogou mais de 2 milhões de espécies. Mas estima-se que esse total seja só uma pequena fração do que há para se conhecer sobre a biodiversidade. Essas lacunas de conhecimento dificultam a conservação de ecossistemas importantes para a humanidade. A diversidade de espécies e suas funções são um indicador-chave da saúde ecológica de ecossistemas naturais, como florestas tropicais e recifes de corais. Por sua vez, cada ecossistema (e suas espécies associadas) tem características físicoquímicas e biológicas que o tornam único. Adaptado de https://cienciahoje.org.br/artigo/lacunas-da-biodiversidade/ Considerando a diversidade dos seres vivos descrita no texto, assinale a opção que apresenta características gerais compartilhadas pelos organismos vivos.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Crescimento, reprodução sexuada e presença de tecidos.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Organização celular, metabolismo e material genético.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Multicelularidade, locomoção e reprodução sexuada.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Fotossíntese, respiração aeróbica e locomoção.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Formação de tecidos, órgãos e sistemas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q63",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Ocorrem em todas as regiões costeiras tropicais e subtropicais do mundo, caracterizam-se pelo sedimento lamacento e salino, inundado diariamente pela maré. Sobre esse sedimento formam-se bosques de árvores que apresentam adaptações para sobreviver à salinidade e à inundação. Essas florestas peculiares têm grande importância ecológica porque são áreas de reprodução e atuam como berçários para várias espécies marinhas, em especial crustáceos e peixes, que encontram nas águas tranquilas e escuras o refúgio ideal para suas larvas e filhotes. Adaptado de https://cienciahoje.org.br/artigo Com base nas características apresentadas no texto, o ecossistema descrito é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Pampa.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Pantanal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Cerrado.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Restinga.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Manguezal.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "e"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q64",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Durante a adolescência, ocorrem mudanças corporais relacionadas à atuação dos hormônios sexuais. A produção desses hormônios envolve a integração entre diferentes órgãos e sistemas e está relacionada ao metabolismo de lipídios. Nesse contexto, uma alimentação equilibrada contribui para o funcionamento adequado do organismo. Considerando essas informações, assinale a afirmativa correta.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "A ingestão de gorduras determina diretamente a quantidade de hormônios sexuais produzidos, de modo que o aumento do consumo de lipídios provoca, necessariamente, maior produção de testosterona e estrógeno.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "O colesterol participa da síntese de hormônios esteroides, mas a produção hormonal é regulada por mecanismos fisiológicos que envolvem diferentes órgãos e não é determinada simplesmente pela quantidade de gordura ingerida.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "A redução da ingestão de gorduras, independentemente das demais condições nutricionais, impede a disponibilidade de colesterol para o organismo e, consequentemente, interrompe a produção de hormônios sexuais durante a adolescência.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Como os hormônios sexuais são produzidos nas gônadas, sua síntese ocorre de forma independente dos demais órgãos envolvidos na regulação hormonal e não está sujeita a mecanismos de controle fisiológico.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "A ingestão de alimentos ricos em colesterol é indispensável para garantir a produção adequada de hormônios sexuais, pois o organismo depende exclusivamente do colesterol obtido pela alimentação para sintetizar esses hormônios.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q65",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Na aula de Geografia, o professor utilizou o seguinte trecho da música “Duas cidades” para discutir o conceito de territorialidade: Já na descida e não sabe descer dançando Sabe subir na vida e não sabe subir sambando Chega saudade Saudade sai bagunçando E quando sai da cidade Xô falar pra você Divi-divi-divi-dividir Salvador Diz em que cidade que você se encaixa Cidade Alta Cidade Baixa Fonte: Marcelo Seko, Russo Passapusso. Após a discussão sobre o conceito de territorialidade, o professor propôs a construção de um mapa afetivo de Salvador, no qual cada estudante identificava lugares significativos e registrava os vínculos associados a eles. Com base na atividade proposta, assinale a opção que expressa corretamente a concepção geográfica de territorialidade mobilizada pelo professor.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Configuração da paisagem urbana a partir das características naturais e das formas visíveis de apropriação do espaço.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Distribuição do espaço urbano segundo delimitações políticoadministrativas que estabelecem a divisão municipal.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Estruturação do espaço urbano a partir de redes de fluxos de circulação e mobilidade entre diferentes áreas da cidade.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Formação de relações de pertencimento, identidade e significado entre grupos sociais e determinados espaços da cidade.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Organização espacial das atividades urbanas segundo sua concentração e especialização em diferentes áreas da cidade.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q66",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Na aula de História do Brasil, para reconstituir episódios de resistência negra, o docente recorre a personagens femininas negras, como Luiza Mahin, apontada como mãe de Luiz Gama e possível participante da Revolta dos Malês (1835). Ainda que a existência histórica de Luiza Mahin seja objeto de controvérsia, dada a escassez de fontes primárias que a documentem, o docente a mantém como fio condutor de sua narrativa didática, articulando sua trajetória a debates contemporâneos sobre protagonismo negro e memória social. Com base no relato, assinale a opção que apresenta corretamente o objetivo pedagógico da inclusão de mulheres negras na narrativa histórica escolar.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Apresentar o conteúdo sob a perspectiva da experiência da população negra, mesmo com fontes fragmentárias, de modo a inscrever seu protagonismo na formação social brasileira.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Atribuir aos relatos de tradição oral primazia sobre os registros documentais na abordagem de eventos históricos, para romper o discurso hegemônico no conteúdo escolar.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Subordinar a dimensão coletiva do processo histórico à narrativa individual de uma personagem heroica para criar identificação com os alunos.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Promover a ficcionalização do conteúdo histórico, em que o apelo narrativo prevalece sobre a crítica às fontes, de modo a tornar a aula mais atrativa.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Substituir o método crítico de análise documental por critérios de representatividade identitária, para ampliar a presença de personagens marginalizados no currículo.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q67",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Em uma aula interdisciplinar de História e Geografia, o professor organiza uma visita à Santa Casa de Misericórdia da Bahia, em Salvador. Antes da visita, os estudantes analisam documentos históricos sobre a instituição e levantam hipóteses sobre sua função na vida urbana em diferentes períodos. Durante a visita, observam os espaços, identificam marcas de diferentes temporalidades na arquitetura e registram elementos que revelam transformações nos significados atribuídos ao local ao longo do tempo. Posteriormente, a turma compara os registros históricos com a configuração atual do espaço e produz um relato etnográfico, discutindo como um mesmo lugar pode adquirir novos sentidos para diferentes gerações. A proposta pedagógica descrita favorece a compreensão do patrimônio como",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "conjunto de bens tombados pelo poder público, cuja preservação decorre de seu valor arquitetônico e estilístico reconhecido oficialmente.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "construção social e dinâmica, na qual o espaço acumula sentidos distintos conforme as relações que diferentes grupos estabelecem com ele em cada época.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "documento histórico primário, cuja materialidade permite reconstituir com precisão os usos originais atribuídos ao espaço pelos agentes que o construíram.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "marco de identidade coletiva fixado no tempo, cuja função é preservar inalterada a memória fundadora da cidade para as gerações futuras.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "paisagem cultural resultante da justaposição de estilos arquitetônicos, testemunho material da sucessão de técnicas construtivas ao longo do tempo.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q68",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Metodologias ativas e resolução de problemas estimulam os estudantes a investigar questões do cotidiano e do espaço vivido, tornando-os protagonistas na construção do conhecimento geográfico. Nesse contexto, uma prática pedagógica adequada ao ensino de Geografia nos Anos Iniciais do Ensino Fundamental é",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "analisar tabelas demográficas sobre o crescimento populacional das regiões brasileiras e propor medidas para o cenário de envelhecimento populacional.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "desenhar mapas de relevo com curvas de nível da região metropolitana de Salvador, utilizando softwares de geoprocessamento.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "identificar e classificar as espécies das plantas nativas e exógenas encontradas nas ruas ao redor da escola.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "incentivar os discentes a identificar e discutir questões relacionadas ao destino do lixo ou ao fluxo do trânsito no entorno da escola.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "realizar cálculos matemáticos e gráficos para quantificar e comparar o volume de lixo produzido na escola a cada mês.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "d"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q69",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "Você já foi à Bahia, nega? Não? Então vá Quem vai ao Bonfim, minha nega Nunca mais quer voltar Muita sorte teve Muita sorte tem Muita sorte terá Você já foi à Bahia, nega? Não? Então vá Lá tem vatapá Então vá Lá tem caruru Então vá Lá tem munguzá Então vá Se quiser sambar Então vá Tudo, tudo na Bahia Faz a gente querer bem A Bahia tem um jeito Que nenhuma terra tem Adaptado de CAYMMI, Dorival. Você já foi à Bahia? [Composição e interpretação]. In: CAYMMI, Dorival. Caymmi. Rio de Janeiro: Odeon, 1965. Disco 2, faixa 6. A canção de Dorival Caymmi apresenta elementos que permitem relacioná-la a um importante conceito geográfico. Assinale a opção que identifica corretamente esse conceito e seu significado.",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "Região – porção do espaço definida por características naturais homogêneas, desconsiderando aspectos históricos, culturais e econômicos que nela se desenvolvem.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "Espaço geográfico – ambiente formado predominantemente pelas atividades econômicas e pelas transformações realizadas pelas sociedades no presente.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "Lugar – espaço vivido e carregado de afetividade, identidade, pertencimento e experiências construídas pelas relações cotidianas das pessoas.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "Território – área caracterizada principalmente pela presença de elementos naturais e culturais que lhe conferem uma identidade própria, independentemente das relações de poder estabelecidas sobre ela.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "Paisagem – conjunto de elementos naturais observados em um determinado espaço que considerem as marcas da ação humana relativas ao exercício de poder.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "fgv-peb1-fgv-salvador-2026-peb1-q70",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "year": 2026,
+      "subjectId": "conhecimentos-especificos-peb1",
+      "language": null,
+      "kind": "single-choice",
+      "context": "A alfabetização cartográfica, nos Anos Iniciais do Ensino Fundamental, constitui um dos objetivos centrais do ensino de Geografia. Nesse processo, uma estratégia didática adequada consiste em introduzir",
+      "files": [],
+      "alternativesIntroduction": null,
+      "alternatives": [
+        {
+          "id": "a",
+          "label": "A",
+          "text": "mapas mentais que traduzam os trajetos cotidianos e as experiências pessoais dos discentes.",
+          "file": null
+        },
+        {
+          "id": "b",
+          "label": "B",
+          "text": "anamorfoses que representem a distribuição desigual de fenômenos socioeconômicos em diferentes países.",
+          "file": null
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "text": "plantas de espaços imaginários que explorem diferentes formas de representação e organização do espaço.",
+          "file": null
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "text": "projeções cartográficas em diferentes escalas para retratar fenômenos geopolíticos da atualidade.",
+          "file": null
+        },
+        {
+          "id": "e",
+          "label": "E",
+          "text": "atividades de cálculo e de localização para compreender o funcionamento das coordenadas geográficas.",
+          "file": null
+        }
+      ],
+      "answer": {
+        "optionIds": [
+          "a"
+        ]
+      }
+    }
+  ]
+}

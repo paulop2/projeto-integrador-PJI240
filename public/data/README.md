@@ -233,3 +233,55 @@ atribuição e a proveniência são preservadas em `fuvest/ATTRIBUTION.md`. Dife
 da Comvest, não foi localizada nesta entrega uma autorização pública equivalente; a
 checagem de obras de terceiros embutidas em cada questão e o sign-off editorial do
 mantenedor permanecem pendentes antes de qualquer uso público amplo.
+
+# FGV Conhecimento — Concursos PEB I
+
+Os pacotes `fgv-peb1/fgv-*.json` foram gerados pelo importador
+`scripts/import-fgv-peb1.ts` (com extração de camada textual nativa e recorte de
+imagens em `scripts/extract-fgv-pdf.py` e normalização pura em
+`src/data/fgv-concursos-normalizer.ts`) a partir dos PDFs oficiais (caderno
+Tipo 1 + gabarito definitivo) publicados abertamente em `conhecimento.fgv.br` e
+fixados por URL e SHA-256 em `docs/research/data/fgv-peb1-sources.json`. Nenhum
+PDF bruto é copiado para o repositório ou para `public/data`.
+
+Comando de reprodução:
+
+```sh
+pnpm run import:fgv-peb1 -- --download \
+  --report docs/research/data/fgv-peb1-import-report.json
+```
+
+| Edição | Órgão / Ano | Cargo | Publicadas | Rejeições | Assets |
+| ------ | ----------- | ----- | ---------- | --------- | ------ |
+| `fgv-salvador-2026-peb1` | Prefeitura de Salvador (BA) — 2026 | Prof. Municipal I (Ed. Infantil ao 5º Ano) | 69 / 70 | 1 (Q55 anulada) | 9 |
+| `fgv-vitoria-2024-peb1` | SEME Vitória (ES) — 2024 | PEB I (Educação Infantil) | 60 / 60 | 0 | 1 |
+| `fgv-vitoria-2024-peb2` | SEME Vitória (ES) — 2024 | PEB II (Ensino Fundamental) | 59 / 60 | 1 (Q43 anulada) | 5 |
+| `fgv-sao-lourenco-2024-peb1` | SME São Lourenço da Mata (PE) — 2024 | Prof. Multidisciplinar (Ed. Infantil e Anos Iniciais) | 50 / 50 | 0 | 8 |
+| `fgv-sjc-2023-prof1` | Prefeitura de São José dos Campos (SP) — 2023 | Professor I | 58 / 60 | 2 (Q46 anulada, Q57 alternativas-imagem) | 10 |
+| `fgv-jaboatao-2023-prof1` | SME Jaboatão dos Guararapes (PE) — 2023 | Professor 1 | 69 / 70 | 1 (Q16 anulada) | 7 |
+
+Ao todo são **365 questões objetivas publicadas** de 370 (5 rejeições explícitas
+e 40 assets de apoio publicados; 1 imagem pertencente à questão anulada Q43 de
+Vitória PEB II ignorada explicitamente), registradas em
+[`docs/research/data/fgv-peb1-import-report.json`](../../docs/research/data/fgv-peb1-import-report.json).
+
+O identificador global segue `{examId}-{editionId}-q{numero}` (por exemplo,
+`fgv-peb1-fgv-salvador-2026-peb1-q1`) e não colide com ENEM, Comvest/Unicamp ou
+Fuvest/USP.
+
+## Decisões e dados incompletos (sem conteúdo inventado)
+
+- **Questões anuladas no gabarito definitivo.** Q55 de Salvador 2026, Q43 de
+  Vitória 2024 PEB II, Q46 de São José dos Campos 2023 e Q16 de Jaboatão 2023
+  constam como anuladas (`*`) nos gabaritos definitivos oficiais e foram
+  rejeitadas (`annulled-in-answer-key`), nunca preenchidas por suposição.
+- **Alternativas exclusivamente gráficas.** Q57 de São José dos Campos 2023 usa
+  imagens nas alternativas e foi rejeitada (`alternative-image-unsupported`) em
+  vez de publicar alternativas vazias.
+- **Provas discursivas / redação.** Seções de redação ou questões discursivas ao
+  final dos cadernos ficam fora do escopo `single-choice` e são interrompidas na
+  extração.
+- **Atribuição e licenciamento.** O conteúdo pertence à **FGV Conhecimento** e
+  aos respectivos municípios contratantes; atribuição e proveniência completas
+  estão em `fgv-peb1/ATTRIBUTION.md` e `docs/research/concursos-peb1-sources.md`,
+  pendentes de sign-off editorial do mantenedor antes de uso público amplo.

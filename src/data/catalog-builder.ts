@@ -10,6 +10,11 @@ import { catalogManifestSchema } from '../contracts/catalog';
 import type { QuestionPackage } from '../contracts/question';
 import { questionPackageSchema } from '../contracts/question';
 import { comvestBoard, fuvestBoard, type BluexBoard } from './bluex-board';
+import {
+  FGV_PEB1_EXAM,
+  FGV_PEB1_INSTITUTION,
+  FGV_PEB1_SUBJECT_NAMES,
+} from './fgv-concursos-normalizer';
 
 export const serializePackage = (questionPackage: QuestionPackage): string => {
   const validated = questionPackageSchema.parse(questionPackage);
@@ -196,3 +201,28 @@ export const upsertFuvestManifest = (
   edition: { readonly year: number; readonly day: number | null },
   generatedAt = new Date().toISOString(),
 ): CatalogManifest => upsertBluexManifest(current, descriptor, fuvestBoard, edition, generatedAt);
+
+export const upsertFgvPeb1Manifest = (
+  current: CatalogManifest | null,
+  descriptor: PackageDescriptor,
+  edition: { readonly label: string; readonly year: number },
+  generatedAt = new Date().toISOString(),
+): CatalogManifest =>
+  upsertCatalogManifest(
+    current,
+    descriptor,
+    {
+      institution: { ...FGV_PEB1_INSTITUTION },
+      exam: { ...FGV_PEB1_EXAM },
+      edition: {
+        id: descriptor.editionId,
+        examId: FGV_PEB1_EXAM.id,
+        label: edition.label,
+        year: edition.year,
+      },
+      subjects: [...descriptor.subjectIds]
+        .sort()
+        .map((id) => ({ id, name: FGV_PEB1_SUBJECT_NAMES[id] ?? id })),
+    },
+    generatedAt,
+  );

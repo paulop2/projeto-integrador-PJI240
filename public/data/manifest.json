@@ -1,7 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-11T05:10:48.050Z",
+  "generatedAt": "2026-12-05T03:49:44.665Z",
   "institutions": [
+    {
+      "id": "fgv",
+      "name": "Fundação Getulio Vargas (FGV Conhecimento)"
+    },
     {
       "id": "inep",
       "name": "Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
@@ -27,6 +31,12 @@
       "institutionId": "inep",
       "name": "ENEM",
       "category": "vestibular"
+    },
+    {
+      "id": "fgv-peb1",
+      "institutionId": "fgv",
+      "name": "FGV — Concursos PEB I",
+      "category": "concurso"
     },
     {
       "id": "fuvest",
@@ -175,6 +185,42 @@
       "year": 2023
     },
     {
+      "id": "fgv-jaboatao-2023-prof1",
+      "examId": "fgv-peb1",
+      "label": "SME Jaboatão dos Guararapes 2023 — Professor 1",
+      "year": 2023
+    },
+    {
+      "id": "fgv-salvador-2026-peb1",
+      "examId": "fgv-peb1",
+      "label": "Prefeitura de Salvador 2026 — Prof. Municipal I (Ed. Infantil ao 5º Ano)",
+      "year": 2026
+    },
+    {
+      "id": "fgv-sao-lourenco-2024-peb1",
+      "examId": "fgv-peb1",
+      "label": "SME São Lourenço da Mata 2024 — Prof. Multidisciplinar (Ed. Infantil e Anos Iniciais)",
+      "year": 2024
+    },
+    {
+      "id": "fgv-sjc-2023-prof1",
+      "examId": "fgv-peb1",
+      "label": "Prefeitura de São José dos Campos 2023 — Professor I",
+      "year": 2023
+    },
+    {
+      "id": "fgv-vitoria-2024-peb1",
+      "examId": "fgv-peb1",
+      "label": "SEME Vitória 2024 — PEB I (Educação Infantil)",
+      "year": 2024
+    },
+    {
+      "id": "fgv-vitoria-2024-peb2",
+      "examId": "fgv-peb1",
+      "label": "SEME Vitória 2024 — PEB II (Ensino Fundamental)",
+      "year": 2024
+    },
+    {
       "id": "fuvest-2018",
       "examId": "fuvest",
       "label": "Vestibular USP 2018",
@@ -219,6 +265,10 @@
   ],
   "subjects": [
     {
+      "id": "atualidades",
+      "name": "Atualidades"
+    },
+    {
       "id": "biology",
       "name": "Biologia"
     },
@@ -231,12 +281,32 @@
       "name": "Ciências Humanas e suas Tecnologias"
     },
     {
+      "id": "ciencias-naturais",
+      "name": "Ciências da Natureza"
+    },
+    {
       "id": "ciencias-natureza",
       "name": "Ciências da Natureza e suas Tecnologias"
     },
     {
+      "id": "conhecimentos-especificos-peb1",
+      "name": "Conhecimentos Específicos — PEB I"
+    },
+    {
+      "id": "conhecimentos-pedagogicos",
+      "name": "Conhecimentos Pedagógicos e Fundamentos"
+    },
+    {
       "id": "english",
       "name": "Inglês"
+    },
+    {
+      "id": "ensino-lingua-portuguesa",
+      "name": "Ensino de Língua Portuguesa"
+    },
+    {
+      "id": "ensino-matematica",
+      "name": "Ensino de Matemática"
     },
     {
       "id": "geography",
@@ -245,6 +315,10 @@
     {
       "id": "history",
       "name": "História"
+    },
+    {
+      "id": "legislacao-educacional",
+      "name": "Legislação Educacional"
     },
     {
       "id": "linguagens",
@@ -269,6 +343,14 @@
     {
       "id": "portuguese",
       "name": "Língua Portuguesa"
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico"
+    },
+    {
+      "id": "referencial-curricular",
+      "name": "Referencial Curricular"
     }
   ],
   "packages": [
@@ -761,6 +843,137 @@
         "ciencias-natureza",
         "linguagens",
         "matematica"
+      ],
+      "questionKinds": [
+        "single-choice"
+      ]
+    },
+    {
+      "id": "fgv-jaboatao-2023-prof1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-jaboatao-2023-prof1",
+      "url": "/data/fgv-peb1/fgv-jaboatao-2023-prof1.json",
+      "version": 1,
+      "sha256": "sha256:6e2d3250637db80c05e2048832c35ad2af9117f6f0119db8469a7cec6465d802",
+      "byteSize": 128654,
+      "questionCount": 69,
+      "subjectIds": [
+        "ciencias-naturais",
+        "conhecimentos-pedagogicos",
+        "ensino-lingua-portuguesa",
+        "ensino-matematica",
+        "geography",
+        "history",
+        "legislacao-educacional",
+        "mathematics",
+        "portuguese",
+        "referencial-curricular"
+      ],
+      "questionKinds": [
+        "single-choice"
+      ]
+    },
+    {
+      "id": "fgv-salvador-2026-peb1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-salvador-2026-peb1",
+      "url": "/data/fgv-peb1/fgv-salvador-2026-peb1.json",
+      "version": 1,
+      "sha256": "sha256:ed859081b52c2eb2c9f87ad743652882d3d9d67dde8f2956d05b7d7db4b8e2a5",
+      "byteSize": 159935,
+      "questionCount": 69,
+      "subjectIds": [
+        "atualidades",
+        "conhecimentos-especificos-peb1",
+        "conhecimentos-pedagogicos",
+        "legislacao-educacional",
+        "portuguese",
+        "raciocinio-logico"
+      ],
+      "questionKinds": [
+        "single-choice"
+      ]
+    },
+    {
+      "id": "fgv-sao-lourenco-2024-peb1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sao-lourenco-2024-peb1",
+      "url": "/data/fgv-peb1/fgv-sao-lourenco-2024-peb1.json",
+      "version": 1,
+      "sha256": "sha256:ba92843b23eccd0ec8ef0fc028aa2bf245efbc59ace0e4c406fa5995764bc613",
+      "byteSize": 105520,
+      "questionCount": 50,
+      "subjectIds": [
+        "conhecimentos-especificos-peb1",
+        "conhecimentos-pedagogicos",
+        "legislacao-educacional",
+        "portuguese"
+      ],
+      "questionKinds": [
+        "single-choice"
+      ]
+    },
+    {
+      "id": "fgv-sjc-2023-prof1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-sjc-2023-prof1",
+      "url": "/data/fgv-peb1/fgv-sjc-2023-prof1.json",
+      "version": 1,
+      "sha256": "sha256:83c2187bbba7d4abd9894a43de7544ff986c74368bb6c4914ad999558c095a91",
+      "byteSize": 112331,
+      "questionCount": 58,
+      "subjectIds": [
+        "ciencias-naturais",
+        "conhecimentos-pedagogicos",
+        "ensino-lingua-portuguesa",
+        "ensino-matematica",
+        "geography",
+        "history",
+        "legislacao-educacional",
+        "mathematics",
+        "portuguese"
+      ],
+      "questionKinds": [
+        "single-choice"
+      ]
+    },
+    {
+      "id": "fgv-vitoria-2024-peb1",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-vitoria-2024-peb1",
+      "url": "/data/fgv-peb1/fgv-vitoria-2024-peb1.json",
+      "version": 1,
+      "sha256": "sha256:8ca5ec38eccf4bdc7ba33b95b7fecd4ccff4a8c7337995f3c5036910f93ae4d2",
+      "byteSize": 123090,
+      "questionCount": 60,
+      "subjectIds": [
+        "conhecimentos-especificos-peb1",
+        "legislacao-educacional",
+        "portuguese"
+      ],
+      "questionKinds": [
+        "single-choice"
+      ]
+    },
+    {
+      "id": "fgv-vitoria-2024-peb2",
+      "institutionId": "fgv",
+      "examId": "fgv-peb1",
+      "editionId": "fgv-vitoria-2024-peb2",
+      "url": "/data/fgv-peb1/fgv-vitoria-2024-peb2.json",
+      "version": 1,
+      "sha256": "sha256:202c81e8356d27d7aede6e20ef8c12eacf9d504e73e9f03ae9b238a90cef6696",
+      "byteSize": 116366,
+      "questionCount": 59,
+      "subjectIds": [
+        "conhecimentos-especificos-peb1",
+        "legislacao-educacional",
+        "portuguese"
       ],
       "questionKinds": [
         "single-choice"
